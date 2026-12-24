@@ -1,0 +1,14 @@
+op_name,n_sample_blocks,n_rounds,mean_ms_per_block,median_ms_per_block,round_cv_pct,est_462blk_total_sec,rel_vs_fixed_S32_width_A,paired_A_baseline,extra_sec_vs_A,F0_S0_with_flac_gain_B,F0_S0_sec_per_KiB,F1_S1_with_flac_gain_B,F1_S1_sec_per_KiB,loo_segs_used
+flac_l8_only,45,3,0.918,0.922,1.1,0.42,0.21,,,,,,,
+fixed_S32_width_A,45,3,4.35,4.452,4.72,2.01,1.0,,,,,,,
+fixed_S32_width_B,45,3,9.967,9.886,3.7,4.6,2.29,fixed_S32_width_A,2.595,522,5.091,260,10.22,
+fixed_S32_ca2_A,45,3,5.204,5.13,8.28,2.4,1.2,,,,,,,
+fixed_S32_ca2_B,45,3,16.866,16.624,6.98,7.79,3.88,fixed_S32_ca2_A,5.388,1227,4.497,565,9.765,
+loo_width_A,45,3,4.162,4.296,5.8,1.92,0.96,,,,,,,"{""width_SA"": 128, ""width_SE"": 8, ""ca2_SA"": 128, ""ca2_SE"": 8}"
+loo_width_B,45,3,11.158,11.215,4.83,5.15,2.56,loo_width_A,3.232,1564,2.116,740,4.472,"{""width_SA"": 128, ""width_SE"": 8, ""ca2_SA"": 128, ""ca2_SE"": 8}"
+loo_ca2_A,45,3,4.743,4.66,6.61,2.19,1.09,,,,,,,"{""width_SA"": 128, ""width_SE"": 8, ""ca2_SA"": 128, ""ca2_SE"": 8}"
+loo_ca2_B,45,3,21.772,21.76,5.84,10.06,5.0,loo_ca2_A,7.867,2991,2.693,1585,5.083,"{""width_SA"": 128, ""width_SE"": 8, ""ca2_SA"": 128, ""ca2_SE"": 8}"
+exhaust10_local_width,45,3,16.123,15.976,4.24,7.45,3.71,,,,,,,
+exhaust10_union_width,45,3,35.088,34.183,7.8,16.21,8.07,exhaust10_local_width,8.762,1676,5.353,819,10.955,
+exhaust10_local_ca2,45,3,20.205,19.501,10.12,9.33,4.64,,,,,,,
+exhaust10_union_ca2,45,3,71.435,70.39,6.35,33.0,16.42,exhaust10_local_ca2,23.668,3211,7.548,1670,14.513,

@@ -1,0 +1,3 @@
+filename,rel_path,format,strategy,flac_mode,sli2_mode,sub_T,n_blocks,file_bytes,payload_bytes,overhead_bytes,decoded_blocks_verified,sha256
+mit41_T4096_f1_s1_ca2_strategy_a.r18c,real/r21/files/mit41_T4096_f1_s1_ca2_strategy_a.r18c,R18SYM01,strategy_a,1,1,4096,1312,5391917,5381263,10654,1312,96e64504d66ecd45e0c2f3682425361bc837e8874758b5e1a0326de99863b96a
+mit41_T4096_f1_s1_ca2_strategy_b.r18c,real/r21/files/mit41_T4096_f1_s1_ca2_strategy_b.r18c,R18SYM01,strategy_b,1,1,4096,1312,5391825,5381171,10654,1312,bb4e70d503e5440fb32ebd2eb12bc3c7a03a93b964e5c6ff763797c18a15030f

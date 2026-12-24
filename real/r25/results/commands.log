@@ -1,0 +1,6 @@
+# R25 Offline-Package Reproducible Commands (run from repository / offline-package root)
+# Single-threaded local CPU only; zero network, zero installs.
+python -X utf8 real/r25/scripts/run_r25_packed_paths.py --phase s32
+python -X utf8 real/r25/scripts/run_r25_packed_paths.py --phase all
+python -X utf8 real/r25/scripts/analyze_r25.py
+python -X utf8 real/r25/scripts/verify_r25.py

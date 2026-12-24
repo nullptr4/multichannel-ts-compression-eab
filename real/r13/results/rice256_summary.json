@@ -1,0 +1,51 @@
+{
+  "n_blocks": 462,
+  "raw_bytes_total": 11354112,
+  "assertions_passed": 6468,
+  "rice_d1_total_bytes": 1209328,
+  "rice_d2_total_bytes": 1459096,
+  "intervals": {
+    "4096": {
+      "bin_post_bytes": 1209790,
+      "exp_post_bytes": 1209790,
+      "delta_exp_post_bytes": 0,
+      "delta_exp_post_pct": 0.0,
+      "bin_pre_bytes": 1214872,
+      "exp_pre_bytes": 1214872,
+      "delta_exp_pre_bytes": 0,
+      "delta_exp_pre_pct": 0.0,
+      "exp_wins": 0,
+      "exp_ties": 462,
+      "exp_losses": 0
+    },
+    "128": {
+      "bin_post_bytes": 1209790,
+      "exp_post_bytes": 1209636,
+      "delta_exp_post_bytes": 154,
+      "delta_exp_post_pct": 0.012729,
+      "bin_pre_bytes": 1211638,
+      "exp_pre_bytes": 1211549,
+      "delta_exp_pre_bytes": 89,
+      "delta_exp_pre_pct": 0.007345,
+      "exp_wins": 11,
+      "exp_ties": 451,
+      "exp_losses": 0
+    },
+    "32": {
+      "bin_post_bytes": 1209790,
+      "exp_post_bytes": 1209122,
+      "delta_exp_post_bytes": 668,
+      "delta_exp_post_pct": 0.055216,
+      "bin_pre_bytes": 1211638,
+      "exp_pre_bytes": 1211764,
+      "delta_exp_pre_bytes": -126,
+      "delta_exp_pre_pct": -0.010399,
+      "exp_wins": 28,
+      "exp_ties": 434,
+      "exp_losses": 0
+    }
+  },
+  "did_post_32_vs_4096_bytes": 668,
+  "did_pre_32_vs_4096_bytes": -126,
+  "elapsed_seconds": 7.51
+}

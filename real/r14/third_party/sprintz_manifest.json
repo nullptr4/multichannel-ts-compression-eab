@@ -1,0 +1,26 @@
+{
+  "repo_url": "https://github.com/dblalock/sprintz",
+  "api_url": "https://api.github.com/repos/dblalock/sprintz",
+  "default_branch": "master",
+  "commit_sha": "a056cdb67d049669875ab5487359aca99ae873ea",
+  "commit_date": "2021-01-10T01:11:04Z",
+  "commit_message": "get tests working again",
+  "repo_license_api": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "license_files_in_repo": [
+    "LICENSE"
+  ],
+  "archive_url": "https://github.com/dblalock/sprintz/archive/a056cdb67d049669875ab5487359aca99ae873ea.zip",
+  "archive_path": "real\\r14\\third_party\\sprintz-a056cdb67d049669875ab5487359aca99ae873ea.zip",
+  "archive_size_bytes": 2643510,
+  "archive_sha256": "a7a7e4ceb4de9460bcccd56a17f48da6d9b4f82c74503e9169ab7ee128d1fa0d",
+  "orig_dir": "real\\r14\\third_party\\sprintz_orig",
+  "work_dir": "real\\r14\\third_party\\sprintz",
+  "fetched_utc": "2026-12-23T19:36:39Z",
+  "elapsed_sec": 13.74
+}

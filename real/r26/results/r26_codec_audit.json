@@ -1,0 +1,51 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.4",
+  "numba": "0.68.1",
+  "numba_threads": 1,
+  "single_thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1"
+  },
+  "unavailable_history_semantics": {
+    "chest_L0": "exact_match",
+    "chest_L1": "exact_match",
+    "chest_L20": "exact_match",
+    "chest_L67": "exact_match",
+    "ecg_L0": "exact_match",
+    "ecg_L1": "exact_match",
+    "ecg_L140": "exact_match",
+    "ecg_L460": "exact_match"
+  },
+  "r02_local_blob_parity": {
+    "chest": {
+      "d1_len": 7940,
+      "d2_len": 8853,
+      "r02_byte_identical": true
+    },
+    "ecg": {
+      "d1_len": 4533,
+      "d2_len": 4532,
+      "r02_byte_identical": true
+    }
+  },
+  "compact_selector_checks": {
+    "chest_48_all_passed": true,
+    "chest_framing_bytes": 19,
+    "chest_extra_bytes_vs_local": 0,
+    "ecg_321_all_passed": true,
+    "ecg_framing_bytes": 20,
+    "ecg_extra_bytes_vs_local": 1,
+    "rejected_oob_ecg_idx_321": true,
+    "rejected_unused_sel_0x30": true,
+    "orig_k1_side_old_len_chest": [
+      12
+    ],
+    "orig_k1_side_old_len_ecg": [
+      12
+    ]
+  },
+  "stage0_all_passed": true
+}

@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Portable offline clean regeneration manifest for VLDB2 early rounds R01, R02, R03, and R07 (reconstructing raw data, 96-block ECG per-cell full cost & bit-exact decode, 21-subject HAR permutation statistics, and full R01 suites without any cached result inputs).",
+  "created_by": "R27 reproducibility acceptance",
+  "created_at": "2026-12-24",
+  "audit_source": "real/r24/results/r24_r01_02_03_07_audit.json",
+  "reference_checkpoint": "reproducibility/verify-070036/checksums.json",
+  "runtime_requirements": {
+    "python_minor": "3.14",
+    "assertions_enabled": true,
+    "single_thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    },
+    "reference_libraries": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0"
+    }
+  },
+  "frozen_protocol": {
+    "distinction_note": "Frozen settings are fixed experimental protocols and raw-archive checksum metadata defined before generation; generated results are freshly computed inside each brand-new run directory from raw_inputs + frozen_settings + scripts only.",
+    "uci_har": {
+      "dataset": "UCI HAR Dataset (30 subjects: 21 dev train, 9 held-out test; 50 Hz; 50%-overlap dedup)",
+      "outer_zip": "real/data/uci_har_download.zip",
+      "download_record": "real/data/download_record.json",
+      "r01_frozen_test_config": {
+        "seg_len": 8,
+        "lag_min": 20,
+        "dp_penalty_change": 6.0,
+        "dp_penalty_jump": 15.0
+      }
+    },
+    "mitbih_ecg": {
+      "dataset": "PhysioNet MIT-BIH Arrhythmia Database (mitdb v1.0.0)",
+      "base_url": "https://physionet.org/files/mitdb/1.0.0/",
+      "content_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+      "license_url": "https://physionet.org/content/mitdb/view-license/1.0.0/",
+      "native_format": "WFDB Format 212 (native 11-bit ADC integer ECG, 2 channels, 360 Hz)",
+      "dev_records": ["100", "101", "102"],
+      "test_records": ["200", "203", "205"],
+      "block_len": 4096,
+      "blocks_per_subject": 32,
+      "dev_total_blocks": 96,
+      "test_total_blocks": 96,
+      "lag_range": [140, 460],
+      "manifest_reconstruction_policy": "Reconstructed offline inside each clean run directory from the 6 bundled .hea/.dat files + official SHA256SUMS.txt + RECORDS via verify_wfdb_record (never copied from cached repo mitdb_manifest.json)."
+    },
+    "r03_permutation_control": {
+      "scope": "UCI HAR Dev WALKING (21 subjects, 91 segments)",
+      "latin_blocks": 2,
+      "seeds_per_latin_block": 6,
+      "total_seeds": 12,
+      "upstream_generated_in_run": [
+        "real/data/uci_har_dedup_segments.npz",
+        "real/data/data_manifest.json",
+        "real/r02/results/task2_per_subject_dev.csv",
+        "real/r02/results/task3_mitbih_results.json"
+      ]
+    },
+    "r07_ecg_granularity_and_loro": {
+      "records": ["100", "101", "102"],
+      "total_blocks": 96,
+      "stage1_methods": 27,
+      "stage2_configs": 24,
+      "stage2_cost_modes": ["orig", "loro_huff", "loro_shannon"],
+      "stage3_methods": 44
+    }
+  },
+  "raw_inputs": [
+    {
+      "path": "real/data/uci_har_download.zip",
+      "size_bytes": 61005872,
+      "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/100.hea",
+      "size_bytes": 143,
+      "sha256": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/100.dat",
+      "size_bytes": 1950000,
+      "sha256": "b2ea3c250e56e48f4b7b90697832b8ecd1afa1e0bb31f2dcfea4ed6e1075a639",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/101.hea",
+      "size_bytes": 131,
+      "sha256": "d5f02fbe8673fa05465442191b98ca0d28a1670e7ef0e83fb9ef8723113a311c",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/101.dat",
+      "size_bytes": 1950000,
+      "sha256": "698d1ea6f472d23ca50317c72c96cda2698badd8578220ed0380cdf241e39006",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/102.hea",
+      "size_bytes": 204,
+      "sha256": "a22f09934ee1cfe339d1502f68eb3f0175815f47273b81ea55f75aeb5584cb0d",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/102.dat",
+      "size_bytes": 1950000,
+      "sha256": "2b56039f9ece83b53511e0fc24e95f23b90712c8017fe4d915e040e78713c38e",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/200.hea",
+      "size_bytes": 306,
+      "sha256": "9e0c2ff5b790cf624deab0ccb8a9f211a9e29a748d8197da3c1ee7c5b596b40c",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/200.dat",
+      "size_bytes": 1950000,
+      "sha256": "a9e203b3807b9fcd3647cde03444437cb8eec7f5128a8eb413edafb394272e0f",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/203.hea",
+      "size_bytes": 423,
+      "sha256": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/203.dat",
+      "size_bytes": 1950000,
+      "sha256": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/205.hea",
+      "size_bytes": 222,
+      "sha256": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/205.dat",
+      "size_bytes": 1950000,
+      "sha256": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/RECORDS",
+      "size_bytes": 192,
+      "sha256": "fcdca7ead9fc93f612f7e025029241cb6429ba2fcd05327b661bdc6b26fbcb57",
+      "in_verify_070036": true
+    },
+    {
+      "path": "real/r02/data/mitdb/SHA256SUMS.txt",
+      "size_bytes": 60849,
+      "sha256": "b61158a96d5f2ca80edfb354a9a66a6324836c390a84e1966dcee2b907d6be43",
+      "in_verify_070036": true
+    }
+  ],
+  "frozen_settings": [
+    {
+      "path": "real/data/download_record.json",
+      "size_bytes": 1765,
+      "sha256": "39e87c39753b21c8479717c92e001db8b74780cba976f9dd68303af7b592379f",
+      "in_verify_070036": true,
+      "role": "Frozen UCI HAR inner-zip SHA-256 verification record"
+    }
+  ],
+  "source_files_already_in_checkpoint": [
+    {
+      "path": "real/scripts/slc_codecs.py",
+      "size_bytes": 32122,
+      "sha256": "5f23638728239358ca75dfbb324887803cf86b7d1cbc816a2c62b98c0630af4b"
+    },
+    {
+      "path": "real/scripts/prepare_uci_har.py",
+      "size_bytes": 11764,
+      "sha256": "cd1be9eda82a2db523cd9f54acbae0d712657cc12942ae85768e7c982d565507"
+    },
+    {
+      "path": "real/scripts/run_dev_tuning.py",
+      "size_bytes": 7452,
+      "sha256": "85061c3726673f3f14e076ccd77426f89dbffd1966e56e4c90cfe7623fa3d168"
+    },
+    {
+      "path": "real/scripts/run_test_eval.py",
+      "size_bytes": 12552,
+      "sha256": "85068ba4558b3619dec12fd6ecd8c4829cf72d7a5b5ff7c0075a1b711601965d"
+    },
+    {
+      "path": "real/scripts/run_destruction_control.py",
+      "size_bytes": 13945,
+      "sha256": "2dbb7803091fb257c81504875a205f3eb5584ab160d69a43e7c13f171d821a96"
+    },
+    {
+      "path": "real/scripts/diagnose_ceiling.py",
+      "size_bytes": 6033,
+      "sha256": "071e98f9166a4a3efe23ad4a7e90acfff30a26cbccc6faf7cce42b04435389e7"
+    },
+    {
+      "path": "real/r02/scripts/task1_low18_audit.py",
+      "size_bytes": 49354,
+      "sha256": "22027e522edb63882787191d0ecc91aeace184b5c42a226560ad1dc8eb650308"
+    },
+    {
+      "path": "real/r02/scripts/task2_separation_and_bench.py",
+      "size_bytes": 48606,
+      "sha256": "09bf61ccedc04762e2c44cc73b1b76d8f035db79a4904e367fc06ceba048a150"
+    },
+    {
+      "path": "real/r02/scripts/task3_download_mitbih.py",
+      "size_bytes": 11752,
+      "sha256": "654e90193088fa12b376007860d98b8335f0e41b2ec1c5d1d9f62c963b6843d3",
+      "offline_note": "Import-only for verify_wfdb_record; NEVER executed as __main__; download_url hard-blocked by offline guard."
+    },
+    {
+      "path": "real/r02/scripts/task3_eval_mitbih.py",
+      "size_bytes": 39204,
+      "sha256": "48342685448e8e9eb7e2f66208592474e369b04ee26e8d55165f8443119f5e8a"
+    },
+    {
+      "path": "audit/check.py",
+      "size_bytes": 1899,
+      "sha256": "f6f1309a968ff8256069b74ef7405c335968ce700851b5b5dde100d62a6ab8d8"
+    },
+    {
+      "path": "audit/replay.py",
+      "size_bytes": 1105,
+      "sha256": "c1d15de30f3cfe1a38c9036c93a082a6dbc43f7e087610c18cf9fca44a3ca984"
+    },
+    {
+      "path": "audit/ecg.py",
+      "size_bytes": 1858,
+      "sha256": "eeb65b806e751da898e973b0e46d83d458e133b54a66b539475f350326b4249e"
+    },
+    {
+      "path": "audit/ecg_control.py",
+      "size_bytes": 2200,
+      "sha256": "975d39420b81edabae0ddd759a711884f8bbf64421c6261a3eee948cf75d99f4"
+    },
+    {
+      "path": "audit/r02_pairs.py",
+      "size_bytes": 1194,
+      "sha256": "18a1af07ab169316af5bdbc2c624dfc739c76921234e6605a2e9ccfe89cf1a37"
+    },
+    {
+      "path": "audit/r03_pairs.py",
+      "size_bytes": 1717,
+      "sha256": "ed7c7259705f705564e4dcd9233fdf80e7317ac71a01aac8b98b61684c494b78"
+    },
+    {
+      "path": "audit/r07_check.py",
+      "size_bytes": 1375,
+      "sha256": "e8a0008299ee6302073a93671747e32cbf73ce807ec1253ef9a8fd7b7a5167be"
+    }
+  ],
+  "extra_relative_paths_to_package": {
+    "r03_scripts": [
+      {
+        "path": "real/r03/scripts/audit_r01_cycles.py",
+        "size_bytes": 21043,
+        "sha256": "95ec7a0b9779a0c09e170d49386dad8cacb9ed2957bfab8b0e58a54f723078f6",
+        "role": "R03 Stage 1 cycle partitioning audit on 21-subject HAR Dev WALKING (91 segments)"
+      },
+      {
+        "path": "real/r03/scripts/run_har_sync_control.py",
+        "size_bytes": 39562,
+        "sha256": "617d8b0a86953e0f081a817ee780c8628fa34d6327aa42fc4785ba0852f4b664",
+        "role": "R03 Stage 2 core 3-arm Latin-square synchronization permutation control (21 subjects x 12 seeds)"
+      },
+      {
+        "path": "real/r03/scripts/run_backend_extensions.py",
+        "size_bytes": 8073,
+        "sha256": "ff5397b7aea2934c73ff80f20d122f2b3cf96157bce79588bd9a1eedf03f4781",
+        "role": "R03 Stage 3 backend/fallback/excl-seg0154 extensions (4 configurations x 21 subjects x 12 seeds)"
+      },
+      {
+        "path": "real/r03/scripts/audit_and_summarize.py",
+        "size_bytes": 6899,
+        "sha256": "d12c0349e73956ee0598b0861e6bae6fb3bff3f2c78448f10bdab3411c00aebe",
+        "role": "R03 Stage 4 cross-file consistency audit across R03 & R02 MIT-BIH results"
+      }
+    ],
+    "r07_scripts": [
+      {
+        "path": "real/r07/scripts/r07_codecs.py",
+        "size_bytes": 48812,
+        "sha256": "ee1e2ccf10fbab397b961fe513aca46a637ad9ea017be8a501e2ff350e56a9ca",
+        "role": "R07 compact binary {0,1} path codec & LORO LUT codecs (reads 100/101/102.{hea,dat} + SHA256SUMS.txt directly)"
+      },
+      {
+        "path": "real/r07/scripts/stage1_binary_granularity.py",
+        "size_bytes": 24075,
+        "sha256": "70dfdcb7523812a450853ac9e8b9dc110e7e71a669ed5ab8ee8860fd704f285c",
+        "role": "R07 Stage 1 96-block ECG per-cell full cost & bit-exact decode (27 methods x 96 blocks)"
+      },
+      {
+        "path": "real/r07/scripts/stage2_huffman_cost_audit.py",
+        "size_bytes": 23283,
+        "sha256": "ce258b10104ed9f7cd44206d147b30507225fb7b9aa652547e75633697e2b007",
+        "role": "R07 Stage 2 LORO Huffman/Shannon residual pricing cost audit (10,752 bit-exact decodes)"
+      },
+      {
+        "path": "real/r07/scripts/stage3_rate_cpu_and_nonperiodic.py",
+        "size_bytes": 22780,
+        "sha256": "0ed133e217617bf30f9f28782717db2033bc84d7e7766520e685437f33ae1496",
+        "role": "R07 Stage 3 matched-bitrate CPU/Pareto & non-periodic controls (44 methods x 96 blocks)"
+      }
+    ],
+    "mitdb_manifest_reconstruction_note": {
+      "path": "real/r02/data/mitdb/mitdb_manifest.json",
+      "repo_reference_size_bytes": 6546,
+      "repo_reference_sha256": "d98272aac6a30525d0e3ed596d9086addaef98933668d7c5659bedae9b22c7d2",
+      "packaging_status": "NOT_REQUIRED_WHEN_USING_R27_DRIVER",
+      "explanation": "Reconstructed offline from the 6 bundled .hea/.dat files + official SHA256SUMS.txt + RECORDS + frozen dev/test split inside every fresh run tree so no cached metadata file is copied as input. Only needed as a standalone packaged file if calling task3_eval_mitbih.py directly without regenerate_early_rounds.py."
+    },
+    "driver_and_manifest_to_add_at_bundle_root": [
+      "regenerate_early_rounds.py",
+      "early_rounds_manifest.json"
+    ]
+  },
+  "excluded_network_scripts": [
+    {
+      "path": "real/scripts/download_uci_har.py",
+      "reason": "Uses urllib.request to download UCI HAR archive from archive.ics.uci.edu; replaced by SHA-256-verified offline extraction of real/data/uci_har_download.zip."
+    },
+    {
+      "path": "real/r02/scripts/task3_download_mitbih.py (__main__)",
+      "reason": "As __main__, attempts to download 12 records from physionet.org via urllib.request.urlopen; kept strictly import-only for local verify_wfdb_record under hard offline guard."
+    }
+  ],
+  "pipeline_stages": [
+    {
+      "id": "r02_build_mitdb_manifest_offline",
+      "group": "ecg_r02_r07",
+      "kind": "builtin",
+      "description": "Verify 6 bundled MIT-BIH .hea/.dat against official SHA256SUMS.txt + RECORDS + WFDB 16-bit checksums and reconstruct mitdb_manifest.json offline from frozen split."
+    },
+    {
+      "id": "r02_task3_eval_mitbih",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "real/r02/scripts/task3_eval_mitbih.py"
+    },
+    {
+      "id": "audit_ecg",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "audit/ecg.py"
+    },
+    {
+      "id": "audit_ecg_control",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "audit/ecg_control.py"
+    },
+    {
+      "id": "r07_stage1_binary_granularity",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "real/r07/scripts/stage1_binary_granularity.py"
+    },
+    {
+      "id": "r07_stage2_huffman_cost_audit",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "real/r07/scripts/stage2_huffman_cost_audit.py"
+    },
+    {
+      "id": "r07_stage3_rate_cpu_and_nonperiodic",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "real/r07/scripts/stage3_rate_cpu_and_nonperiodic.py"
+    },
+    {
+      "id": "audit_r07_check",
+      "group": "ecg_r02_r07",
+      "kind": "script",
+      "script": "audit/r07_check.py"
+    },
+    {
+      "id": "r01_extract_uci_har_offline",
+      "group": "har_r01_data",
+      "kind": "builtin",
+      "description": "Verify uci_har_download.zip + download_record.json inner-zip SHA-256 and extract UCI HAR .txt files offline."
+    },
+    {
+      "id": "r01_prepare_uci_har",
+      "group": "har_r01_data",
+      "kind": "script",
+      "script": "real/scripts/prepare_uci_har.py"
+    },
+    {
+      "id": "audit_check",
+      "group": "har_r01_data",
+      "kind": "script",
+      "script": "audit/check.py"
+    },
+    {
+      "id": "r02_task2_separation_and_bench",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "real/r02/scripts/task2_separation_and_bench.py"
+    },
+    {
+      "id": "audit_r02_pairs",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "audit/r02_pairs.py"
+    },
+    {
+      "id": "r03_stage1_cycle_audit",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "real/r03/scripts/audit_r01_cycles.py"
+    },
+    {
+      "id": "r03_stage2_har_sync_control",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "real/r03/scripts/run_har_sync_control.py"
+    },
+    {
+      "id": "r03_stage3_backend_extensions",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "real/r03/scripts/run_backend_extensions.py"
+    },
+    {
+      "id": "r03_stage4_audit_and_summarize",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "real/r03/scripts/audit_and_summarize.py"
+    },
+    {
+      "id": "audit_r03_pairs",
+      "group": "r02_r03_perm",
+      "kind": "script",
+      "script": "audit/r03_pairs.py"
+    },
+    {
+      "id": "r01_run_test_eval",
+      "group": "r01_core_eval",
+      "kind": "script",
+      "script": "real/scripts/run_test_eval.py"
+    },
+    {
+      "id": "audit_replay",
+      "group": "r01_core_eval",
+      "kind": "script",
+      "script": "audit/replay.py"
+    },
+    {
+      "id": "r01_run_dev_tuning",
+      "group": "r01_core_eval",
+      "kind": "script",
+      "script": "real/scripts/run_dev_tuning.py"
+    },
+    {
+      "id": "r01_run_destruction_control",
+      "group": "r01_core_eval",
+      "kind": "script",
+      "script": "real/scripts/run_destruction_control.py"
+    },
+    {
+      "id": "r01_diagnose_ceiling",
+      "group": "r01_core_eval",
+      "kind": "script",
+      "script": "real/scripts/diagnose_ceiling.py"
+    },
+    {
+      "id": "r02_task1_low18_audit",
+      "group": "r02_task1_low18",
+      "kind": "script",
+      "script": "real/r02/scripts/task1_low18_audit.py"
+    }
+  ],
+  "generated_results": {
+    "reconstructed_data": [
+      "real/r02/data/mitdb/mitdb_manifest.json",
+      "real/data/uci_har_dedup_segments.npz",
+      "real/data/data_manifest.json"
+    ],
+    "deterministic_exact_sha256_checkpoint": [
+      "real/r02/results/task2_per_subject_dev.csv",
+      "real/r02/results/task3_mitbih_per_subject.csv",
+      "real/r03/results/permutation_schedule.json",
+      "real/r03/results/stage1_cycle_audit_per_segment.csv",
+      "real/r03/results/stage2_core_per_seed.csv",
+      "real/r03/results/stage2_core_per_subject.csv",
+      "real/r03/results/stage2_core_per_subject_per_seed.csv",
+      "real/r03/results/stage3_bitlen_huff_orddelta_fbAdj_per_seed.csv",
+      "real/r03/results/stage3_bitlen_huff_orddelta_fbAdj_per_subject.csv",
+      "real/r03/results/stage3_bitlen_huff_xor_fbAdj_excl_seg0154_per_seed.csv",
+      "real/r03/results/stage3_bitlen_huff_xor_fbAdj_excl_seg0154_per_subject.csv",
+      "real/r03/results/stage3_bitlen_huff_xor_nofb_per_seed.csv",
+      "real/r03/results/stage3_bitlen_huff_xor_nofb_per_subject.csv",
+      "real/r03/results/stage3_bytesplit_zstd_xor_fbAdj_per_seed.csv",
+      "real/r03/results/stage3_bytesplit_zstd_xor_fbAdj_per_subject.csv",
+      "real/r07/results/stage2_cost_comparison.csv",
+      "real/r07/results/stage2_loro_symbol_luts.csv"
+    ],
+    "timing_bearing_stable_metrics_checkpoint": [
+      "real/results/test_f32_6ch_xor_bitlen_huff.json",
+      "real/results/test_f32_6ch_xor_bytesplit_zlib.json",
+      "real/results/test_f32_6ch_xor_bytesplit_zstd.json",
+      "real/r02/results/task1_low18_results.json",
+      "real/r02/results/task2_separation_results.json",
+      "real/r02/results/task3_mitbih_results.json",
+      "real/r07/results/stage1_methods_summary.csv",
+      "real/r07/results/stage1_per_block.csv",
+      "real/r07/results/stage3_rate_cpu_summary.csv"
+    ],
+    "audit_expected_csvs": [
+      {
+        "generated": "audit/ecg.csv",
+        "expected": "expected/ecg.csv"
+      },
+      {
+        "generated": "audit/ecg_control.csv",
+        "expected": "expected/ecg_control.csv"
+      }
+    ],
+    "additional_repo_generated_results": [
+      "real/results/test_f32_6ch_orddelta_bitlen_huff.json",
+      "real/results/test_f32_9ch_xor_bitlen_huff.json",
+      "real/results/test_f32_9ch_xor_bytesplit_zstd.json",
+      "real/results/test_f64_6ch_xor_bitlen_huff.json",
+      "real/results/test_master_summary.json",
+      "real/results/dev_tuning_results.json",
+      "real/results/destruction_control_results.json",
+      "real/results/ceiling_diagnosis.json",
+      "real/r03/results/stage1_cycle_audit.json",
+      "real/r03/results/stage2_core_huff_xor_results.json",
+      "real/r03/results/stage3_backend_extensions.json",
+      "real/r07/results/stage1_summary.json",
+      "real/r07/results/stage2_summary.json",
+      "real/r07/results/stage3_summary.json"
+    ]
+  }
+}

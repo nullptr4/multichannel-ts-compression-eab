@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Portable offline clean regeneration manifest for VLDB2 early data, 462 blocks, Parquet reference, and physical layout containers (R08 -> R09 -> R10 -> R11).",
+  "created_by": "R24 reproducibility acceptance",
+  "created_at": "2026-12-24",
+  "reference_checkpoint": "reproducibility/verify-061551/checksums.json",
+  "runtime_requirements": {
+    "python_minor": "3.14",
+    "assertions_enabled": true,
+    "single_thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    },
+    "reference_libraries": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0",
+      "pyarrow": "26.0.0"
+    }
+  },
+  "frozen_protocol": {
+    "dataset": "UCI ML Repository ID 287 (Single Chest-Mounted Accelerometer, 15 subjects, 52 Hz, 3-axis native int16)",
+    "block_len": 4096,
+    "expected_total_blocks": 462,
+    "expected_total_rows": 1892352,
+    "expected_total_vals": 5677056,
+    "expected_raw_int16_bytes": 11354112,
+    "seg_len": 32,
+    "dp_c": 6.0,
+    "dp_j": 15.0,
+    "lag_binary": [0, 1],
+    "lag_long": [20, 67],
+    "bootstrap_seed": 287,
+    "bootstrap_resamples": 20000,
+    "trace_seed": 287,
+    "parquet_reference_config": "dbp_zstd3 (row_group_size=4096, use_dictionary=False, column_encoding=DELTA_BINARY_PACKED, compression=ZSTD, compression_level=3)",
+    "r10_layouts": [
+      "A_shared_joint",
+      "B_shared_split",
+      "C_indep_binary",
+      "D1_col_indep",
+      "D1D2_blk_split",
+      "D1D2_col_indep"
+    ],
+    "r11_layouts": [
+      "B_shared_col",
+      "C_indep_col",
+      "D1D2_col_col"
+    ]
+  },
+  "raw_inputs": [
+    {
+      "path": "real/r08/data/uci_287_raw.zip",
+      "size_bytes": 11256835,
+      "sha256": "0a056f0032e2e06e7af2309998af21bd3bdeee43bb3c0eff877f54e944198eed",
+      "in_verify_061551": true
+    }
+  ],
+  "frozen_settings": [
+    {
+      "path": "coordination/R08.md",
+      "size_bytes": 2036,
+      "sha256": "5a5d247e8f0e9426b65c76923db4e03ad2cd675792d1f84a05ce6d13906a0138",
+      "in_verify_061551": true
+    }
+  ],
+  "source_files_already_in_checkpoint": [
+    {
+      "path": "real/scripts/slc_codecs.py",
+      "size_bytes": 32122,
+      "sha256": "5f23638728239358ca75dfbb324887803cf86b7d1cbc816a2c62b98c0630af4b"
+    },
+    {
+      "path": "real/r02/scripts/task3_eval_mitbih.py",
+      "size_bytes": 39204,
+      "sha256": "48342685448e8e9eb7e2f66208592474e369b04ee26e8d55165f8443119f5e8a"
+    },
+    {
+      "path": "real/r02/scripts/task3_download_mitbih.py",
+      "size_bytes": 11752,
+      "sha256": "654e90193088fa12b376007860d98b8335f0e41b2ec1c5d1d9f62c963b6843d3",
+      "offline_note": "Imported read-only by task3_eval_mitbih.py for verify_wfdb_record; never executed as __main__; download_url blocked by offline guard."
+    },
+    {
+      "path": "real/r10/scripts/r10_container.py",
+      "size_bytes": 46117,
+      "sha256": "abb381beeddeeb947052c0a1fc8040b52d89fe1f1008d06c01b62d58f0c890f5"
+    },
+    {
+      "path": "real/r11/scripts/r11_container.py",
+      "size_bytes": 41672,
+      "sha256": "d9f03bc6e9a5c01d886b1ad115dcdbe578405f54f503544d4a28a96ee442be3e"
+    },
+    {
+      "path": "real/r11/scripts/stage1_repack_and_hash_audit.py",
+      "size_bytes": 6834,
+      "sha256": "8a5a30a10999b7b6a6581f0d7f3e4df8b20de9486091286efd9ed3184b515bf1"
+    },
+    {
+      "path": "real/r11/scripts/stage2_verify_trace_and_pages.py",
+      "size_bytes": 31046,
+      "sha256": "c82457bcc52e070d72494791e03006f0e20d979c68101ce3288de60734468c8b"
+    },
+    {
+      "path": "real/r11/scripts/stage3_benchmark_timing.py",
+      "size_bytes": 15789,
+      "sha256": "af2f9028fc02173deec557761cf0a2543d63ff84048f5501c072fcd43aaa37b9"
+    },
+    {
+      "path": "real/r11/scripts/stage4_analyze_results.py",
+      "size_bytes": 14329,
+      "sha256": "b9dd8e111f9f7e2e97e3e85808c24c34d6c26729d1ddfae5cf6e0bd544eb98be"
+    },
+    {
+      "path": "audit/r08_raw.py",
+      "size_bytes": 2713,
+      "sha256": "742deee17f10209ff834b01725fabdc6004199d2c62b7d2d5e3c2c7e10e73438"
+    },
+    {
+      "path": "audit/parquet_reads.py",
+      "size_bytes": 3009,
+      "sha256": "7de915a97bc8cc3e69338f4cf19bf0157438db9f677bd6b1a071f69a76d4f283"
+    },
+    {
+      "path": "audit/layout_pages.py",
+      "size_bytes": 2730,
+      "sha256": "d95837e16578c8a2d9edc06ecfd8cb60316aa73884630f8f27d8125e71942725"
+    },
+    {
+      "path": "audit/stripes.py",
+      "size_bytes": 2387,
+      "sha256": "b3c72351763c3ca2ed1be2f30354eb3e64aa50502a9455026b80dcd930d36ff9"
+    },
+    {
+      "path": "audit/placement.py",
+      "size_bytes": 3128,
+      "sha256": "56628f8f6b50f8fb1b7fc8b15ddc45e9df1bfc0fd00278d856ae72f2834dea79"
+    }
+  ],
+  "extra_relative_paths_to_package": {
+    "core_deterministic": [
+      {
+        "path": "real/r08/scripts/stage1_audit_data.py",
+        "size_bytes": 11035,
+        "sha256": "3f634faf587c03b5f038b53d7467528bcab9acd9697def06f8c787a095553300",
+        "role": "R08 CSV audit & 462-block manifest generation"
+      },
+      {
+        "path": "real/r08/scripts/stage2_test_3col_compat.py",
+        "size_bytes": 10988,
+        "sha256": "b4e771f931ebb49046f69e8a2cb6906bdc7ab11b28b22a61f31d28503d94c555",
+        "role": "R08 C=3 codec & path-mode regression test"
+      },
+      {
+        "path": "real/r08/scripts/stage3_eval_all.py",
+        "size_bytes": 12389,
+        "sha256": "83c063058d13522d926915639be0ce78feb4a95224e79b1d08cd31c914baad3b",
+        "role": "R08 462-block encoding/decoding & per_block_metrics.csv"
+      },
+      {
+        "path": "real/r08/scripts/stage4_analyze_stats.py",
+        "size_bytes": 17684,
+        "sha256": "2fb22b87a2ddfb2ecde7d4cad8622aaae093d59061194e4e1c337a353cedb53f",
+        "role": "R08 20k-bootstrap summary_metrics.json & per_subject_summary.csv"
+      },
+      {
+        "path": "real/r09/scripts/stage1_uci287_parquet_audit.py",
+        "size_bytes": 19481,
+        "sha256": "6b2827420f3a7e64ac8a6423106ce4efa72760aed1228a26467e88995bc23554",
+        "role": "R09 10-config Parquet byte accounting & bit-exact verification"
+      },
+      {
+        "path": "real/r10/scripts/stage1_build_and_audit.py",
+        "size_bytes": 15056,
+        "sha256": "3ef64ac9fc798977bddbb50b0213156ea4163c9b77699a9c93282873fee2e2ea",
+        "role": "R10 90-file .r10p serialization & per_block_bytes.csv"
+      },
+      {
+        "path": "real/r10/scripts/stage2_verify_and_trace.py",
+        "size_bytes": 25093,
+        "sha256": "f176c477d3778ae595183ef5c1e759b3ac2bec4a363f946ce4cade3e4a989226",
+        "role": "R10 14,148 bit-exact checks & trace_summary.csv"
+      }
+    ],
+    "optional_with_timing": [
+      {
+        "path": "real/r08/scripts/stage3_cpu_bench.py",
+        "size_bytes": 11293,
+        "sha256": "98fb87e06b52c83a2fb47197316e8c03c6f0e07565dfabbf1f822547c7e282a6",
+        "role": "R08 R=5 CPU encode/decode benchmark (cpu_bench.json embedded in summary_metrics.json)"
+      },
+      {
+        "path": "real/r09/scripts/stage2_uci287_parquet_bench.py",
+        "size_bytes": 19090,
+        "sha256": "f655f112dc6d6bb188cc65ab0901dee4c665389f07f99a34982af6b5e5842c79",
+        "role": "R09 R=5 Parquet benchmark (uci287_bench_summary.csv)"
+      },
+      {
+        "path": "real/r10/scripts/stage3_benchmark_timing.py",
+        "size_bytes": 16750,
+        "sha256": "717511becafb55f26ebf35468bfd13caf1a2c20810322ceb519a702bd702fd2b",
+        "role": "R10 R=5 layout timing benchmark (bench_summary.csv)"
+      },
+      {
+        "path": "real/r10/scripts/stage4_analyze_crossover.py",
+        "size_bytes": 26823,
+        "sha256": "346bb5a84b69649f14861304ffabe824f560e51e559cb37a720e6f31b190e30c",
+        "role": "R10 crossover q* & 3-way Parquet comparison (requires stage3 bench_summary.csv + audit/parquet_reads.csv)"
+      }
+    ],
+    "driver_and_manifest_to_add_at_bundle_root": [
+      "regenerate_layout.py",
+      "layout_manifest.json"
+    ]
+  },
+  "excluded_network_scripts": [
+    {
+      "path": "real/r08/scripts/stage1_download.py",
+      "reason": "Unconditionally invokes urllib.request.urlopen against archive.ics.uci.edu (page/API/dir listing/HEAD probes) even when uci_287_raw.zip already exists. Replaced by offline SHA-256-verified zipfile extraction inside regenerate_layout.py and blocked by socket/urllib monkey-patch."
+    }
+  ],
+  "pipeline_stages": [
+    {
+      "id": "r08_extract_offline",
+      "kind": "builtin",
+      "timing_only": false,
+      "description": "Verify uci_287_raw.zip SHA-256 and extract 15 subject CSVs + README locally without network."
+    },
+    {
+      "id": "r08_stage1_audit",
+      "kind": "script",
+      "script": "real/r08/scripts/stage1_audit_data.py",
+      "timing_only": false
+    },
+    {
+      "id": "r08_stage2_compat",
+      "kind": "script",
+      "script": "real/r08/scripts/stage2_test_3col_compat.py",
+      "timing_only": false
+    },
+    {
+      "id": "r08_stage3_eval",
+      "kind": "script",
+      "script": "real/r08/scripts/stage3_eval_all.py",
+      "timing_only": false
+    },
+    {
+      "id": "r08_stage3_cpu_bench",
+      "kind": "script",
+      "script": "real/r08/scripts/stage3_cpu_bench.py",
+      "timing_only": true
+    },
+    {
+      "id": "r08_stage4_stats",
+      "kind": "script",
+      "script": "real/r08/scripts/stage4_analyze_stats.py",
+      "timing_only": false
+    },
+    {
+      "id": "audit_r08_raw",
+      "kind": "script",
+      "script": "audit/r08_raw.py",
+      "timing_only": false
+    },
+    {
+      "id": "r09_stage1_parquet_audit",
+      "kind": "script",
+      "script": "real/r09/scripts/stage1_uci287_parquet_audit.py",
+      "timing_only": false
+    },
+    {
+      "id": "audit_parquet_reads",
+      "kind": "script",
+      "script": "audit/parquet_reads.py",
+      "timing_only": false
+    },
+    {
+      "id": "r09_stage2_parquet_bench",
+      "kind": "script",
+      "script": "real/r09/scripts/stage2_uci287_parquet_bench.py",
+      "timing_only": true
+    },
+    {
+      "id": "r10_stage1_build",
+      "kind": "script",
+      "script": "real/r10/scripts/stage1_build_and_audit.py",
+      "timing_only": false
+    },
+    {
+      "id": "r10_stage2_trace",
+      "kind": "script",
+      "script": "real/r10/scripts/stage2_verify_and_trace.py",
+      "timing_only": false
+    },
+    {
+      "id": "audit_layout_pages",
+      "kind": "script",
+      "script": "audit/layout_pages.py",
+      "timing_only": false
+    },
+    {
+      "id": "audit_stripes",
+      "kind": "script",
+      "script": "audit/stripes.py",
+      "timing_only": false
+    },
+    {
+      "id": "r10_stage3_timing",
+      "kind": "script",
+      "script": "real/r10/scripts/stage3_benchmark_timing.py",
+      "timing_only": true
+    },
+    {
+      "id": "r10_stage4_crossover",
+      "kind": "script",
+      "script": "real/r10/scripts/stage4_analyze_crossover.py",
+      "timing_only": true
+    },
+    {
+      "id": "r11_stage1_repack",
+      "kind": "script",
+      "script": "real/r11/scripts/stage1_repack_and_hash_audit.py",
+      "timing_only": false
+    },
+    {
+      "id": "r11_stage2_trace_pages",
+      "kind": "script",
+      "script": "real/r11/scripts/stage2_verify_trace_and_pages.py",
+      "timing_only": false
+    },
+    {
+      "id": "audit_placement",
+      "kind": "script",
+      "script": "audit/placement.py",
+      "timing_only": false
+    },
+    {
+      "id": "r11_stage3_timing",
+      "kind": "script",
+      "script": "real/r11/scripts/stage3_benchmark_timing.py",
+      "timing_only": true
+    },
+    {
+      "id": "r11_stage4_analysis",
+      "kind": "script",
+      "script": "real/r11/scripts/stage4_analyze_results.py",
+      "timing_only": true
+    }
+  ],
+  "expected_checkpoint_outputs": {
+    "deterministic_exact_sha256": [
+      "real/r08/results/per_block_metrics.csv",
+      "real/r09/results/uci287_per_subject_bytes.csv",
+      "real/r10/results/per_block_bytes.csv",
+      "real/r10/results/trace_summary.csv",
+      "real/r11/results/repack_per_subject.csv",
+      "real/r11/results/slice_hash_per_block.csv",
+      "real/r11/results/trace_per_subject.csv",
+      "real/r11/results/trace_per_block.csv"
+    ],
+    "deterministic_exact_sha256_globs": [
+      "real/r10/files/*/*.r10p",
+      "real/r11/files/*/*.r11p"
+    ],
+    "timing_bearing_stable_metrics": [
+      "real/r08/results/summary_metrics.json",
+      "real/r09/results/uci287_bench_summary.csv"
+    ]
+  }
+}

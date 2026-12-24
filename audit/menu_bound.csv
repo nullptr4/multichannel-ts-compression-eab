@@ -1,0 +1,8 @@
+data,external_discount,blocks,optional_before,with_external,optional_saved,wins,subjects_winning,largest_block_gain
+ECG,0,96,18,394798,18,6,1,5
+ECG,44,96,18,392765,18,6,1,5
+ECG,86,96,18,390495,15,5,1,5
+chest,0,462,8695,3642491,522,14,8,155
+chest,44,462,8695,3627362,344,10,6,111
+chest,86,462,8695,3609736,209,6,4,69
+power,0,462,861,696488,0,0,0,0

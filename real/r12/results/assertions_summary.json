@@ -1,0 +1,87 @@
+{
+  "input_hashes": {
+    "ECG": "e8b6018203deae9fd68cd197714901863f04f10b7482d3f32ad4462f2beee98c",
+    "chest": "4b24cd72a3279997d096f051e0e5fff34a2e6f4b0202baecbb68976237812628"
+  },
+  "unit_edge_case_assertions": 16,
+  "r02_gold_factorial_matches": 3348,
+  "r02_bitexact_assertions": 7812,
+  "rice_bitexact_assertions": 29016,
+  "total_bitexact_assertions": 36828,
+  "failures": 0,
+  "elapsed_sec": 105.22,
+  "rice_timing": {
+    "ECG": {
+      "binary_S32_rice": {
+        "n_reps": 3,
+        "enc_wall_ms_runs": [
+          143.01,
+          90.88,
+          100.71
+        ],
+        "enc_wall_ms_median": 100.71,
+        "enc_mb_s_median": 14.895,
+        "dec_wall_ms_runs": [
+          24.99,
+          25.64,
+          33.29
+        ],
+        "dec_wall_ms_median": 25.64,
+        "dec_mb_s_median": 58.51
+      },
+      "expanded_S32_rice": {
+        "n_reps": 3,
+        "enc_wall_ms_runs": [
+          1432.38,
+          1399.4,
+          1345.37
+        ],
+        "enc_wall_ms_median": 1399.4,
+        "enc_mb_s_median": 1.072,
+        "dec_wall_ms_runs": [
+          28.69,
+          23.11,
+          26.68
+        ],
+        "dec_wall_ms_median": 26.68,
+        "dec_mb_s_median": 56.213
+      }
+    },
+    "chest": {
+      "binary_S32_rice": {
+        "n_reps": 3,
+        "enc_wall_ms_runs": [
+          551.31,
+          571.97,
+          565.58
+        ],
+        "enc_wall_ms_median": 565.58,
+        "enc_mb_s_median": 19.145,
+        "dec_wall_ms_runs": [
+          76.67,
+          78.57,
+          77.24
+        ],
+        "dec_wall_ms_median": 77.24,
+        "dec_mb_s_median": 140.192
+      },
+      "expanded_S32_rice": {
+        "n_reps": 3,
+        "enc_wall_ms_runs": [
+          2552.35,
+          2508.41,
+          2502.58
+        ],
+        "enc_wall_ms_median": 2508.41,
+        "enc_mb_s_median": 4.317,
+        "dec_wall_ms_runs": [
+          100.99,
+          95.51,
+          99.84
+        ],
+        "dec_wall_ms_median": 99.84,
+        "dec_mb_s_median": 108.451
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "n_blocks": 462,
+  "n_segments_with_blocks": 66,
+  "raw_bytes_total": 11354112,
+  "n_values_total": 5677056,
+  "assertions_passed": 7458,
+  "soundfile_version": "0.14.0",
+  "libsndfile_version": "1.2.2",
+  "flac_nominal_sample_rate_hz": 1,
+  "block_baselines": {
+    "raw_uncompressed": {
+      "total_bytes": 11354112,
+      "bits_per_val": 16.0,
+      "compression_ratio": 1.0
+    },
+    "raw_bitlen_huff": {
+      "total_bytes": 1762490,
+      "bits_per_val": 2.4837,
+      "compression_ratio": 6.4421,
+      "total_enc_s": 0.1104,
+      "total_dec_s": 0.0647
+    },
+    "raw_zstd3": {
+      "total_bytes": 696026,
+      "bits_per_val": 0.9808,
+      "compression_ratio": 16.3128,
+      "total_enc_s": 0.0276,
+      "total_dec_s": 0.0152
+    },
+    "d1_bitlen_huff": {
+      "total_bytes": 1145154,
+      "bits_per_val": 1.6137,
+      "compression_ratio": 9.9149,
+      "total_enc_s": 0.0933,
+      "total_dec_s": 0.0611
+    },
+    "d1_zstd3": {
+      "total_bytes": 746057,
+      "bits_per_val": 1.0513,
+      "compression_ratio": 15.2188,
+      "total_enc_s": 0.0225,
+      "total_dec_s": 0.0137
+    },
+    "d2_bitlen_huff": {
+      "total_bytes": 1437563,
+      "bits_per_val": 2.0258,
+      "compression_ratio": 7.8982,
+      "total_enc_s": 0.0918,
+      "total_dec_s": 0.0645
+    },
+    "d1_d2_best_fb": {
+      "total_bytes": 1145616,
+      "bits_per_val": 1.6144,
+      "compression_ratio": 9.9109
+    },
+    "col_rle_varint": {
+      "total_bytes": 2645455,
+      "bits_per_val": 3.7279,
+      "compression_ratio": 4.2919,
+      "total_enc_s": 0.0115,
+      "total_dec_s": 0.0104
+    },
+    "col_rle_huff": {
+      "total_bytes": 1070790,
+      "bits_per_val": 1.5089,
+      "compression_ratio": 10.6035,
+      "total_enc_s": 0.113,
+      "total_dec_s": 0.0762
+    },
+    "flac_blk_3ch_lvl5": {
+      "total_bytes": 1214949,
+      "bits_per_val": 1.7121,
+      "compression_ratio": 9.3453,
+      "total_enc_s": 0.1604,
+      "total_dec_s": 0.0684,
+      "total_hdr_bytes": 39732
+    },
+    "flac_blk_3ch_lvl8": {
+      "total_bytes": 1207643,
+      "bits_per_val": 1.7018,
+      "compression_ratio": 9.4019,
+      "total_enc_s": 0.2733,
+      "total_dec_s": 0.0546,
+      "total_hdr_bytes": 39732
+    },
+    "flac_blk_mono_lvl5": {
+      "total_bytes": 1304051,
+      "bits_per_val": 1.8376,
+      "compression_ratio": 8.7068,
+      "total_enc_s": 0.1817,
+      "total_dec_s": 0.0868,
+      "total_hdr_bytes": 119196
+    },
+    "flac_blk_mono_lvl8": {
+      "total_bytes": 1296746,
+      "bits_per_val": 1.8273,
+      "compression_ratio": 8.7558,
+      "total_enc_s": 0.3258,
+      "total_dec_s": 0.088,
+      "total_hdr_bytes": 119196
+    }
+  },
+  "segment_flac_baselines": {
+    "flac_seg_3ch_lvl5": {
+      "total_bytes": 1180893,
+      "total_hdr_bytes": 5676,
+      "bits_per_val": 1.6641,
+      "compression_ratio": 9.6149,
+      "total_enc_s": 0.1046,
+      "total_dec_s": 0.0303
+    },
+    "flac_seg_3ch_lvl8": {
+      "total_bytes": 1173587,
+      "total_hdr_bytes": 5676,
+      "bits_per_val": 1.6538,
+      "compression_ratio": 9.6747,
+      "total_enc_s": 0.2519,
+      "total_dec_s": 0.0315
+    },
+    "flac_seg_mono_lvl5": {
+      "total_bytes": 1201883,
+      "total_hdr_bytes": 17028,
+      "bits_per_val": 1.6937,
+      "compression_ratio": 9.4469,
+      "total_enc_s": 0.116,
+      "total_dec_s": 0.0363
+    },
+    "flac_seg_mono_lvl8": {
+      "total_bytes": 1194578,
+      "total_hdr_bytes": 17028,
+      "bits_per_val": 1.6834,
+      "compression_ratio": 9.5047,
+      "total_enc_s": 0.2692,
+      "total_dec_s": 0.0397
+    }
+  },
+  "elapsed_seconds": 5.85
+}

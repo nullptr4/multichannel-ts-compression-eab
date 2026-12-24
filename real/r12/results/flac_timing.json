@@ -1,0 +1,486 @@
+{
+  "ECG": {
+    "per_subject_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 3,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          24.249,
+          26.698,
+          24.3,
+          26.262,
+          24.286
+        ],
+        "enc_wall_ms_median": 24.3,
+        "enc_wall_ms_mean": 25.159,
+        "enc_wall_ms_std": 1.216,
+        "enc_cpu_ms_median": 31.25,
+        "enc_throughput_mb_s_median": 61.729,
+        "dec_wall_ms_runs": [
+          4.541,
+          4.384,
+          4.466,
+          4.398,
+          4.356
+        ],
+        "dec_wall_ms_median": 4.398,
+        "dec_wall_ms_mean": 4.429,
+        "dec_wall_ms_std": 0.075,
+        "dec_cpu_ms_median": 0.0,
+        "dec_throughput_mb_s_median": 341.049
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 3,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          67.973,
+          70.937,
+          67.984,
+          70.643,
+          70.014
+        ],
+        "enc_wall_ms_median": 70.014,
+        "enc_wall_ms_mean": 69.51,
+        "enc_wall_ms_std": 1.437,
+        "enc_cpu_ms_median": 62.5,
+        "enc_throughput_mb_s_median": 21.424,
+        "dec_wall_ms_runs": [
+          7.135,
+          4.946,
+          4.813,
+          4.761,
+          4.74
+        ],
+        "dec_wall_ms_median": 4.813,
+        "dec_wall_ms_mean": 5.279,
+        "dec_wall_ms_std": 1.041,
+        "dec_cpu_ms_median": 0.0,
+        "dec_throughput_mb_s_median": 311.643
+      }
+    },
+    "per_column_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 6,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          15.344,
+          15.528,
+          17.642,
+          14.782,
+          15.292
+        ],
+        "enc_wall_ms_median": 15.344,
+        "enc_wall_ms_mean": 15.718,
+        "enc_wall_ms_std": 1.111,
+        "enc_cpu_ms_median": 15.625,
+        "enc_throughput_mb_s_median": 97.761,
+        "dec_wall_ms_runs": [
+          5.349,
+          4.905,
+          4.824,
+          4.853,
+          4.898
+        ],
+        "dec_wall_ms_median": 4.898,
+        "dec_wall_ms_mean": 4.966,
+        "dec_wall_ms_std": 0.217,
+        "dec_cpu_ms_median": 0.0,
+        "dec_throughput_mb_s_median": 306.266
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 6,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          39.485,
+          36.663,
+          38.932,
+          37.014,
+          36.802
+        ],
+        "enc_wall_ms_median": 37.014,
+        "enc_wall_ms_mean": 37.78,
+        "enc_wall_ms_std": 1.325,
+        "enc_cpu_ms_median": 31.25,
+        "enc_throughput_mb_s_median": 40.525,
+        "dec_wall_ms_runs": [
+          5.222,
+          5.214,
+          5.138,
+          5.076,
+          5.174
+        ],
+        "dec_wall_ms_median": 5.174,
+        "dec_wall_ms_mean": 5.165,
+        "dec_wall_ms_std": 0.06,
+        "dec_cpu_ms_median": 0.0,
+        "dec_throughput_mb_s_median": 289.9
+      }
+    },
+    "per_4096_block_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 96,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          28.217,
+          28.099,
+          28.173,
+          27.761,
+          29.027
+        ],
+        "enc_wall_ms_median": 28.173,
+        "enc_wall_ms_mean": 28.255,
+        "enc_wall_ms_std": 0.467,
+        "enc_cpu_ms_median": 31.25,
+        "enc_throughput_mb_s_median": 53.242,
+        "dec_wall_ms_runs": [
+          10.244,
+          7.316,
+          6.945,
+          7.114,
+          6.991
+        ],
+        "dec_wall_ms_median": 7.114,
+        "dec_wall_ms_mean": 7.722,
+        "dec_wall_ms_std": 1.417,
+        "dec_cpu_ms_median": 15.625,
+        "dec_throughput_mb_s_median": 210.861
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 96,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          69.36,
+          72.256,
+          70.913,
+          69.732,
+          69.012
+        ],
+        "enc_wall_ms_median": 69.732,
+        "enc_wall_ms_mean": 70.255,
+        "enc_wall_ms_std": 1.328,
+        "enc_cpu_ms_median": 62.5,
+        "enc_throughput_mb_s_median": 21.511,
+        "dec_wall_ms_runs": [
+          7.425,
+          7.49,
+          10.314,
+          7.853,
+          8.231
+        ],
+        "dec_wall_ms_median": 7.853,
+        "dec_wall_ms_mean": 8.263,
+        "dec_wall_ms_std": 1.191,
+        "dec_cpu_ms_median": 15.625,
+        "dec_throughput_mb_s_median": 191.003
+      }
+    },
+    "per_4096_col_mono": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 192,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          22.831,
+          22.562,
+          22.248,
+          24.73,
+          22.672
+        ],
+        "enc_wall_ms_median": 22.672,
+        "enc_wall_ms_mean": 23.009,
+        "enc_wall_ms_std": 0.986,
+        "enc_cpu_ms_median": 15.625,
+        "enc_throughput_mb_s_median": 66.16,
+        "dec_wall_ms_runs": [
+          12.526,
+          10.114,
+          9.707,
+          10.181,
+          9.798
+        ],
+        "dec_wall_ms_median": 10.114,
+        "dec_wall_ms_mean": 10.465,
+        "dec_wall_ms_std": 1.169,
+        "dec_cpu_ms_median": 15.625,
+        "dec_throughput_mb_s_median": 148.305
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 192,
+        "raw_bytes": 1572864,
+        "enc_wall_ms_runs": [
+          45.49,
+          43.6,
+          45.151,
+          42.596,
+          45.349
+        ],
+        "enc_wall_ms_median": 45.151,
+        "enc_wall_ms_mean": 44.437,
+        "enc_wall_ms_std": 1.279,
+        "enc_cpu_ms_median": 46.875,
+        "enc_throughput_mb_s_median": 33.222,
+        "dec_wall_ms_runs": [
+          10.015,
+          12.305,
+          10.007,
+          9.918,
+          10.07
+        ],
+        "dec_wall_ms_median": 10.015,
+        "dec_wall_ms_mean": 10.463,
+        "dec_wall_ms_std": 1.031,
+        "dec_cpu_ms_median": 15.625,
+        "dec_throughput_mb_s_median": 149.775
+      }
+    }
+  },
+  "chest": {
+    "per_subject_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 15,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          108.687,
+          104.277,
+          105.308,
+          104.374,
+          104.74
+        ],
+        "enc_wall_ms_median": 104.74,
+        "enc_wall_ms_mean": 105.477,
+        "enc_wall_ms_std": 1.839,
+        "enc_cpu_ms_median": 109.375,
+        "enc_throughput_mb_s_median": 103.381,
+        "dec_wall_ms_runs": [
+          32.183,
+          28.622,
+          30.758,
+          29.044,
+          28.384
+        ],
+        "dec_wall_ms_median": 29.044,
+        "dec_wall_ms_mean": 29.798,
+        "dec_wall_ms_std": 1.625,
+        "dec_cpu_ms_median": 31.25,
+        "dec_throughput_mb_s_median": 372.817
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 15,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          258.276,
+          275.208,
+          272.259,
+          276.062,
+          271.557
+        ],
+        "enc_wall_ms_median": 272.259,
+        "enc_wall_ms_mean": 270.672,
+        "enc_wall_ms_std": 7.187,
+        "enc_cpu_ms_median": 265.625,
+        "enc_throughput_mb_s_median": 39.771,
+        "dec_wall_ms_runs": [
+          32.924,
+          34.599,
+          34.365,
+          32.934,
+          32.665
+        ],
+        "dec_wall_ms_median": 32.934,
+        "dec_wall_ms_mean": 33.497,
+        "dec_wall_ms_std": 0.909,
+        "dec_cpu_ms_median": 31.25,
+        "dec_throughput_mb_s_median": 328.782
+      }
+    },
+    "per_column_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 45,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          103.701,
+          109.232,
+          104.701,
+          103.923,
+          106.036
+        ],
+        "enc_wall_ms_median": 104.701,
+        "enc_wall_ms_mean": 105.519,
+        "enc_wall_ms_std": 2.268,
+        "enc_cpu_ms_median": 109.375,
+        "enc_throughput_mb_s_median": 103.419,
+        "dec_wall_ms_runs": [
+          35.593,
+          33.754,
+          33.082,
+          34.787,
+          32.563
+        ],
+        "dec_wall_ms_median": 33.754,
+        "dec_wall_ms_mean": 33.956,
+        "dec_wall_ms_std": 1.237,
+        "dec_cpu_ms_median": 31.25,
+        "dec_throughput_mb_s_median": 320.795
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 45,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          274.395,
+          278.492,
+          279.248,
+          259.729,
+          263.455
+        ],
+        "enc_wall_ms_median": 274.395,
+        "enc_wall_ms_mean": 271.064,
+        "enc_wall_ms_std": 8.939,
+        "enc_cpu_ms_median": 265.625,
+        "enc_throughput_mb_s_median": 39.462,
+        "dec_wall_ms_runs": [
+          35.122,
+          34.643,
+          38.233,
+          35.759,
+          38.554
+        ],
+        "dec_wall_ms_median": 35.759,
+        "dec_wall_ms_mean": 36.462,
+        "dec_wall_ms_std": 1.811,
+        "dec_cpu_ms_median": 31.25,
+        "dec_throughput_mb_s_median": 302.811
+      }
+    },
+    "per_4096_block_stream": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 462,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          136.975,
+          126.286,
+          123.176,
+          126.901,
+          123.366
+        ],
+        "enc_wall_ms_median": 126.286,
+        "enc_wall_ms_mean": 127.341,
+        "enc_wall_ms_std": 5.641,
+        "enc_cpu_ms_median": 125.0,
+        "enc_throughput_mb_s_median": 85.743,
+        "dec_wall_ms_runs": [
+          50.722,
+          49.256,
+          46.514,
+          49.565,
+          49.734
+        ],
+        "dec_wall_ms_median": 49.565,
+        "dec_wall_ms_mean": 49.158,
+        "dec_wall_ms_std": 1.577,
+        "dec_cpu_ms_median": 46.875,
+        "dec_throughput_mb_s_median": 218.465
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 462,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          270.498,
+          286.83,
+          288.188,
+          289.276,
+          291.046
+        ],
+        "enc_wall_ms_median": 288.188,
+        "enc_wall_ms_mean": 285.168,
+        "enc_wall_ms_std": 8.345,
+        "enc_cpu_ms_median": 281.25,
+        "enc_throughput_mb_s_median": 37.573,
+        "dec_wall_ms_runs": [
+          48.965,
+          47.866,
+          50.556,
+          50.946,
+          50.631
+        ],
+        "dec_wall_ms_median": 50.556,
+        "dec_wall_ms_mean": 49.793,
+        "dec_wall_ms_std": 1.324,
+        "dec_cpu_ms_median": 46.875,
+        "dec_throughput_mb_s_median": 214.18
+      }
+    },
+    "per_4096_col_mono": {
+      "sf_default_L5": {
+        "n_reps": 5,
+        "n_streams": 1386,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          161.385,
+          155.576,
+          164.893,
+          165.516,
+          166.699
+        ],
+        "enc_wall_ms_median": 164.893,
+        "enc_wall_ms_mean": 162.814,
+        "enc_wall_ms_std": 4.504,
+        "enc_cpu_ms_median": 171.875,
+        "enc_throughput_mb_s_median": 65.667,
+        "dec_wall_ms_runs": [
+          69.168,
+          69.457,
+          71.508,
+          70.145,
+          68.723
+        ],
+        "dec_wall_ms_median": 69.457,
+        "dec_wall_ms_mean": 69.8,
+        "dec_wall_ms_std": 1.086,
+        "dec_cpu_ms_median": 62.5,
+        "dec_throughput_mb_s_median": 155.897
+      },
+      "sf_max_L8": {
+        "n_reps": 5,
+        "n_streams": 1386,
+        "raw_bytes": 11354112,
+        "enc_wall_ms_runs": [
+          310.335,
+          303.383,
+          332.058,
+          331.818,
+          336.227
+        ],
+        "enc_wall_ms_median": 331.818,
+        "enc_wall_ms_mean": 322.764,
+        "enc_wall_ms_std": 14.83,
+        "enc_cpu_ms_median": 328.125,
+        "enc_throughput_mb_s_median": 32.633,
+        "dec_wall_ms_runs": [
+          81.287,
+          75.724,
+          80.529,
+          82.267,
+          78.926
+        ],
+        "dec_wall_ms_median": 80.529,
+        "dec_wall_ms_mean": 79.747,
+        "dec_wall_ms_std": 2.559,
+        "dec_cpu_ms_median": 78.125,
+        "dec_throughput_mb_s_median": 134.462
+      }
+    }
+  }
+}

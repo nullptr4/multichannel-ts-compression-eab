@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "dataset_name": "UCI Human Activity Recognition Using Smartphones (Inertial Signals)",
+  "citation": "Anguita et al., A Public Domain Dataset for Human Activity Recognition Using Smartphones, ESANN 2013",
+  "outer_zip_path": "uci_har_download.zip",
+  "outer_zip_size_bytes": 61005872,
+  "outer_zip_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "inner_zips": [
+    {
+      "path": "uci_har_extracted\\UCI HAR Dataset.zip",
+      "size_bytes": 60999314,
+      "sha256": "2045e435c955214b38145fb5fa00776c72814f01b203fec405152dac7d5bfeb0"
+    }
+  ],
+  "dataset_root": "uci_har_extracted\\UCI HAR Dataset",
+  "download_meta": {
+    "requested_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+    "final_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+    "http_status": 200,
+    "content_length_header": null,
+    "bytes_written": 61005872,
+    "elapsed_sec": 1708.58,
+    "downloaded_at_utc": "2026-12-23T15:25:32.915754+00:00"
+  },
+  "attempts": [
+    {
+      "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+      "status": "ok",
+      "meta": {
+        "requested_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+        "final_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+        "http_status": 200,
+        "content_length_header": null,
+        "bytes_written": 61005872,
+        "elapsed_sec": 1708.58,
+        "downloaded_at_utc": "2026-12-23T15:25:32.915754+00:00"
+      }
+    }
+  ]
+}

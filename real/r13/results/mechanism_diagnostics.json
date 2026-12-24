@@ -1,0 +1,428 @@
+{
+  "history_window_check_exp32": {
+    "total_segments_all_blocks": 59136,
+    "total_long_lag_segments": 2417,
+    "seg_0_to_43_no_history_count": 1056,
+    "seg_44_to_45_partial_history_count": 48,
+    "seg_46_to_127_full_history_count": 1313,
+    "no_history_segment_share_of_block_pct": 34.375,
+    "partial_history_segment_share_of_block_pct": 1.5625,
+    "full_history_segment_share_of_block_pct": 64.0625,
+    "long_lag_rate_inside_full_history_pct": 3.4658,
+    "top_chosen_lags": [
+      {
+        "lag_min": 1430,
+        "count": 162
+      },
+      {
+        "lag_min": 1428,
+        "count": 120
+      },
+      {
+        "lag_min": 1460,
+        "count": 114
+      },
+      {
+        "lag_min": 1417,
+        "count": 103
+      },
+      {
+        "lag_min": 1416,
+        "count": 84
+      },
+      {
+        "lag_min": 1451,
+        "count": 84
+      },
+      {
+        "lag_min": 1439,
+        "count": 80
+      },
+      {
+        "lag_min": 1462,
+        "count": 79
+      },
+      {
+        "lag_min": 1442,
+        "count": 79
+      },
+      {
+        "lag_min": 1446,
+        "count": 78
+      },
+      {
+        "lag_min": 1441,
+        "count": 76
+      },
+      {
+        "lag_min": 1458,
+        "count": 76
+      }
+    ]
+  },
+  "profile_by_season": {
+    "DJF_Winter": {
+      "n_blocks": 109,
+      "sm_nonzero_rate": {
+        "SM1": 0.0853,
+        "SM2": 0.2347,
+        "SM3": 0.4973
+      },
+      "sm_mean_wh": {
+        "SM1": 1.2547,
+        "SM2": 1.4898,
+        "SM3": 7.5563
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0531,
+        "SM2": 0.1833,
+        "SM3": 0.2975
+      },
+      "lag1440_strictly_closer_than_d1_pct": 4.3033,
+      "d1_strictly_closer_than_lag1440_pct": 29.0101,
+      "sm3_lag1440_strictly_closer_pct": 8.4417
+    },
+    "MAM_Spring": {
+      "n_blocks": 122,
+      "sm_nonzero_rate": {
+        "SM1": 0.0866,
+        "SM2": 0.3047,
+        "SM3": 0.6042
+      },
+      "sm_mean_wh": {
+        "SM1": 1.173,
+        "SM2": 1.3669,
+        "SM3": 6.8498
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0528,
+        "SM2": 0.2078,
+        "SM3": 0.4414
+      },
+      "lag1440_strictly_closer_than_d1_pct": 6.0372,
+      "d1_strictly_closer_than_lag1440_pct": 31.8274,
+      "sm3_lag1440_strictly_closer_pct": 13.3616
+    },
+    "JJA_Summer": {
+      "n_blocks": 116,
+      "sm_nonzero_rate": {
+        "SM1": 0.0661,
+        "SM2": 0.3405,
+        "SM3": 0.6258
+      },
+      "sm_mean_wh": {
+        "SM1": 0.8246,
+        "SM2": 0.9976,
+        "SM3": 4.7394
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0393,
+        "SM2": 0.231,
+        "SM3": 0.5413
+      },
+      "lag1440_strictly_closer_than_d1_pct": 8.2753,
+      "d1_strictly_closer_than_lag1440_pct": 27.6922,
+      "sm3_lag1440_strictly_closer_pct": 18.428
+    },
+    "SON_Autumn": {
+      "n_blocks": 115,
+      "sm_nonzero_rate": {
+        "SM1": 0.0877,
+        "SM2": 0.3132,
+        "SM3": 0.6098
+      },
+      "sm_mean_wh": {
+        "SM1": 1.1585,
+        "SM2": 1.3525,
+        "SM3": 6.6143
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0524,
+        "SM2": 0.2121,
+        "SM3": 0.4586
+      },
+      "lag1440_strictly_closer_than_d1_pct": 6.2968,
+      "d1_strictly_closer_than_lag1440_pct": 31.0898,
+      "sm3_lag1440_strictly_closer_pct": 13.7169
+    }
+  },
+  "profile_by_year": {
+    "2006": {
+      "n_blocks": 5,
+      "sm_nonzero_rate": {
+        "SM1": 0.0685,
+        "SM2": 0.2753,
+        "SM3": 0.4056
+      },
+      "sm_mean_wh": {
+        "SM1": 1.2705,
+        "SM2": 2.0426,
+        "SM3": 7.0595
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0448,
+        "SM2": 0.2237,
+        "SM3": 0.2235
+      },
+      "lag1440_strictly_closer_than_d1_pct": 3.6546,
+      "d1_strictly_closer_than_lag1440_pct": 29.616,
+      "sm3_lag1440_strictly_closer_pct": 5.1657
+    },
+    "2007": {
+      "n_blocks": 116,
+      "sm_nonzero_rate": {
+        "SM1": 0.0836,
+        "SM2": 0.2942,
+        "SM3": 0.3352
+      },
+      "sm_mean_wh": {
+        "SM1": 1.2117,
+        "SM2": 1.6298,
+        "SM3": 5.7869
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0524,
+        "SM2": 0.2153,
+        "SM3": 0.1834
+      },
+      "lag1440_strictly_closer_than_d1_pct": 3.5005,
+      "d1_strictly_closer_than_lag1440_pct": 27.7636,
+      "sm3_lag1440_strictly_closer_pct": 4.6849
+    },
+    "2008": {
+      "n_blocks": 120,
+      "sm_nonzero_rate": {
+        "SM1": 0.0795,
+        "SM2": 0.2708,
+        "SM3": 0.588
+      },
+      "sm_mean_wh": {
+        "SM1": 1.0999,
+        "SM2": 1.268,
+        "SM3": 5.9831
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.048,
+        "SM2": 0.2007,
+        "SM3": 0.4412
+      },
+      "lag1440_strictly_closer_than_d1_pct": 6.2764,
+      "d1_strictly_closer_than_lag1440_pct": 29.0632,
+      "sm3_lag1440_strictly_closer_pct": 14.1748
+    },
+    "2009": {
+      "n_blocks": 118,
+      "sm_nonzero_rate": {
+        "SM1": 0.0838,
+        "SM2": 0.2933,
+        "SM3": 0.6786
+      },
+      "sm_mean_wh": {
+        "SM1": 1.0865,
+        "SM2": 1.1353,
+        "SM3": 6.7936
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0502,
+        "SM2": 0.2127,
+        "SM3": 0.5259
+      },
+      "lag1440_strictly_closer_than_d1_pct": 7.1017,
+      "d1_strictly_closer_than_lag1440_pct": 31.1326,
+      "sm3_lag1440_strictly_closer_pct": 16.379
+    },
+    "2010": {
+      "n_blocks": 103,
+      "sm_nonzero_rate": {
+        "SM1": 0.0791,
+        "SM2": 0.3463,
+        "SM3": 0.7679
+      },
+      "sm_mean_wh": {
+        "SM1": 0.9869,
+        "SM2": 1.1167,
+        "SM3": 7.2187
+      },
+      "sm_d1_change_rate": {
+        "SM1": 0.0469,
+        "SM2": 0.2061,
+        "SM3": 0.6255
+      },
+      "lag1440_strictly_closer_than_d1_pct": 8.4871,
+      "d1_strictly_closer_than_lag1440_pct": 32.0658,
+      "sm3_lag1440_strictly_closer_pct": 20.0232
+    }
+  },
+  "top_10_exp32_winning_blocks": [
+    {
+      "block_idx": 422,
+      "season": "JJA_Summer",
+      "start_time": "2010-07-21T07:06:00",
+      "start_line": 1890104,
+      "end_line": 1894199,
+      "zero_ratio": 0.465902,
+      "const_ratio": 0.506309,
+      "delta_exp_post_32": 147,
+      "exp_32_long_ratio": 0.210938,
+      "exp_32_pre_side": 62,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        5,
+        225,
+        261
+      ]
+    },
+    {
+      "block_idx": 423,
+      "season": "JJA_Summer",
+      "start_time": "2010-07-24T03:22:00",
+      "start_line": 1894200,
+      "end_line": 1898295,
+      "zero_ratio": 0.512858,
+      "const_ratio": 0.542206,
+      "delta_exp_post_32": 89,
+      "exp_32_long_ratio": 0.492188,
+      "exp_32_pre_side": 48,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        150,
+        135
+      ]
+    },
+    {
+      "block_idx": 302,
+      "season": "JJA_Summer",
+      "start_time": "2009-07-10T22:32:00",
+      "start_line": 1349590,
+      "end_line": 1353685,
+      "zero_ratio": 0.633301,
+      "const_ratio": 0.694994,
+      "delta_exp_post_32": 85,
+      "exp_32_long_ratio": 0.3125,
+      "exp_32_pre_side": 50,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        -51,
+        347
+      ]
+    },
+    {
+      "block_idx": 425,
+      "season": "JJA_Summer",
+      "start_time": "2010-07-29T19:54:00",
+      "start_line": 1902392,
+      "end_line": 1906487,
+      "zero_ratio": 0.673665,
+      "const_ratio": 0.692633,
+      "delta_exp_post_32": 74,
+      "exp_32_long_ratio": 0.578125,
+      "exp_32_pre_side": 47,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        -29,
+        294
+      ]
+    },
+    {
+      "block_idx": 199,
+      "season": "JJA_Summer",
+      "start_time": "2008-08-24T14:56:00",
+      "start_line": 888334,
+      "end_line": 892429,
+      "zero_ratio": 0.704102,
+      "const_ratio": 0.714042,
+      "delta_exp_post_32": 56,
+      "exp_32_long_ratio": 0.203125,
+      "exp_32_pre_side": 47,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        2,
+        185
+      ]
+    },
+    {
+      "block_idx": 197,
+      "season": "JJA_Summer",
+      "start_time": "2008-08-18T22:24:00",
+      "start_line": 880142,
+      "end_line": 884237,
+      "zero_ratio": 0.700114,
+      "const_ratio": 0.710379,
+      "delta_exp_post_32": 52,
+      "exp_32_long_ratio": 0.5625,
+      "exp_32_pre_side": 55,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        -18,
+        216
+      ]
+    },
+    {
+      "block_idx": 312,
+      "season": "JJA_Summer",
+      "start_time": "2009-08-08T09:12:00",
+      "start_line": 1390550,
+      "end_line": 1394645,
+      "zero_ratio": 0.599772,
+      "const_ratio": 0.668295,
+      "delta_exp_post_32": 52,
+      "exp_32_long_ratio": 0.53125,
+      "exp_32_pre_side": 40,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        9,
+        203
+      ]
+    },
+    {
+      "block_idx": 200,
+      "season": "JJA_Summer",
+      "start_time": "2008-08-27T11:12:00",
+      "start_line": 892430,
+      "end_line": 896525,
+      "zero_ratio": 0.702718,
+      "const_ratio": 0.711925,
+      "delta_exp_post_32": 45,
+      "exp_32_long_ratio": 0.1875,
+      "exp_32_pre_side": 42,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        4,
+        183
+      ]
+    },
+    {
+      "block_idx": 161,
+      "season": "MAM_Spring",
+      "start_time": "2008-04-30T12:51:00",
+      "start_line": 721169,
+      "end_line": 725264,
+      "zero_ratio": 0.653809,
+      "const_ratio": 0.724461,
+      "delta_exp_post_32": 38,
+      "exp_32_long_ratio": 0.195312,
+      "exp_32_pre_side": 42,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        2,
+        162
+      ]
+    },
+    {
+      "block_idx": 424,
+      "season": "JJA_Summer",
+      "start_time": "2010-07-26T23:38:00",
+      "start_line": 1898296,
+      "end_line": 1902391,
+      "zero_ratio": 0.650879,
+      "const_ratio": 0.69304,
+      "delta_exp_post_32": 37,
+      "exp_32_long_ratio": 0.171875,
+      "exp_32_pre_side": 51,
+      "ch_payload_bits_saved_SM1_SM2_SM3": [
+        0,
+        -2,
+        218
+      ]
+    }
+  ]
+}

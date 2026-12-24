@@ -1,0 +1,1195 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Portable offline clean regeneration manifest for VLDB2 R12 (FLAC + Rice-256 + Huffman factorial), R13 (UCI 235 household power), R14 (official C++ Sprintz + ex-post menu oracle), and R15 (menu timing).",
+  "created_by": "R28 reproducibility verification",
+  "created_at": "2026-12-24",
+  "reference_checkpoint": "reproducibility/verify-074516/checksums.json",
+  "runtime_requirements": {
+    "python_minor": "3.14",
+    "assertions_enabled": true,
+    "single_thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    },
+    "reference_libraries": {
+      "python": "3.14.3",
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "numba": "0.68.1",
+      "soundfile": "0.14.0",
+      "libsndfile": "1.2.2",
+      "imageio_ffmpeg": "0.6.0 (bundled ffmpeg 7.1-essentials)",
+      "zstandard": "0.25.0 (plus stdlib compression.zstd)",
+      "g++": "MinGW-W64 15.2.0 (C:\\mingw64\\bin\\g++.exe)"
+    }
+  },
+  "frozen_protocol": {
+    "boundary_policy": "raw_inputs + frozen_external_dependencies + non-network source_scripts are the ONLY files staged into a fresh run directory. cached_intermediates are regenerated from raw_inputs. comparison_only_reference_outputs are read strictly from ref-root / verify-074516 after execution.",
+    "mitbih_ecg": {
+      "dataset": "PhysioNet MIT-BIH Arrhythmia Database (mitdb v1.0.0)",
+      "base_url": "https://physionet.org/files/mitdb/1.0.0/",
+      "content_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+      "license_url": "https://physionet.org/content/mitdb/view-license/1.0.0/",
+      "native_format": "WFDB Format 212 (native 11-bit ADC integer ECG, 2 channels, 360 Hz)",
+      "dev_records": [
+        "100",
+        "101",
+        "102"
+      ],
+      "test_records": [
+        "200",
+        "203",
+        "205"
+      ]
+    },
+    "uci_235_offline": {
+      "zip_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+      "extracted_txt_sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+      "block_len": 4096,
+      "expected_blocks": 462
+    },
+    "sprintz_frozen": {
+      "commit_sha": "a056cdb67d049669875ab5487359aca99ae873ea",
+      "build_script": "real/r14/scripts/build_sprintz.ps1",
+      "reuses_run_py_sprintz_flow": true
+    }
+  },
+  "raw_inputs": [
+    {
+      "path": "real/r02/data/mitdb/100.hea",
+      "size_bytes": 143,
+      "sha256": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 100.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/100.dat",
+      "size_bytes": 1950000,
+      "sha256": "b2ea3c250e56e48f4b7b90697832b8ecd1afa1e0bb31f2dcfea4ed6e1075a639",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 100.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/101.hea",
+      "size_bytes": 131,
+      "sha256": "d5f02fbe8673fa05465442191b98ca0d28a1670e7ef0e83fb9ef8723113a311c",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 101.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/101.dat",
+      "size_bytes": 1950000,
+      "sha256": "698d1ea6f472d23ca50317c72c96cda2698badd8578220ed0380cdf241e39006",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 101.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/102.hea",
+      "size_bytes": 204,
+      "sha256": "a22f09934ee1cfe339d1502f68eb3f0175815f47273b81ea55f75aeb5584cb0d",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 102.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/102.dat",
+      "size_bytes": 1950000,
+      "sha256": "2b56039f9ece83b53511e0fc24e95f23b90712c8017fe4d915e040e78713c38e",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 102.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/200.hea",
+      "size_bytes": 306,
+      "sha256": "9e0c2ff5b790cf624deab0ccb8a9f211a9e29a748d8197da3c1ee7c5b596b40c",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 200.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/200.dat",
+      "size_bytes": 1950000,
+      "sha256": "a9e203b3807b9fcd3647cde03444437cb8eec7f5128a8eb413edafb394272e0f",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 200.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/203.hea",
+      "size_bytes": 423,
+      "sha256": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 203.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/203.dat",
+      "size_bytes": 1950000,
+      "sha256": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 203.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/205.hea",
+      "size_bytes": 222,
+      "sha256": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 205.hea"
+    },
+    {
+      "path": "real/r02/data/mitdb/205.dat",
+      "size_bytes": 1950000,
+      "sha256": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36",
+      "in_verify_074516": true,
+      "role": "MIT-BIH raw WFDB 205.dat"
+    },
+    {
+      "path": "real/r02/data/mitdb/RECORDS",
+      "size_bytes": 192,
+      "sha256": "fcdca7ead9fc93f612f7e025029241cb6429ba2fcd05327b661bdc6b26fbcb57",
+      "in_verify_074516": true,
+      "role": "MIT-BIH official record index"
+    },
+    {
+      "path": "real/r02/data/mitdb/SHA256SUMS.txt",
+      "size_bytes": 60849,
+      "sha256": "b61158a96d5f2ca80edfb354a9a66a6324836c390a84e1966dcee2b907d6be43",
+      "in_verify_074516": true,
+      "role": "MIT-BIH official SHA-256 sums"
+    },
+    {
+      "path": "real/r08/data/uci_287_raw.zip",
+      "size_bytes": 11256835,
+      "sha256": "0a056f0032e2e06e7af2309998af21bd3bdeee43bb3c0eff877f54e944198eed",
+      "in_verify_074516": true,
+      "role": "UCI 287 chest accelerometer raw zip (15 subjects)"
+    },
+    {
+      "path": "real/r13/data/uci_235_raw.zip",
+      "size_bytes": 20640916,
+      "sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+      "in_verify_074516": true,
+      "role": "UCI 235 household electric power raw zip"
+    }
+  ],
+  "frozen_external_dependencies": [
+    {
+      "path": "coordination/R13.md",
+      "size_bytes": 1391,
+      "sha256": "1f21065e932198898fd9c10c3b5901645f41559e4c8dc5eac074a2ebc6093408",
+      "in_verify_074516": true,
+      "role": "Frozen R13 coordination spec checked by audit/household.py"
+    },
+    {
+      "path": "real/r14/patches/sprintz_mingw_compat.patch",
+      "size_bytes": 2595,
+      "sha256": "aeca9a4f2748f5960ad90d3830c095ec2ed0a22a0efd11a7945db687584ae956",
+      "in_verify_074516": true,
+      "role": "Frozen MinGW compatibility patch for dblalock/sprintz"
+    },
+    {
+      "path": "real/r14/third_party/sprintz_manifest.json",
+      "size_bytes": 1126,
+      "sha256": "53e951d32ece66e15c3136133f9d1e74db4ce6708cfdcfb880f1fe70e04b877d",
+      "in_verify_074516": true,
+      "role": "Frozen Sprintz provenance metadata (commit a056cdb6)"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/LICENSE",
+      "size_bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/bitpack.h",
+      "size_bytes": 20782,
+      "sha256": "49ecd9f46b9d0b9e2b7aa6ae650fc898a3bf2ced53c61c5427fe587d3580fbe7",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/debug_utils.hpp",
+      "size_bytes": 15257,
+      "sha256": "6b0f76daa2ccde9dc531c9b7b980eaa06889a644c2464f48837c3899d79c1274",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/delta.cpp",
+      "size_bytes": 28294,
+      "sha256": "6ced037a2f898d2d030fce8cee705cbcb08bed39e51919af888a7ab67bb24490",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/delta.h",
+      "size_bytes": 2803,
+      "sha256": "fe02fbe579a58d652dde89d48d6cd8f8a3eb421c8a1b3ddecf08a7b70d13331f",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/entropy.cpp",
+      "size_bytes": 6402,
+      "sha256": "ab38402f0b178d5533621febd1ce08218a350b554923349dd28c83371b1eb279",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/entropy.hpp",
+      "size_bytes": 210,
+      "sha256": "b5362c4326067ed4a56861044149f755775e40e57f4e05745459f5218e18349c",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/format.cpp",
+      "size_bytes": 2281,
+      "sha256": "3b02e35961357361f15246261733060cbaacdde3fc85735a2e2e4f60768e3b43",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/format.h",
+      "size_bytes": 4338,
+      "sha256": "7828a0bf18fbcaf7bd36e9c339de7f623aeb4460d377c508055ff6fef97f39fc",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/macros.h",
+      "size_bytes": 1167,
+      "sha256": "3846a740f237779db683a308fd40506aef16a815446d1f1824d460c2cd98db54",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/main.cpp",
+      "size_bytes": 281,
+      "sha256": "c7d5b3157d00156653a2d87238baa634964663aa1f68b52749dfe6dd242ead38",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/nn_search.hpp",
+      "size_bytes": 17091,
+      "sha256": "0efc983206844d71d048636767dcf027b6fea1881cbed014d778e909655c6f17",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/nn_utils.hpp",
+      "size_bytes": 5645,
+      "sha256": "b20fd10ed0e9799101089e836c421e90e83dab7b3efb91a0a74aa26fb7a40a93",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/online.cpp",
+      "size_bytes": 26210,
+      "sha256": "762c6a608480a853fd82ac044bf42b4880acecc76e5013d99bcdfefbe180f28d",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/online.hpp",
+      "size_bytes": 14835,
+      "sha256": "da590c0c94d18ad8c5da8e7780b8658f645286c0cb455819020e2bf25be97e1b",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/predict.cpp",
+      "size_bytes": 26349,
+      "sha256": "566f5ce2bb11d10712253f87bb84db15398a7389296e8dd77c336f264667266b",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/predict.h",
+      "size_bytes": 1125,
+      "sha256": "c3cb5bb16f2d3ad7eebd05665aa954bfaafec41e8f6f99f8c3583380d057b335",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/query.hpp",
+      "size_bytes": 11319,
+      "sha256": "8fb275db8d805f22cff74dc55f7e1b90422a23725a4e957c7cb6b4a626bcf9b7",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/search.hpp",
+      "size_bytes": 9496,
+      "sha256": "f3ab1785ecf9e5aa7d0fca6d45b71c2f285968267d192a2d00c583caa42e2da0",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz.cpp",
+      "size_bytes": 8251,
+      "sha256": "dec494f3c05e43f0709bc9cd7c64ee38a0d478733cd7ce0e567269befeaf0797",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz.h",
+      "size_bytes": 1190,
+      "sha256": "2c9490d9d248653db22b65172cc18e2833e1ceb2ed0fdf6290746f2b496bb8b1",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta.cpp",
+      "size_bytes": 66737,
+      "sha256": "1e11326177bfd8867c933101d262450f5ae3095b8ab31023ff1045b7abf92969",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta.h",
+      "size_bytes": 3409,
+      "sha256": "e0977698f5f4661a3a30ddc8c63d1ae6c97dc272708af15c6b759a8b27f1566c",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta_lowdim.cpp",
+      "size_bytes": 38294,
+      "sha256": "7d408ef13cea346db4f335987475044cf50ff6b5fbeac642809b5989e310862f",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta_rle.cpp",
+      "size_bytes": 36494,
+      "sha256": "dbf697cda56630543bac0353440ffccb77946bd2cb880649666388c0beeed69f",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta_rle_query.cpp",
+      "size_bytes": 7412,
+      "sha256": "6ce586fb71b21dae07e4822dd74eeae5909500ccfb34d3bc6ae6808b603d3aeb",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_delta_rle_query.hpp",
+      "size_bytes": 19101,
+      "sha256": "829185daf444cccdbe4575f98f276ef00e6536f8a69f1c32d6f3c45520fb184e",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff.cpp",
+      "size_bytes": 30333,
+      "sha256": "aa6576d955d3f4ccd60717806450fde47293ddd3af1cea7699a46d7386f9537b",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff.h",
+      "size_bytes": 2882,
+      "sha256": "bf7a325e20d8f87379ad4a6f1eeb7c6fbc56b94e7214fa8a2bf6ea058db0d608",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff_lowdim.cpp",
+      "size_bytes": 55703,
+      "sha256": "799dd68d4ab08774d824b8d5997ed8a40fdffd66aa377d12131dd7ce28edaab8",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff_rle.cpp",
+      "size_bytes": 59573,
+      "sha256": "f0782653b8b2142ff9f3685c9f126bd8574ece11e61c30ce66433cfddc8a844e",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff_rle_query.cpp",
+      "size_bytes": 4504,
+      "sha256": "b1f720cc543a20b22107919d3dfba21fb580f836ea2f5ed635eba5694d075758",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/sprintz_xff_rle_query.hpp",
+      "size_bytes": 33593,
+      "sha256": "16f62cb08fdc7ce31815820f3cf3b2e3714d31e764d16f9ac44d4860db694df8",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/traits.hpp",
+      "size_bytes": 4099,
+      "sha256": "de1f9ffc9f1012b28ffcf3a9450bcbacc3b414eb9adf292149aedb2a4a9a408a",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/transpose.h",
+      "size_bytes": 9825,
+      "sha256": "f759f7b98237666566bd7e91579156d8ca6b8581dedc1d8ef1a04ed012ac8984",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/univariate_8b.cpp",
+      "size_bytes": 63054,
+      "sha256": "393f144b37f174337d66cbd3eb8531824f8ebd5d9a528be9f53a32b04a1e34f0",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/univariate_8b.h",
+      "size_bytes": 2322,
+      "sha256": "c8be40b55fae5b8c48eec9cc7dc2b9cda33a94f234e0aa05494a3ef26b2af7d5",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    },
+    {
+      "path": "real/r14/third_party/sprintz/cpp/Compress/util.h",
+      "size_bytes": 12350,
+      "sha256": "114a79a8d11e997dec725e7a5b4570a702b82e278eea6cebfd2abb56e7114939",
+      "in_verify_074516": true,
+      "role": "Frozen official dblalock/sprintz C++ source/license"
+    }
+  ],
+  "source_scripts": [
+    {
+      "path": "real/scripts/slc_codecs.py",
+      "size_bytes": 32122,
+      "sha256": "5f23638728239358ca75dfbb324887803cf86b7d1cbc816a2c62b98c0630af4b",
+      "in_verify_074516": true,
+      "role": "Core R01/R02 Huffman & Viterbi Numba codecs"
+    },
+    {
+      "path": "real/r02/scripts/task3_download_mitbih.py",
+      "size_bytes": 11752,
+      "sha256": "654e90193088fa12b376007860d98b8335f0e41b2ec1c5d1d9f62c963b6843d3",
+      "in_verify_074516": true,
+      "role": "IMPORT-ONLY verify_wfdb_record (NEVER executed as __main__; network blocked)"
+    },
+    {
+      "path": "real/r02/scripts/task3_eval_mitbih.py",
+      "size_bytes": 39204,
+      "sha256": "48342685448e8e9eb7e2f66208592474e369b04ee26e8d55165f8443119f5e8a",
+      "in_verify_074516": true,
+      "role": "R02 integer lag predictors, SLI2 container & MIT-BIH eval"
+    },
+    {
+      "path": "real/r12/scripts/rice_codec.py",
+      "size_bytes": 22655,
+      "sha256": "8209eb755a4e398c0629614355186372478da9cee0b1812403ead3427350125b",
+      "in_verify_074516": true,
+      "role": "R12 Rice-256 residual backend & CA1/CA2 selectors"
+    },
+    {
+      "path": "real/r12/scripts/run_part1_flac.py",
+      "size_bytes": 23928,
+      "sha256": "94677d17fae74ec5678a5985d8a2a4ccb4895dae6cf8cacc62933a4921089e1b",
+      "in_verify_074516": true,
+      "role": "R12 Part 1 real lossless FLAC (libsndfile + local FFmpeg 7.1)"
+    },
+    {
+      "path": "real/r12/scripts/check_ffmpeg_bs4096.py",
+      "size_bytes": 3612,
+      "sha256": "84ca8921fb49b10023ce7900475cf33a35586f4597338993d254ec29ef62da7c",
+      "in_verify_074516": true,
+      "role": "R12 Part 1 FFmpeg -frame_size 4096 check"
+    },
+    {
+      "path": "real/r12/scripts/run_part2_rice_factorial.py",
+      "size_bytes": 18332,
+      "sha256": "4a21de547bfabf05334a07b9c1666644f1476b481d0f0671b1bbf3d7cb83b563",
+      "in_verify_074516": true,
+      "role": "R12 Part 2 Rice-256 factorial evaluation"
+    },
+    {
+      "path": "real/r12/scripts/analyze_r12.py",
+      "size_bytes": 17927,
+      "sha256": "e4102e4fc1b550d99c75a7703a2be88df8bb194486654aa28cf9f2001892aa7f",
+      "in_verify_074516": true,
+      "role": "R12 interaction & mechanistic analysis"
+    },
+    {
+      "path": "real/r12/scripts/inspect_diagnostics.py",
+      "size_bytes": 11001,
+      "sha256": "84a1d152ffedc56644d6d2d764e11b15cdce721d21ec47c1b88c57e8f205a8db",
+      "in_verify_074516": true,
+      "role": "R12 diagnostic summary printout"
+    },
+    {
+      "path": "real/r13/scripts/stage2_main_factorial.py",
+      "size_bytes": 15863,
+      "sha256": "c8e2a9dc765119da6dbadef080b7675df59e9e3b1d43c7610cf99d1a0bad2f52",
+      "in_verify_074516": true,
+      "role": "R13 Stage 2 main 3x2 factorial on UCI 235"
+    },
+    {
+      "path": "real/r13/scripts/stage3_baselines.py",
+      "size_bytes": 20680,
+      "sha256": "5cb1027f9c9b4f56bf20422f2871153aa674986abc129212cea527d69a114a48",
+      "in_verify_074516": true,
+      "role": "R13 Stage 3 baselines (raw/D1/D2/RLE/FLAC)"
+    },
+    {
+      "path": "real/r13/scripts/stage4_rice256_crosscheck.py",
+      "size_bytes": 9225,
+      "sha256": "1f0d7ef6c860368a443dcbacb1c8c1e56221967b6e456293824c114e1e76673b",
+      "in_verify_074516": true,
+      "role": "R13 Stage 4 Rice-256 cross-check on UCI 235"
+    },
+    {
+      "path": "real/r13/scripts/stage5_analyze.py",
+      "size_bytes": 19441,
+      "sha256": "5a8931dfebed5cf0700b66c3341c19a2b94e37b4b5497b32392fc4deee90460d",
+      "in_verify_074516": true,
+      "role": "R13 Stage 5 descriptive analysis & counterexamples"
+    },
+    {
+      "path": "real/r13/scripts/stage5b_diagnostics.py",
+      "size_bytes": 7796,
+      "sha256": "f65ddf26dc73ca5aa1bdce1c096e0aa1ffed45c934f18c26b73744410b08b9ab",
+      "in_verify_074516": true,
+      "role": "R13 Stage 5b history-window & seasonal diagnostics"
+    },
+    {
+      "path": "real/r14/scripts/build_sprintz.ps1",
+      "size_bytes": 1591,
+      "sha256": "618fdc9f5ee29ec49b0311eb475611bd66f1976fcdbc36278c712e51d85de8fb",
+      "in_verify_074516": true,
+      "role": "R14 local g++ build & 81-case selftest for Sprintz CLI"
+    },
+    {
+      "path": "real/r14/scripts/sprintz_cli.cpp",
+      "size_bytes": 12238,
+      "sha256": "0f6f5d05126d3948268ee9d4f7b73cd5860e2c39d134379a7a6a438be9efef13",
+      "in_verify_074516": true,
+      "role": "R14 C++ CLI wrapper for official dblalock/sprintz 16-bit"
+    },
+    {
+      "path": "real/r14/scripts/stage1_collect_and_run_sprintz.py",
+      "size_bytes": 23357,
+      "sha256": "2a24d7d7fee4dc9fb403204a7852dcb645d322383441215d6f5953cd46a97787",
+      "in_verify_074516": true,
+      "role": "R14 Stage 1 run Sprintz + build 1,020-block per_block_master.csv"
+    },
+    {
+      "path": "real/r14/scripts/stage2_menu_oracle_analysis.py",
+      "size_bytes": 28200,
+      "sha256": "dab203409964983e02267a897e963e3e5cee47a5d06e75c5e76bcabc4f1e2f0c",
+      "in_verify_074516": true,
+      "role": "R14 Stage 2 ex-post menu oracle ladder & LOBO sensitivity"
+    },
+    {
+      "path": "real/r14/scripts/stage3_inspect_and_audit.py",
+      "size_bytes": 5405,
+      "sha256": "d84d46cd01282871064022b4754172c9d26d0f7a7636f544385abb13d3e96996",
+      "in_verify_074516": true,
+      "role": "R14 Stage 3 diagnostic audit"
+    },
+    {
+      "path": "real/r15/scripts/r15_codecs.py",
+      "size_bytes": 24000,
+      "sha256": "877ad6803cc052ba04ac04e2065faaaaeaba274352c0495bb762d9fff5c43000",
+      "in_verify_074516": true,
+      "role": "R15 executable Strategy A/B & FLAC L8 wrapper"
+    },
+    {
+      "path": "real/r15/scripts/run_r15_benchmark.py",
+      "size_bytes": 48083,
+      "sha256": "b714b8589d3b596655d96b06c5a5242751e5c59c8e89b233a9b4789eeab1385c",
+      "in_verify_074516": true,
+      "role": "R15 5-round interleaved timing & 4,464 bit-exact decode benchmark"
+    },
+    {
+      "path": "real/r15/scripts/investigate_stability.py",
+      "size_bytes": 9290,
+      "sha256": "32a4e7d7fc7510eaecadd7ace1fda59c736d3e932d1144eb9007fe380fe01e3e",
+      "in_verify_074516": true,
+      "role": "R15 decode timing stability investigation"
+    },
+    {
+      "path": "audit/factorial_subjects.py",
+      "size_bytes": 1127,
+      "sha256": "6813d5a31fbcbf29fea8fabacb1f89b3b08cfe5100ed1bc1f02b49bfa404bb95",
+      "in_verify_074516": true,
+      "role": "Subject-level factorial bootstrap & LOO audit"
+    },
+    {
+      "path": "audit/backend_check.py",
+      "size_bytes": 2139,
+      "sha256": "00ab730d717f5e90ef9ef04baefff37879d90a18eef51351f9bdb8e1cbbdc8d7",
+      "in_verify_074516": true,
+      "role": "R12 Rice-256 & FLAC accounting invariant audit"
+    },
+    {
+      "path": "audit/flac_blocks.py",
+      "size_bytes": 934,
+      "sha256": "a4a632b953d237b534ae43a2515516074ff34d10aa8c226b4116500f8547fb54",
+      "in_verify_074516": true,
+      "role": "Independent 558-block FLAC L8 re-encode audit"
+    },
+    {
+      "path": "audit/household.py",
+      "size_bytes": 3621,
+      "sha256": "27fb9609537ca501bca5261c97544403881a76546efdca2bcc133b6c3d029283",
+      "in_verify_074516": true,
+      "role": "Independent UCI 235 raw-zip rebuild & matched-width lag audit"
+    },
+    {
+      "path": "audit/power_base.py",
+      "size_bytes": 1125,
+      "sha256": "93fffac2ac7e81e00db45fd2250e7b0527c0b796ad031333c0ebb4bce844ab27",
+      "in_verify_074516": true,
+      "role": "Independent UCI 235 Zstd & factorial cross-check"
+    },
+    {
+      "path": "audit/menu_bound.py",
+      "size_bytes": 2221,
+      "sha256": "08aa068d54a127261166b6c92b82dba1dbb064b72bd45eaddb946c48614d02a9",
+      "in_verify_074516": true,
+      "role": "R12+R13 optional search upper-bound menu audit"
+    },
+    {
+      "path": "audit/menu_time.py",
+      "size_bytes": 2523,
+      "sha256": "b718a3b7c6791cc6fc5a1f1a9dc3ae934a5af70c1c777d91f7cbe107430540fb",
+      "in_verify_074516": true,
+      "role": "Independent Strategy A/B re-encode & trial timing audit"
+    }
+  ],
+  "excluded_network_scripts": [
+    {
+      "path": "real/r13/scripts/stage1_download_and_audit.py",
+      "reason": "Contains urllib.request.urlopen downloads of UCI 235 page/API/zip; replaced by offline_r13_prepare.py",
+      "offline_replacement": "offline_r13_prepare.py"
+    },
+    {
+      "path": "real/r14/scripts/fetch_sprintz.py",
+      "reason": "Contains urllib.request.urlopen GitHub archive fetch; replaced by frozen real/r14/third_party/sprintz/ tree",
+      "offline_replacement": "frozen real/r14/third_party/sprintz/ (38 files in verify-074516/checksums.json)"
+    },
+    {
+      "path": "real/r02/scripts/task3_download_mitbih.py (__main__)",
+      "reason": "Contains PhysioNet download_url(); never executed as script, only verify_wfdb_record imported under hard offline guard",
+      "offline_replacement": "inline __BUILD_MITDB_MANIFEST__ offline verification inside regenerate_r12_r15.py"
+    }
+  ],
+  "cached_intermediates": [
+    {
+      "path": "audit/factorial.csv",
+      "regenerated_by": "r12_build_factorial_from_raw",
+      "note": "Built from raw MIT-BIH 200/203/205 + uci_287_raw.zip (no r08 cached CSV needed)"
+    },
+    {
+      "path": "real/r13/data/extracted/household_power_consumption.txt",
+      "regenerated_by": "r13_stage1_offline_prepare",
+      "note": "Unzipped offline from frozen uci_235_raw.zip"
+    },
+    {
+      "path": "real/r13/data/blocks_int16.npz",
+      "regenerated_by": "r13_stage1_offline_prepare",
+      "note": "Sliced offline from extracted household_power_consumption.txt"
+    },
+    {
+      "path": "real/r13/data/blocks_index.csv",
+      "regenerated_by": "r13_stage1_offline_prepare",
+      "note": "Block metadata CSV built offline"
+    },
+    {
+      "path": "real/r13/data/data_audit.json",
+      "regenerated_by": "r13_stage1_offline_prepare",
+      "note": "Lossless int16 & continuity audit JSON built offline"
+    },
+    {
+      "path": "audit/menu_bound.csv",
+      "regenerated_by": "audit_menu_bound",
+      "note": "Generated by running audit/menu_bound.py on freshly rebuilt R12+R13 outputs"
+    },
+    {
+      "path": "real/r02/data/mitdb/mitdb_manifest.json",
+      "regenerated_by": "r14_prep_mitdb_manifest_offline",
+      "note": "Reconstructed offline from 6 raw MIT-BIH records + SHA256SUMS.txt + RECORDS"
+    },
+    {
+      "path": "real/r02/results/task3_mitbih_results.json",
+      "regenerated_by": "r14_prep_r02_task3_eval",
+      "note": "Regenerated from raw MIT-BIH for R14 Zstd cross-check"
+    },
+    {
+      "path": "real/r14/bin/sprintz_cli.exe",
+      "regenerated_by": "r14_build_sprintz",
+      "note": "Compiled fresh from frozen Sprintz C++ sources via build_sprintz.ps1"
+    }
+  ],
+  "comparison_only_reference_outputs": [
+    {
+      "path": "audit/factorial.csv",
+      "generated_target_path": "audit/factorial.csv",
+      "sha256_in_verify_074516": "a684962f00f0cc2bf32a89495d320ddbbef89fbe9476295badbcdffd13e3a387",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_subject.csv",
+      "generated_target_path": "real/r12/results/flac_per_subject.csv",
+      "sha256_in_verify_074516": "7c4063e3abac4a026ba27817e0020e0a52080052bde0fee13f1b5f5f9defbedb",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_block.csv",
+      "generated_target_path": "real/r12/results/flac_per_block.csv",
+      "sha256_in_verify_074516": "130f05abb54e555b166464b9be0f564953f273e60b1c947de18f485350f57fe0",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_summary.json",
+      "generated_target_path": "real/r12/results/flac_summary.json",
+      "sha256_in_verify_074516": "26be28eedd603f3014fec6a1088b0a50f3df7698f0d9ad4f111c1fd85b92f021",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r12/results/rice_per_block.csv",
+      "generated_target_path": "real/r12/results/rice_per_block.csv",
+      "sha256_in_verify_074516": "c18ed92551b984050f3e69df68aef80f30149a3cfeff11339873209b90774ec9",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/data/blocks_index.csv",
+      "generated_target_path": "real/r13/data/blocks_index.csv",
+      "sha256_in_verify_074516": "ad6211fbec5b3845342c84a2e3856633f54594d731bcf954e09b4576644f92d6",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/data/blocks_int16.npz",
+      "generated_target_path": "real/r13/data/blocks_int16.npz",
+      "sha256_in_verify_074516": "08930359a84527f977608453e7d690f178ed3d93710ec8cb8488370f2ea18584",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/results/factorial_per_block_wide.csv",
+      "generated_target_path": "real/r13/results/factorial_per_block_wide.csv",
+      "sha256_in_verify_074516": "0e5f14497eec8a3e232674fd0f4c9a11ed50ef97f34e8d66778310dd3a366cbc",
+      "determinism": "timing_stripped_csv"
+    },
+    {
+      "path": "real/r13/results/baselines_per_block.csv",
+      "generated_target_path": "real/r13/results/baselines_per_block.csv",
+      "sha256_in_verify_074516": "74e4c9c0248a70deb69eac10e3d2b9af28d1b0630db07b61a11a0cbe52acd614",
+      "determinism": "timing_stripped_csv"
+    },
+    {
+      "path": "real/r13/results/rice256_per_block_wide.csv",
+      "generated_target_path": "real/r13/results/rice256_per_block_wide.csv",
+      "sha256_in_verify_074516": "8586ef9e578c5307598d7da7d190bd89438c950164189c450c52a746b41b1b58",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "audit/menu_bound.csv",
+      "generated_target_path": "audit/menu_bound.csv",
+      "sha256_in_verify_074516": "63ef762346d8995a37169949a4860d0f0a4e3d8e922626d259960fba4cd8b6bf",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "expected/per_block_master.csv",
+      "generated_target_path": "real/r14/results/per_block_master.csv",
+      "sha256_in_verify_074516": "5cbb35f4bec28ce841a18ad797d3a700d78360ed215576d5b14aced7c66fef0a",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r15/results/per_block_billing.csv",
+      "generated_target_path": "real/r15/results/per_block_billing.csv",
+      "sha256_in_verify_074516": "197b89c4b232729708adb88bd7483cb5539526abc31e26900c9b7d1541bfb5b9",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r15/results/per_block_timing_rounds.csv",
+      "generated_target_path": "real/r15/results/per_block_timing_rounds.csv",
+      "sha256_in_verify_074516": "f3606bf5fa2b2fbebbf286cffa9d9098e17904bf801c4660206e8e6a05bccdef",
+      "determinism": "timing_stripped_csv"
+    },
+    {
+      "path": "real/r15/results/timing_summary.json",
+      "generated_target_path": "real/r15/results/timing_summary.json",
+      "sha256_in_verify_074516": "3d2bc498011a0f3a6f88fd16c04842bf6c662c333b4d964b31223ade1871ed39",
+      "determinism": "timing_stripped_json"
+    }
+  ],
+  "generated_outputs": [
+    {
+      "path": "audit/factorial.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_subject.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_column.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_block.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_per_block_col_mono.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/flac_summary.json",
+      "group": "r12_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r12/results/flac_timing.json",
+      "group": "r12_core",
+      "determinism": "timing_schema_only"
+    },
+    {
+      "path": "real/r12/results/flac_ffmpeg_bs4096_check.json",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/rice_per_block.csv",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r12/results/assertions_summary.json",
+      "group": "r12_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r12/results/rice_interaction_analysis.json",
+      "group": "r12_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/data/blocks_index.csv",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/data/blocks_int16.npz",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/data/data_audit.json",
+      "group": "r13_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r13/results/factorial_per_block_long.csv",
+      "group": "r13_core",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "enc_prim_ms",
+        "enc_total_ms",
+        "dec_post_fb_ms"
+      ]
+    },
+    {
+      "path": "real/r13/results/factorial_per_block_wide.csv",
+      "group": "r13_core",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "bin_4096_enc_ms",
+        "bin_4096_dec_ms",
+        "exp_4096_enc_ms",
+        "exp_4096_dec_ms",
+        "bin_128_enc_ms",
+        "bin_128_dec_ms",
+        "exp_128_enc_ms",
+        "exp_128_dec_ms",
+        "bin_32_enc_ms",
+        "bin_32_dec_ms",
+        "exp_32_enc_ms",
+        "exp_32_dec_ms"
+      ]
+    },
+    {
+      "path": "real/r13/results/factorial_summary.json",
+      "group": "r13_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r13/results/baselines_per_block.csv",
+      "group": "r13_core",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "raw_bitlen_huff_enc_ms",
+        "raw_bitlen_huff_dec_ms",
+        "raw_zstd3_enc_ms",
+        "raw_zstd3_dec_ms",
+        "d1_bitlen_huff_enc_ms",
+        "d1_bitlen_huff_dec_ms",
+        "d1_zstd3_enc_ms",
+        "d1_zstd3_dec_ms",
+        "d2_bitlen_huff_enc_ms",
+        "d2_bitlen_huff_dec_ms",
+        "col_rle_varint_enc_ms",
+        "col_rle_varint_dec_ms",
+        "col_rle_huff_enc_ms",
+        "col_rle_huff_dec_ms",
+        "flac_blk_3ch_lvl5_enc_ms",
+        "flac_blk_3ch_lvl5_dec_ms",
+        "flac_blk_mono_lvl5_enc_ms",
+        "flac_blk_mono_lvl5_dec_ms",
+        "flac_blk_3ch_lvl8_enc_ms",
+        "flac_blk_3ch_lvl8_dec_ms",
+        "flac_blk_mono_lvl8_enc_ms",
+        "flac_blk_mono_lvl8_dec_ms"
+      ]
+    },
+    {
+      "path": "real/r13/results/baselines_flac_per_segment.csv",
+      "group": "r13_core",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "flac_seg_3ch_lvl5_enc_ms",
+        "flac_seg_3ch_lvl5_dec_ms",
+        "flac_seg_mono_lvl5_enc_ms",
+        "flac_seg_mono_lvl5_dec_ms",
+        "flac_seg_3ch_lvl8_enc_ms",
+        "flac_seg_3ch_lvl8_dec_ms",
+        "flac_seg_mono_lvl8_enc_ms",
+        "flac_seg_mono_lvl8_dec_ms"
+      ]
+    },
+    {
+      "path": "real/r13/results/baselines_summary.json",
+      "group": "r13_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r13/results/rice256_per_block_long.csv",
+      "group": "r13_core",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "enc_ms",
+        "dec_ms"
+      ]
+    },
+    {
+      "path": "real/r13/results/rice256_per_block_wide.csv",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/results/rice256_summary.json",
+      "group": "r13_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r13/results/analysis_summary.json",
+      "group": "r13_core",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r13/results/counterexamples.csv",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/results/counterexamples.json",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r13/results/mechanism_diagnostics.json",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "audit/menu_bound.csv",
+      "group": "r13_core",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r14/results/per_block_master.csv",
+      "group": "r14_sprintz",
+      "determinism": "exact_sha256",
+      "expected_bundle_relpath": "expected/per_block_master.csv"
+    },
+    {
+      "path": "real/r14/results/sprintz_raw_ecg.csv",
+      "group": "r14_sprintz",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "enc_ms",
+        "dec_ms"
+      ]
+    },
+    {
+      "path": "real/r14/results/sprintz_raw_uci287.csv",
+      "group": "r14_sprintz",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "enc_ms",
+        "dec_ms"
+      ]
+    },
+    {
+      "path": "real/r14/results/sprintz_raw_uci235.csv",
+      "group": "r14_sprintz",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "enc_ms",
+        "dec_ms"
+      ]
+    },
+    {
+      "path": "real/r14/results/sprintz_audit.json",
+      "group": "r14_sprintz",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r14/results/menu_oracle_summary.json",
+      "group": "r14_sprintz",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r14/results/sensitivity_summary.csv",
+      "group": "r14_sprintz",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r14/results/per_subject_season_summary.csv",
+      "group": "r14_sprintz",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r15/results/per_block_billing.csv",
+      "group": "r15_timing",
+      "determinism": "exact_sha256"
+    },
+    {
+      "path": "real/r15/results/per_block_timing_rounds.csv",
+      "group": "r15_timing",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "wall_ns",
+        "cpu_ns"
+      ]
+    },
+    {
+      "path": "real/r15/results/per_block_timing_summary.csv",
+      "group": "r15_timing",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "A_enc_med_ms",
+        "A_enc_mean_ms",
+        "A_enc_min_ms",
+        "A_enc_max_ms",
+        "A_enc_cv_pct",
+        "B_enc_med_ms",
+        "B_enc_mean_ms",
+        "B_enc_min_ms",
+        "B_enc_max_ms",
+        "B_enc_cv_pct",
+        "B_dedup_enc_med_ms",
+        "B_dedup_enc_mean_ms",
+        "B_dedup_enc_min_ms",
+        "B_dedup_enc_max_ms",
+        "B_dedup_enc_cv_pct",
+        "FLAC_enc_med_ms",
+        "FLAC_enc_mean_ms",
+        "FLAC_enc_min_ms",
+        "FLAC_enc_max_ms",
+        "FLAC_enc_cv_pct",
+        "A_dec_med_ms",
+        "A_dec_mean_ms",
+        "A_dec_min_ms",
+        "A_dec_max_ms",
+        "A_dec_cv_pct",
+        "B_dec_med_ms",
+        "B_dec_mean_ms",
+        "B_dec_min_ms",
+        "B_dec_max_ms",
+        "B_dec_cv_pct",
+        "FLAC_dec_med_ms",
+        "FLAC_dec_mean_ms",
+        "FLAC_dec_min_ms",
+        "FLAC_dec_max_ms",
+        "FLAC_dec_cv_pct"
+      ]
+    },
+    {
+      "path": "real/r15/results/per_subject_summary.csv",
+      "group": "r15_timing",
+      "determinism": "timing_stripped_csv",
+      "strip_columns": [
+        "flac_enc_ms_med",
+        "a_enc_ms_med",
+        "b_enc_ms_med",
+        "b_dedup_enc_ms_med",
+        "flac_dec_ms_med",
+        "a_dec_ms_med",
+        "b_dec_ms_med",
+        "a_enc_cv_pct",
+        "b_enc_cv_pct",
+        "extra_enc_b_minus_a_ms",
+        "extra_enc_bdedup_minus_a_ms",
+        "extra_enc_a_minus_flac_ms",
+        "cost_ms_per_kib_b_vs_a",
+        "cost_ms_per_kib_a_vs_flac"
+      ]
+    },
+    {
+      "path": "real/r15/results/timing_summary.json",
+      "group": "r15_timing",
+      "determinism": "timing_stripped_json"
+    },
+    {
+      "path": "real/r15/results/stability_investigation.json",
+      "group": "r15_timing",
+      "determinism": "timing_schema_only"
+    }
+  ],
+  "new_relative_paths_to_package": [
+    {
+      "path": "regenerate_r12_r15.py",
+      "repo_source_path": "real/r28/regenerate_r12_r15.py",
+      "size_bytes": 37884,
+      "sha256": "0735c0530e55c0a1d42ebcd878847a7a1c4a1806afaf75151d14156076513f17",
+      "role": "Portable offline R12-R15 clean regeneration driver (package root)"
+    },
+    {
+      "path": "offline_r13_prepare.py",
+      "repo_source_path": "real/r28/offline_r13_prepare.py",
+      "size_bytes": 19488,
+      "sha256": "50c03ef5fbc160b64bd09b96fa368ee0fcaac783eeeedfce990a1208b3db5ef2",
+      "role": "Zero-network offline replacement for real/r13/scripts/stage1_download_and_audit.py"
+    },
+    {
+      "path": "verify_r28_audit.py",
+      "repo_source_path": "real/r28/verify_r28_audit.py",
+      "size_bytes": 25095,
+      "sha256": "9b7cb98dc16bfc47b5606095c76026f1c46e9cc9330ef9d8bc7df81c9c6da412",
+      "role": "Deep verifier separating deterministic SHA-256 vs timing-stripped exact checks + negative offline guard tests"
+    },
+    {
+      "path": "r12_r15_manifest.json",
+      "repo_source_path": "real/r28/r12_r15_manifest.json",
+      "size_bytes": null,
+      "sha256": null,
+      "role": "This manifest file (exact SHA-256 recorded externally in real/r28/REPORT.md to avoid self-hash cycle)"
+    }
+  ]
+}

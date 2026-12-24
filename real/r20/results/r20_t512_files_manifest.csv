@@ -1,0 +1,4 @@
+filename,rel_path,format,strategy,flac_mode,sli2_mode,sub_T,n_subblocks,file_bytes,payload_bytes,overhead_bytes,decoded_subblocks_verified,sha256
+gait_all_T512_f1_s1_strategy_a.r18c,real/r20/files/gait_all_T512_f1_s1_strategy_a.r18c,R18SYM01,strategy_a,1,1,512,2552,2525451,2504877,20574,2552,ca315ea55e8dae7f81612428f93ee0cb683a44058fa51286d8a68e58b405a2ac
+gait_all_T512_f1_s1_strategy_b.r18c,real/r20/files/gait_all_T512_f1_s1_strategy_b.r18c,R18SYM01,strategy_b,1,1,512,2552,2525450,2504876,20574,2552,c3ee37bdc2b3bce488c0237d25fed50445e642e81cea61c2a606667c0e4513ee
+gait_all_T512_f1_flac_l8.r17c,real/r20/files/gait_all_T512_f1_flac_l8.r17c,R17SHF01,flac_l8_standalone_0b_tag,1,0,512,2552,2530598,2510052,20546,2552,858c3f74f814bf9dfa8d2756653f63579898a482c478541d8b39ae36ca12848d

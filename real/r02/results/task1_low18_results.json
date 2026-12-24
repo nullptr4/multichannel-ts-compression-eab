@@ -1,0 +1,4733 @@
+{
+  "dataset": "UCI HAR Inertial Signals DEV split ONLY (21 subjects, 600 segments, 6 raw IMU ch, float32)",
+  "uncompressed_low18_bits_per_val": 18.0,
+  "notes": [
+    "All codelengths are achieved standalone-decodable bits/val with 100% bit-exact verification.",
+    "Marginal bit-plane entropy sum is reported ONLY as a descriptive statistic, NOT as a compression bound or white-noise proof.",
+    "Gaussian RMSE log-ratio is intentionally omitted as it is not a general lossless bound."
+  ],
+  "scopes": {
+    "WALKING": {
+      "n_segments": 91,
+      "streams": {
+        "raw": {
+          "original": {
+            "n_vals": 505728,
+            "marginal_bitplane_entropy_sum": 17.99994687960394,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00057,
+            "bitpack18_zlib6": 18.00563,
+            "bitpack18_zstd19": 18.00057,
+            "bitpack18_lzma6": 18.00183,
+            "bitpack18_bz2": 18.0896,
+            "plane18_zstd3": 18.00057,
+            "plane18_zlib6": 18.00563,
+            "plane18_lzma6": 18.00183,
+            "split2b2_zstd3": 18.00057,
+            "split2b2_zlib6": 18.00563,
+            "split2b2_zstd19": 18.00057,
+            "split2b2_lzma6": 18.00183,
+            "dt_mod18_split2b2_zstd3": 18.00057,
+            "dt_xor18_split2b2_zstd3": 18.00057,
+            "dt_mod18_split2b2_lzma6": 18.00183,
+            "dt_xor18_split2b2_lzma6": 18.00183,
+            "bac_order0_plane": 18.02313,
+            "bac_time_o4": 18.1698,
+            "bac_time_nbr": 18.2569,
+            "bac_time_lagM4": 18.16045,
+            "dec7_cond_hi14_bval": 16.12514,
+            "dec7_cond_hi14_on_grid_pct": 100.0,
+            "dec7_cond_hi14_details": {
+              "on_grid_count": 505728,
+              "escape_count": 0,
+              "on_grid_pct": 100.0,
+              "flags_bytes": 10,
+              "ranks_bytes": 1019349,
+              "escapes_bytes": 0,
+              "total_bytes": 1019367,
+              "bits_per_val": 16.1251423690205
+            }
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99995,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.09123,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02313,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17002,
+              "std": 0.00017,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25726,
+              "std": 0.00012,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.16027,
+              "std": 0.00045,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_bval": {
+              "mean": 18.49315,
+              "std": 0.00048,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_on_grid_pct": {
+              "mean": 33.98057,
+              "std": 0.04316,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.09123,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02313,
+                "bac_time_o4": 18.17024,
+                "bac_time_nbr": 18.25737,
+                "bac_time_lagM4": 18.16083,
+                "dec7_cond_hi14_bval": 18.49356,
+                "dec7_cond_hi14_on_grid_pct": 33.9196,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 171541,
+                  "escape_count": 334187,
+                  "on_grid_pct": 33.91961686914705,
+                  "flags_bytes": 58407,
+                  "ranks_bytes": 358753,
+                  "escapes_bytes": 751921,
+                  "total_bytes": 1169089,
+                  "bits_per_val": 18.493561756517337
+                }
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02314,
+                "bac_time_o4": 18.16983,
+                "bac_time_nbr": 18.25731,
+                "bac_time_lagM4": 18.15972,
+                "dec7_cond_hi14_bval": 18.49342,
+                "dec7_cond_hi14_on_grid_pct": 34.0137,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 172017,
+                  "escape_count": 333711,
+                  "on_grid_pct": 34.01373861047836,
+                  "flags_bytes": 58462,
+                  "ranks_bytes": 359760,
+                  "escapes_bytes": 750850,
+                  "total_bytes": 1169080,
+                  "bits_per_val": 18.493419387496836
+                }
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02313,
+                "bac_time_o4": 18.16999,
+                "bac_time_nbr": 18.2571,
+                "bac_time_lagM4": 18.16026,
+                "dec7_cond_hi14_bval": 18.49247,
+                "dec7_cond_hi14_on_grid_pct": 34.0084,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 171990,
+                  "escape_count": 333738,
+                  "on_grid_pct": 34.008399772209565,
+                  "flags_bytes": 58458,
+                  "ranks_bytes": 359643,
+                  "escapes_bytes": 750911,
+                  "total_bytes": 1169020,
+                  "bits_per_val": 18.492470260693494
+                }
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99995,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.09358,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02313,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17012,
+              "std": 5e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25744,
+              "std": 3e-05,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.16077,
+              "std": 0.00021,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.09358,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02314,
+                "bac_time_o4": 18.17019,
+                "bac_time_nbr": 18.25748,
+                "bac_time_lagM4": 18.16083
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02313,
+                "bac_time_o4": 18.1701,
+                "bac_time_nbr": 18.25743,
+                "bac_time_lagM4": 18.16099
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99994687960394,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02313,
+                "bac_time_o4": 18.17007,
+                "bac_time_nbr": 18.2574,
+                "bac_time_lagM4": 18.16048
+              }
+            }
+          ]
+        },
+        "adj_xor": {
+          "original": {
+            "n_vals": 505728,
+            "marginal_bitplane_entropy_sum": 17.99996721135831,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00057,
+            "bitpack18_zlib6": 18.00563,
+            "bitpack18_zstd19": 18.00057,
+            "bitpack18_lzma6": 18.00183,
+            "bitpack18_bz2": 18.08248,
+            "plane18_zstd3": 18.00057,
+            "plane18_zlib6": 18.00563,
+            "plane18_lzma6": 18.00183,
+            "split2b2_zstd3": 18.00057,
+            "split2b2_zlib6": 18.00563,
+            "split2b2_zstd19": 18.00057,
+            "split2b2_lzma6": 18.00183,
+            "dt_mod18_split2b2_zstd3": 18.00057,
+            "dt_xor18_split2b2_zstd3": 18.00057,
+            "dt_mod18_split2b2_lzma6": 18.00183,
+            "dt_xor18_split2b2_lzma6": 18.00183,
+            "bac_order0_plane": 18.02349,
+            "bac_time_o4": 18.17026,
+            "bac_time_nbr": 18.2581,
+            "bac_time_lagM4": 18.1611
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99997,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08582,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02351,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17039,
+              "std": 0.0003,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25761,
+              "std": 0.00024,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.16066,
+              "std": 0.0001,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.08582,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02351,
+                "bac_time_o4": 18.17054,
+                "bac_time_nbr": 18.25729,
+                "bac_time_lagM4": 18.16059
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02351,
+                "bac_time_o4": 18.16997,
+                "bac_time_nbr": 18.25786,
+                "bac_time_lagM4": 18.1608
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02351,
+                "bac_time_o4": 18.17067,
+                "bac_time_nbr": 18.25769,
+                "bac_time_lagM4": 18.16059
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99997,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08836,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02353,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17015,
+              "std": 0.00026,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25809,
+              "std": 0.00022,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.16063,
+              "std": 0.00024,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.08836,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02354,
+                "bac_time_o4": 18.17004,
+                "bac_time_nbr": 18.2584,
+                "bac_time_lagM4": 18.16096
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02352,
+                "bac_time_o4": 18.16991,
+                "bac_time_nbr": 18.25789,
+                "bac_time_lagM4": 18.16047
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.99996721135831,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02352,
+                "bac_time_o4": 18.17051,
+                "bac_time_nbr": 18.25799,
+                "bac_time_lagM4": 18.16045
+              }
+            }
+          ]
+        },
+        "m4_xor": {
+          "original": {
+            "n_vals": 505728,
+            "marginal_bitplane_entropy_sum": 17.999981232500218,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00057,
+            "bitpack18_zlib6": 18.00563,
+            "bitpack18_zstd19": 18.00057,
+            "bitpack18_lzma6": 18.00183,
+            "bitpack18_bz2": 18.08335,
+            "plane18_zstd3": 18.00057,
+            "plane18_zlib6": 18.00563,
+            "plane18_lzma6": 18.00183,
+            "split2b2_zstd3": 18.00057,
+            "split2b2_zlib6": 18.00563,
+            "split2b2_zstd19": 18.00057,
+            "split2b2_lzma6": 18.00183,
+            "dt_mod18_split2b2_zstd3": 18.00057,
+            "dt_xor18_split2b2_zstd3": 18.00057,
+            "dt_mod18_split2b2_lzma6": 18.00183,
+            "dt_xor18_split2b2_lzma6": 18.00183,
+            "bac_order0_plane": 18.0233,
+            "bac_time_o4": 18.17049,
+            "bac_time_nbr": 18.25742,
+            "bac_time_lagM4": 18.16051
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99998,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08866,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02332,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.16993,
+              "std": 0.00018,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.2576,
+              "std": 0.00018,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.16055,
+              "std": 0.00022,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.08866,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02333,
+                "bac_time_o4": 18.17018,
+                "bac_time_nbr": 18.25748,
+                "bac_time_lagM4": 18.16045
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02332,
+                "bac_time_o4": 18.16986,
+                "bac_time_nbr": 18.25786,
+                "bac_time_lagM4": 18.16034
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.0233,
+                "bac_time_o4": 18.16975,
+                "bac_time_nbr": 18.25747,
+                "bac_time_lagM4": 18.16086
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99998,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.0915,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.0233,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.16989,
+              "std": 6e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25718,
+              "std": 0.00041,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.1607,
+              "std": 0.00021,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.0915,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02329,
+                "bac_time_o4": 18.16991,
+                "bac_time_nbr": 18.25677,
+                "bac_time_lagM4": 18.1607
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.0233,
+                "bac_time_o4": 18.16996,
+                "bac_time_nbr": 18.25774,
+                "bac_time_lagM4": 18.16045
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999981232500218,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02332,
+                "bac_time_o4": 18.16981,
+                "bac_time_nbr": 18.25702,
+                "bac_time_lagM4": 18.16096
+              }
+            }
+          ]
+        },
+        "adj_orddelta": {
+          "original": {
+            "n_vals": 505728,
+            "marginal_bitplane_entropy_sum": 17.999063505811975,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00057,
+            "bitpack18_zlib6": 18.00563,
+            "bitpack18_zstd19": 18.00057,
+            "bitpack18_lzma6": 18.00183,
+            "bitpack18_bz2": 18.08504,
+            "plane18_zstd3": 17.91932,
+            "plane18_zlib6": 17.89859,
+            "plane18_lzma6": 17.89768,
+            "split2b2_zstd3": 18.00057,
+            "split2b2_zlib6": 18.00563,
+            "split2b2_zstd19": 18.00057,
+            "split2b2_lzma6": 18.00183,
+            "dt_mod18_split2b2_zstd3": 18.00057,
+            "dt_xor18_split2b2_zstd3": 18.00057,
+            "dt_mod18_split2b2_lzma6": 18.00183,
+            "dt_xor18_split2b2_lzma6": 18.00183,
+            "bac_order0_plane": 18.02194,
+            "bac_time_o4": 18.01215,
+            "bac_time_nbr": 18.1449,
+            "bac_time_lagM4": 17.94486
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99906,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.0886,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02198,
+              "std": 2e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.169,
+              "std": 3e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25575,
+              "std": 0.00026,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.15962,
+              "std": 0.00016,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.0886,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02199,
+                "bac_time_o4": 18.16902,
+                "bac_time_nbr": 18.25595,
+                "bac_time_lagM4": 18.15953
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.022,
+                "bac_time_o4": 18.16902,
+                "bac_time_nbr": 18.25592,
+                "bac_time_lagM4": 18.15985
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.02196,
+                "bac_time_o4": 18.16896,
+                "bac_time_nbr": 18.25538,
+                "bac_time_lagM4": 18.15948
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99906,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08703,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00563,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00057,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00183,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.022,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.16857,
+              "std": 0.00024,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.25589,
+              "std": 0.00034,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.15936,
+              "std": 0.00036,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "bitpack18_zstd19": 18.00057,
+                "bitpack18_lzma6": 18.00183,
+                "bitpack18_bz2": 18.08703,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "plane18_lzma6": 18.00183,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "split2b2_zstd19": 18.00057,
+                "split2b2_lzma6": 18.00183,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "dt_mod18_split2b2_lzma6": 18.00183,
+                "dt_xor18_split2b2_lzma6": 18.00183,
+                "bac_order0_plane": 18.02199,
+                "bac_time_o4": 18.1686,
+                "bac_time_nbr": 18.25628,
+                "bac_time_lagM4": 18.15947
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.022,
+                "bac_time_o4": 18.16826,
+                "bac_time_nbr": 18.25546,
+                "bac_time_lagM4": 18.15888
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 505728,
+                "marginal_bitplane_entropy_sum": 17.999063505811975,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00057,
+                "bitpack18_zlib6": 18.00563,
+                "plane18_zstd3": 18.00057,
+                "plane18_zlib6": 18.00563,
+                "split2b2_zstd3": 18.00057,
+                "split2b2_zlib6": 18.00563,
+                "dt_mod18_split2b2_zstd3": 18.00057,
+                "dt_xor18_split2b2_zstd3": 18.00057,
+                "bac_order0_plane": 18.022,
+                "bac_time_o4": 18.16885,
+                "bac_time_nbr": 18.25593,
+                "bac_time_lagM4": 18.15974
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PERIODIC": {
+      "n_segments": 348,
+      "streams": {
+        "raw": {
+          "original": {
+            "n_vals": 1395072,
+            "marginal_bitplane_entropy_sum": 17.9999616122642,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00047,
+            "bitpack18_zlib6": 18.00554,
+            "bitpack18_zstd19": 18.00046,
+            "bitpack18_lzma6": 18.00126,
+            "bitpack18_bz2": 18.0905,
+            "plane18_zstd3": 18.00047,
+            "plane18_zlib6": 18.00554,
+            "plane18_lzma6": 18.00126,
+            "split2b2_zstd3": 18.00047,
+            "split2b2_zlib6": 18.00554,
+            "split2b2_zstd19": 18.00046,
+            "split2b2_lzma6": 18.00126,
+            "dt_mod18_split2b2_zstd3": 18.00047,
+            "dt_xor18_split2b2_zstd3": 18.00047,
+            "dt_mod18_split2b2_lzma6": 18.00126,
+            "dt_xor18_split2b2_lzma6": 18.00126,
+            "bac_order0_plane": 18.03113,
+            "bac_time_o4": 18.21817,
+            "bac_time_nbr": 18.32527,
+            "bac_time_lagM4": 18.17359,
+            "dec7_cond_hi14_bval": 16.15403,
+            "dec7_cond_hi14_on_grid_pct": 100.0,
+            "dec7_cond_hi14_details": {
+              "on_grid_count": 1395072,
+              "escape_count": 0,
+              "on_grid_pct": 100.0,
+              "flags_bytes": 23,
+              "ranks_bytes": 2816973,
+              "escapes_bytes": 0,
+              "total_bytes": 2817004,
+              "bits_per_val": 16.154027892467198
+            }
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99996,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08348,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03115,
+              "std": 2e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21826,
+              "std": 0.00023,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32552,
+              "std": 0.00025,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17384,
+              "std": 0.00017,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_bval": {
+              "mean": 18.49418,
+              "std": 0.00022,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_on_grid_pct": {
+              "mean": 34.4826,
+              "std": 0.02072,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08348,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03117,
+                "bac_time_o4": 18.2184,
+                "bac_time_nbr": 18.32517,
+                "bac_time_lagM4": 18.17361,
+                "dec7_cond_hi14_bval": 18.49409,
+                "dec7_cond_hi14_on_grid_pct": 34.5017,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 481324,
+                  "escape_count": 913748,
+                  "on_grid_pct": 34.50173181025782,
+                  "flags_bytes": 162058,
+                  "ranks_bytes": 1007075,
+                  "escapes_bytes": 2055933,
+                  "total_bytes": 3225074,
+                  "bits_per_val": 18.49409349481604
+                }
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.21794,
+                "bac_time_nbr": 18.32568,
+                "bac_time_lagM4": 18.1739,
+                "dec7_cond_hi14_bval": 18.49397,
+                "dec7_cond_hi14_on_grid_pct": 34.4923,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 481192,
+                  "escape_count": 913880,
+                  "on_grid_pct": 34.492269933021376,
+                  "flags_bytes": 162045,
+                  "ranks_bytes": 1006770,
+                  "escapes_bytes": 2056230,
+                  "total_bytes": 3225053,
+                  "bits_per_val": 18.49397307092394
+                }
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03114,
+                "bac_time_o4": 18.21844,
+                "bac_time_nbr": 18.3257,
+                "bac_time_lagM4": 18.17401,
+                "dec7_cond_hi14_bval": 18.49449,
+                "dec7_cond_hi14_on_grid_pct": 34.4538,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 480656,
+                  "escape_count": 914416,
+                  "on_grid_pct": 34.45384897697036,
+                  "flags_bytes": 161981,
+                  "ranks_bytes": 1005719,
+                  "escapes_bytes": 2057436,
+                  "total_bytes": 3225144,
+                  "bits_per_val": 18.494494907789704
+                }
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99996,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08563,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03114,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21835,
+              "std": 0.0002,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32542,
+              "std": 0.00036,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17362,
+              "std": 0.00015,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08563,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.2184,
+                "bac_time_nbr": 18.32494,
+                "bac_time_lagM4": 18.17381
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.21857,
+                "bac_time_nbr": 18.32552,
+                "bac_time_lagM4": 18.17362
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.9999616122642,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03115,
+                "bac_time_o4": 18.21808,
+                "bac_time_nbr": 18.3258,
+                "bac_time_lagM4": 18.17344
+              }
+            }
+          ]
+        },
+        "adj_xor": {
+          "original": {
+            "n_vals": 1395072,
+            "marginal_bitplane_entropy_sum": 17.999990217328367,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00047,
+            "bitpack18_zlib6": 18.00554,
+            "bitpack18_zstd19": 18.00046,
+            "bitpack18_lzma6": 18.00126,
+            "bitpack18_bz2": 18.08488,
+            "plane18_zstd3": 18.00047,
+            "plane18_zlib6": 18.00554,
+            "plane18_lzma6": 18.00126,
+            "split2b2_zstd3": 18.00047,
+            "split2b2_zlib6": 18.00554,
+            "split2b2_zstd19": 18.00046,
+            "split2b2_lzma6": 18.00126,
+            "dt_mod18_split2b2_zstd3": 18.00047,
+            "dt_xor18_split2b2_zstd3": 18.00047,
+            "dt_mod18_split2b2_lzma6": 18.00126,
+            "dt_xor18_split2b2_lzma6": 18.00126,
+            "bac_order0_plane": 18.03116,
+            "bac_time_o4": 18.21826,
+            "bac_time_nbr": 18.32573,
+            "bac_time_lagM4": 18.17424
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99999,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08074,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03115,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21839,
+              "std": 0.00012,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32571,
+              "std": 0.00031,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17386,
+              "std": 0.00016,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08074,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03115,
+                "bac_time_o4": 18.21845,
+                "bac_time_nbr": 18.32614,
+                "bac_time_lagM4": 18.17406
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.21849,
+                "bac_time_nbr": 18.32559,
+                "bac_time_lagM4": 18.17366
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03116,
+                "bac_time_o4": 18.21822,
+                "bac_time_nbr": 18.3254,
+                "bac_time_lagM4": 18.17386
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99999,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08684,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03114,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.2182,
+              "std": 0.0002,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.3255,
+              "std": 0.00011,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17389,
+              "std": 0.00013,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08684,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.21804,
+                "bac_time_nbr": 18.32545,
+                "bac_time_lagM4": 18.17407
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03113,
+                "bac_time_o4": 18.21808,
+                "bac_time_nbr": 18.32565,
+                "bac_time_lagM4": 18.17375
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999990217328367,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03116,
+                "bac_time_o4": 18.21849,
+                "bac_time_nbr": 18.32539,
+                "bac_time_lagM4": 18.17384
+              }
+            }
+          ]
+        },
+        "m4_xor": {
+          "original": {
+            "n_vals": 1395072,
+            "marginal_bitplane_entropy_sum": 17.99999304055006,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00047,
+            "bitpack18_zlib6": 18.00554,
+            "bitpack18_zstd19": 18.00046,
+            "bitpack18_lzma6": 18.00126,
+            "bitpack18_bz2": 18.08013,
+            "plane18_zstd3": 18.00047,
+            "plane18_zlib6": 18.00554,
+            "plane18_lzma6": 18.00126,
+            "split2b2_zstd3": 18.00047,
+            "split2b2_zlib6": 18.00554,
+            "split2b2_zstd19": 18.00046,
+            "split2b2_lzma6": 18.00126,
+            "dt_mod18_split2b2_zstd3": 18.00047,
+            "dt_xor18_split2b2_zstd3": 18.00047,
+            "dt_mod18_split2b2_lzma6": 18.00126,
+            "dt_xor18_split2b2_lzma6": 18.00126,
+            "bac_order0_plane": 18.03109,
+            "bac_time_o4": 18.21816,
+            "bac_time_nbr": 18.32552,
+            "bac_time_lagM4": 18.17397
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99999,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08399,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03106,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21833,
+              "std": 0.00023,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32567,
+              "std": 9e-05,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17387,
+              "std": 0.00019,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08399,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03105,
+                "bac_time_o4": 18.21837,
+                "bac_time_nbr": 18.32563,
+                "bac_time_lagM4": 18.17405
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03105,
+                "bac_time_o4": 18.21858,
+                "bac_time_nbr": 18.3258,
+                "bac_time_lagM4": 18.17396
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03107,
+                "bac_time_o4": 18.21803,
+                "bac_time_nbr": 18.32559,
+                "bac_time_lagM4": 18.1736
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99999,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.0781,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03107,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21799,
+              "std": 0.00021,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32525,
+              "std": 8e-05,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17368,
+              "std": 4e-05,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.0781,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03106,
+                "bac_time_o4": 18.21828,
+                "bac_time_nbr": 18.3253,
+                "bac_time_lagM4": 18.1737
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03107,
+                "bac_time_o4": 18.21779,
+                "bac_time_nbr": 18.32531,
+                "bac_time_lagM4": 18.17372
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.99999304055006,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03108,
+                "bac_time_o4": 18.21791,
+                "bac_time_nbr": 18.32513,
+                "bac_time_lagM4": 18.17362
+              }
+            }
+          ]
+        },
+        "adj_orddelta": {
+          "original": {
+            "n_vals": 1395072,
+            "marginal_bitplane_entropy_sum": 17.999640248578118,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00047,
+            "bitpack18_zlib6": 18.00554,
+            "bitpack18_zstd19": 18.00046,
+            "bitpack18_lzma6": 18.00126,
+            "bitpack18_bz2": 18.07984,
+            "plane18_zstd3": 17.9197,
+            "plane18_zlib6": 17.89295,
+            "plane18_lzma6": 17.89297,
+            "split2b2_zstd3": 18.00047,
+            "split2b2_zlib6": 18.00554,
+            "split2b2_zstd19": 18.00046,
+            "split2b2_lzma6": 18.00126,
+            "dt_mod18_split2b2_zstd3": 18.00047,
+            "dt_xor18_split2b2_zstd3": 18.00047,
+            "dt_mod18_split2b2_lzma6": 18.00126,
+            "dt_xor18_split2b2_lzma6": 18.00089,
+            "bac_order0_plane": 18.0304,
+            "bac_time_o4": 18.06548,
+            "bac_time_nbr": 18.20989,
+            "bac_time_lagM4": 18.01483
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99964,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08148,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.0304,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21758,
+              "std": 0.0002,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.32482,
+              "std": 0.00013,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17314,
+              "std": 0.00011,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08148,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03041,
+                "bac_time_o4": 18.21759,
+                "bac_time_nbr": 18.32466,
+                "bac_time_lagM4": 18.17305
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.0304,
+                "bac_time_o4": 18.21733,
+                "bac_time_nbr": 18.32483,
+                "bac_time_lagM4": 18.1733
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.0304,
+                "bac_time_o4": 18.21781,
+                "bac_time_nbr": 18.32497,
+                "bac_time_lagM4": 18.17308
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99964,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08926,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00554,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00046,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00047,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00126,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.03041,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.21761,
+              "std": 7e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.3248,
+              "std": 0.00021,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.17294,
+              "std": 6e-05,
+              "n_seeds": 3
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "bitpack18_zstd19": 18.00046,
+                "bitpack18_lzma6": 18.00126,
+                "bitpack18_bz2": 18.08926,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "plane18_lzma6": 18.00126,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "split2b2_zstd19": 18.00046,
+                "split2b2_lzma6": 18.00126,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "dt_mod18_split2b2_lzma6": 18.00126,
+                "dt_xor18_split2b2_lzma6": 18.00126,
+                "bac_order0_plane": 18.03042,
+                "bac_time_o4": 18.21761,
+                "bac_time_nbr": 18.32498,
+                "bac_time_lagM4": 18.17302
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.03042,
+                "bac_time_o4": 18.21753,
+                "bac_time_nbr": 18.32492,
+                "bac_time_lagM4": 18.17291
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 1395072,
+                "marginal_bitplane_entropy_sum": 17.999640248578118,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00047,
+                "bitpack18_zlib6": 18.00554,
+                "plane18_zstd3": 18.00047,
+                "plane18_zlib6": 18.00554,
+                "split2b2_zstd3": 18.00047,
+                "split2b2_zlib6": 18.00554,
+                "dt_mod18_split2b2_zstd3": 18.00047,
+                "dt_xor18_split2b2_zstd3": 18.00047,
+                "bac_order0_plane": 18.0304,
+                "bac_time_o4": 18.2177,
+                "bac_time_nbr": 18.3245,
+                "bac_time_lagM4": 18.17289
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ALL": {
+      "n_segments": 600,
+      "streams": {
+        "raw": {
+          "original": {
+            "n_vals": 3053568,
+            "marginal_bitplane_entropy_sum": 17.99996447716638,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00044,
+            "bitpack18_zlib6": 18.00552,
+            "bitpack18_zstd19": 18.00044,
+            "bitpack18_lzma6": 18.00106,
+            "bitpack18_bz2": 18.08212,
+            "plane18_zstd3": 18.00044,
+            "plane18_zlib6": 17.99641,
+            "plane18_lzma6": 17.99803,
+            "split2b2_zstd3": 18.00044,
+            "split2b2_zlib6": 17.99624,
+            "split2b2_zstd19": 17.98267,
+            "split2b2_lzma6": 17.99536,
+            "dt_mod18_split2b2_zstd3": 18.00044,
+            "dt_xor18_split2b2_zstd3": 18.00044,
+            "dt_mod18_split2b2_lzma6": 17.99105,
+            "dt_xor18_split2b2_lzma6": 17.99273,
+            "bac_order0_plane": 18.02209,
+            "bac_time_o4": 18.16156,
+            "bac_time_nbr": 18.24802,
+            "bac_time_lagM4": 18.10766,
+            "dec7_cond_hi14_bval": 16.14908,
+            "dec7_cond_hi14_on_grid_pct": 100.0,
+            "dec7_cond_hi14_details": {
+              "on_grid_count": 3053568,
+              "escape_count": 0,
+              "on_grid_pct": 100.0,
+              "flags_bytes": 49,
+              "ranks_bytes": 6163982,
+              "escapes_bytes": 0,
+              "total_bytes": 6164039,
+              "bits_per_val": 16.149079372065728
+            }
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99996,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08006,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.0221,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17786,
+              "std": 5e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.26914,
+              "std": 0.0001,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.1246,
+              "std": 0.00011,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_bval": {
+              "mean": 18.50345,
+              "std": 0.00023,
+              "n_seeds": 3
+            },
+            "dec7_cond_hi14_on_grid_pct": {
+              "mean": 34.79053,
+              "std": 0.00789,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.99996447716638,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.08006,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00552,
+                "plane18_lzma6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "split2b2_zstd19": 18.00044,
+                "split2b2_lzma6": 18.00106,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00106,
+                "bac_order0_plane": 18.02211,
+                "bac_time_o4": 18.17785,
+                "bac_time_nbr": 18.26917,
+                "bac_time_lagM4": 18.12447,
+                "dec7_cond_hi14_bval": 18.50351,
+                "dec7_cond_hi14_on_grid_pct": 34.7926,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 1062416,
+                  "escape_count": 1991152,
+                  "on_grid_pct": 34.79260982562039,
+                  "flags_bytes": 355281,
+                  "ranks_bytes": 2227333,
+                  "escapes_bytes": 4480092,
+                  "total_bytes": 7062714,
+                  "bits_per_val": 18.503505407444667
+                }
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.99996447716638,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00552,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.0221,
+                "bac_time_o4": 18.17792,
+                "bac_time_nbr": 18.26901,
+                "bac_time_lagM4": 18.12459,
+                "dec7_cond_hi14_bval": 18.50369,
+                "dec7_cond_hi14_on_grid_pct": 34.78,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 1062030,
+                  "escape_count": 1991538,
+                  "on_grid_pct": 34.77996887575453,
+                  "flags_bytes": 355238,
+                  "ranks_bytes": 2226576,
+                  "escapes_bytes": 4480961,
+                  "total_bytes": 7062783,
+                  "bits_per_val": 18.503686179577464
+                }
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.99996447716638,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00552,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.0221,
+                "bac_time_o4": 18.1778,
+                "bac_time_nbr": 18.26925,
+                "bac_time_lagM4": 18.12473,
+                "dec7_cond_hi14_bval": 18.50314,
+                "dec7_cond_hi14_on_grid_pct": 34.799,
+                "dec7_cond_hi14_details": {
+                  "on_grid_count": 1062612,
+                  "escape_count": 1990956,
+                  "on_grid_pct": 34.79902854627767,
+                  "flags_bytes": 355288,
+                  "ranks_bytes": 2227627,
+                  "escapes_bytes": 4479651,
+                  "total_bytes": 7062574,
+                  "bits_per_val": 18.50313862340711
+                }
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99996,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08395,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zlib6": {
+              "mean": 18.00354,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00385,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.02209,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_o4": {
+              "mean": 18.17292,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_nbr": {
+              "mean": 18.26178,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_lagM4": {
+              "mean": 18.11922,
+              "std": 0.0,
+              "n_seeds": 1
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 301,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.99996447716638,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.08395,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00354,
+                "plane18_lzma6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00385,
+                "split2b2_zstd19": 18.00044,
+                "split2b2_lzma6": 18.00106,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00106,
+                "bac_order0_plane": 18.02209,
+                "bac_time_o4": 18.17292,
+                "bac_time_nbr": 18.26178,
+                "bac_time_lagM4": 18.11922
+              }
+            }
+          ]
+        },
+        "adj_xor": {
+          "original": {
+            "n_vals": 3053568,
+            "marginal_bitplane_entropy_sum": 17.996686819964616,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00044,
+            "bitpack18_zlib6": 18.00552,
+            "bitpack18_zstd19": 18.00044,
+            "bitpack18_lzma6": 18.00106,
+            "bitpack18_bz2": 18.07998,
+            "plane18_zstd3": 18.00044,
+            "plane18_zlib6": 17.99584,
+            "plane18_lzma6": 17.99257,
+            "split2b2_zstd3": 18.00044,
+            "split2b2_zlib6": 17.99387,
+            "split2b2_zstd19": 17.9812,
+            "split2b2_lzma6": 17.99273,
+            "dt_mod18_split2b2_zstd3": 18.00044,
+            "dt_xor18_split2b2_zstd3": 18.00044,
+            "dt_mod18_split2b2_lzma6": 18.00106,
+            "dt_xor18_split2b2_lzma6": 17.99822,
+            "bac_order0_plane": 18.01802,
+            "bac_time_o4": 18.16246,
+            "bac_time_nbr": 18.2473,
+            "bac_time_lagM4": 18.10747
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99669,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08264,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00547,
+              "std": 2e-05,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.01801,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17356,
+              "std": 4e-05,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.26504,
+              "std": 0.0001,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.12031,
+              "std": 5e-05,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996686819964616,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.08264,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00546,
+                "plane18_lzma6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "split2b2_zstd19": 18.00044,
+                "split2b2_lzma6": 18.00106,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00106,
+                "bac_order0_plane": 18.018,
+                "bac_time_o4": 18.1735,
+                "bac_time_nbr": 18.26512,
+                "bac_time_lagM4": 18.12038
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996686819964616,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.0055,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.01802,
+                "bac_time_o4": 18.17359,
+                "bac_time_nbr": 18.26489,
+                "bac_time_lagM4": 18.12029
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996686819964616,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00546,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.01801,
+                "bac_time_o4": 18.1736,
+                "bac_time_nbr": 18.2651,
+                "bac_time_lagM4": 18.12027
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99669,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08406,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zlib6": {
+              "mean": 18.00217,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_lzma6": {
+              "mean": 18.001,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zlib6": {
+              "mean": 18.0006,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd19": {
+              "mean": 17.99413,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 17.99881,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00095,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.01802,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_o4": {
+              "mean": 18.16695,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_nbr": {
+              "mean": 18.25117,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_lagM4": {
+              "mean": 18.10974,
+              "std": 0.0,
+              "n_seeds": 1
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 301,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996686819964616,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.08406,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00217,
+                "plane18_lzma6": 18.001,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.0006,
+                "split2b2_zstd19": 17.99413,
+                "split2b2_lzma6": 17.99881,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00095,
+                "bac_order0_plane": 18.01802,
+                "bac_time_o4": 18.16695,
+                "bac_time_nbr": 18.25117,
+                "bac_time_lagM4": 18.10974
+              }
+            }
+          ]
+        },
+        "m4_xor": {
+          "original": {
+            "n_vals": 3053568,
+            "marginal_bitplane_entropy_sum": 17.996582105070125,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00044,
+            "bitpack18_zlib6": 18.00552,
+            "bitpack18_zstd19": 18.00044,
+            "bitpack18_lzma6": 18.00106,
+            "bitpack18_bz2": 18.08077,
+            "plane18_zstd3": 18.00044,
+            "plane18_zlib6": 17.99588,
+            "plane18_lzma6": 17.99245,
+            "split2b2_zstd3": 18.00044,
+            "split2b2_zlib6": 17.99384,
+            "split2b2_zstd19": 17.9809,
+            "split2b2_lzma6": 17.99274,
+            "dt_mod18_split2b2_zstd3": 18.00044,
+            "dt_xor18_split2b2_zstd3": 18.00044,
+            "dt_mod18_split2b2_lzma6": 18.00106,
+            "dt_xor18_split2b2_lzma6": 17.99824,
+            "bac_order0_plane": 18.01799,
+            "bac_time_o4": 18.16239,
+            "bac_time_nbr": 18.24713,
+            "bac_time_lagM4": 18.1072
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99658,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.0822,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.00548,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.01798,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.17357,
+              "std": 0.00014,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.26507,
+              "std": 0.00015,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.12041,
+              "std": 0.00011,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996582105070125,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.0822,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00548,
+                "plane18_lzma6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "split2b2_zstd19": 18.00044,
+                "split2b2_lzma6": 18.00106,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00106,
+                "bac_order0_plane": 18.01798,
+                "bac_time_o4": 18.17339,
+                "bac_time_nbr": 18.26525,
+                "bac_time_lagM4": 18.12044
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996582105070125,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00549,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00552,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.01798,
+                "bac_time_o4": 18.17359,
+                "bac_time_nbr": 18.26488,
+                "bac_time_lagM4": 18.12026
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996582105070125,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00546,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00551,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 18.01798,
+                "bac_time_o4": 18.17372,
+                "bac_time_nbr": 18.26507,
+                "bac_time_lagM4": 18.12053
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.99658,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.08143,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zlib6": {
+              "mean": 18.00217,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00049,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd19": {
+              "mean": 17.99408,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 17.99885,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00099,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 18.01799,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_o4": {
+              "mean": 18.16696,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_nbr": {
+              "mean": 18.25124,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_lagM4": {
+              "mean": 18.10976,
+              "std": 0.0,
+              "n_seeds": 1
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 301,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.996582105070125,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.08143,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00217,
+                "plane18_lzma6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00049,
+                "split2b2_zstd19": 17.99408,
+                "split2b2_lzma6": 17.99885,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00099,
+                "bac_order0_plane": 18.01799,
+                "bac_time_o4": 18.16696,
+                "bac_time_nbr": 18.25124,
+                "bac_time_lagM4": 18.10976
+              }
+            }
+          ]
+        },
+        "adj_orddelta": {
+          "original": {
+            "n_vals": 3053568,
+            "marginal_bitplane_entropy_sum": 17.98649032669079,
+            "raw_bitpack18_bval": 18.0,
+            "bitpack18_zstd3": 18.00044,
+            "bitpack18_zlib6": 18.00552,
+            "bitpack18_zstd19": 18.00044,
+            "bitpack18_lzma6": 18.00106,
+            "bitpack18_bz2": 18.07907,
+            "plane18_zstd3": 17.89124,
+            "plane18_zlib6": 17.88498,
+            "plane18_lzma6": 17.88598,
+            "split2b2_zstd3": 17.97118,
+            "split2b2_zlib6": 17.96548,
+            "split2b2_zstd19": 17.94985,
+            "split2b2_lzma6": 17.96011,
+            "dt_mod18_split2b2_zstd3": 18.00044,
+            "dt_xor18_split2b2_zstd3": 17.97441,
+            "dt_mod18_split2b2_lzma6": 18.00105,
+            "dt_xor18_split2b2_lzma6": 17.96989,
+            "bac_order0_plane": 17.99998,
+            "bac_time_o4": 18.00873,
+            "bac_time_nbr": 18.153,
+            "bac_time_lagM4": 17.99349
+          },
+          "bitwise_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.98649,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.07885,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "plane18_zlib6": {
+              "mean": 18.0011,
+              "std": 5e-05,
+              "n_seeds": 3
+            },
+            "plane18_lzma6": {
+              "mean": 18.00087,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "split2b2_zlib6": {
+              "mean": 18.00218,
+              "std": 4e-05,
+              "n_seeds": 3
+            },
+            "split2b2_zstd19": {
+              "mean": 17.99863,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 3
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 17.99998,
+              "std": 1e-05,
+              "n_seeds": 3
+            },
+            "bac_time_o4": {
+              "mean": 18.15558,
+              "std": 0.0001,
+              "n_seeds": 3
+            },
+            "bac_time_nbr": {
+              "mean": 18.24691,
+              "std": 0.00012,
+              "n_seeds": 3
+            },
+            "bac_time_lagM4": {
+              "mean": 18.10242,
+              "std": 9e-05,
+              "n_seeds": 3
+            }
+          },
+          "bitwise_shuffled_runs": [
+            {
+              "seed": 201,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.98649032669079,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.07885,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00117,
+                "plane18_lzma6": 18.00087,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00223,
+                "split2b2_zstd19": 17.99863,
+                "split2b2_lzma6": 18.00106,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 18.00106,
+                "bac_order0_plane": 17.99997,
+                "bac_time_o4": 18.15568,
+                "bac_time_nbr": 18.24703,
+                "bac_time_lagM4": 18.10253
+              }
+            },
+            {
+              "seed": 202,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.98649032669079,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00108,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00216,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 17.99999,
+                "bac_time_o4": 18.15544,
+                "bac_time_nbr": 18.24695,
+                "bac_time_lagM4": 18.10231
+              }
+            },
+            {
+              "seed": 203,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.98649032669079,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "plane18_zstd3": 18.00044,
+                "plane18_zlib6": 18.00106,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 18.00214,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "bac_order0_plane": 17.99997,
+                "bac_time_o4": 18.15563,
+                "bac_time_nbr": 18.24675,
+                "bac_time_lagM4": 18.10243
+              }
+            }
+          ],
+          "word_shuffled_summary": {
+            "marginal_bitplane_entropy_sum": {
+              "mean": 17.98649,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "raw_bitpack18_bval": {
+              "mean": 18.0,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zlib6": {
+              "mean": 18.00552,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_zstd19": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bitpack18_bz2": {
+              "mean": 18.07903,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zstd3": {
+              "mean": 17.99004,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_zlib6": {
+              "mean": 17.97789,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "plane18_lzma6": {
+              "mean": 17.97524,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zlib6": {
+              "mean": 17.9835,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_zstd19": {
+              "mean": 17.9722,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "split2b2_lzma6": {
+              "mean": 17.97677,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_zstd3": {
+              "mean": 18.00044,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_mod18_split2b2_lzma6": {
+              "mean": 18.00106,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "dt_xor18_split2b2_lzma6": {
+              "mean": 17.98774,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_order0_plane": {
+              "mean": 17.99997,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_o4": {
+              "mean": 18.13407,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_nbr": {
+              "mean": 18.23358,
+              "std": 0.0,
+              "n_seeds": 1
+            },
+            "bac_time_lagM4": {
+              "mean": 18.09229,
+              "std": 0.0,
+              "n_seeds": 1
+            }
+          },
+          "word_shuffled_runs": [
+            {
+              "seed": 301,
+              "metrics": {
+                "n_vals": 3053568,
+                "marginal_bitplane_entropy_sum": 17.98649032669079,
+                "raw_bitpack18_bval": 18.0,
+                "bitpack18_zstd3": 18.00044,
+                "bitpack18_zlib6": 18.00552,
+                "bitpack18_zstd19": 18.00044,
+                "bitpack18_lzma6": 18.00106,
+                "bitpack18_bz2": 18.07903,
+                "plane18_zstd3": 17.99004,
+                "plane18_zlib6": 17.97789,
+                "plane18_lzma6": 17.97524,
+                "split2b2_zstd3": 18.00044,
+                "split2b2_zlib6": 17.9835,
+                "split2b2_zstd19": 17.9722,
+                "split2b2_lzma6": 17.97677,
+                "dt_mod18_split2b2_zstd3": 18.00044,
+                "dt_xor18_split2b2_zstd3": 18.00044,
+                "dt_mod18_split2b2_lzma6": 18.00106,
+                "dt_xor18_split2b2_lzma6": 17.98774,
+                "bac_order0_plane": 17.99997,
+                "bac_time_o4": 18.13407,
+                "bac_time_nbr": 18.23358,
+                "bac_time_lagM4": 18.09229
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "elapsed_sec": 653.07
+}

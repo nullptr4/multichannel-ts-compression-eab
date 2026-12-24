@@ -1,0 +1,62 @@
+--- a/cpp/Compress/sprintz_delta_lowdim.cpp
++++ b/cpp/Compress/sprintz_delta_lowdim.cpp
+@@ -474,7 +474,7 @@
+     // allocate temp vars of minimal possible size such that we can
+     // do vector loads and stores (except bitwidths, which are u64s so
+     // that we can store directly after sad_epu8)
+-    uint8_t*  headers = (uint8_t*) calloc(1, total_header_bytes);
++    uint8_t*  headers = (uint8_t*) calloc(1, total_header_bytes + 8);
+     uint_t* deltas = (uint_t*)calloc(block_sz * padded_ndims, elem_sz);
+     uint_t* prev_vals_ar = (uint_t*)calloc(padded_ndims, elem_sz);
+ 
+--- a/cpp/Compress/sprintz_xff_lowdim.cpp
++++ b/cpp/Compress/sprintz_xff_lowdim.cpp
+@@ -498,7 +498,7 @@
+     // do vector loads and stores (except bitwidths, which are u64s so
+     // that we can store directly after sad_epu8)
+     // uint8_t*  headers = (uint8_t*) calloc(1, group_header_sz);
+-    uint8_t*  headers = (uint8_t*)calloc(1, total_header_bytes);
++    uint8_t*  headers = (uint8_t*)calloc(1, total_header_bytes + 8);
+ 
+     // extra row in errs is to store last decoded values
+     // TODO just special case very first row
+--- a/cpp/Compress/util.h
++++ b/cpp/Compress/util.h
+@@ -85,7 +85,7 @@
+  * @returns A pointer to `size` bytes of memory, aligned to an `alignment`-byte
+  *  boundary.
+  */
+-static inline void* _aligned_alloc(size_t alignment, size_t size, bool zero) {
++static inline void* sprintz_aligned_alloc(size_t alignment, size_t size, bool zero) {
+     size_t request_size = size + alignment;
+     char* buf = (char*)(zero ? calloc(1, request_size) : malloc(request_size));
+ 
+@@ -101,8 +101,8 @@
+     return (void*)ret;
+ }
+ 
+-/* Free memory allocated with _aligned_alloc */
+-static inline void _aligned_free(void* aligned_ptr) {
++/* Free memory allocated with sprintz_aligned_alloc */
++static inline void sprintz_aligned_free(void* aligned_ptr) {
+     int offset = *(((char*)aligned_ptr) - 1);
+     free(((char*)aligned_ptr) - offset);
+ }
+@@ -113,7 +113,7 @@
+ 
+     explicit aligned_array(size_t size=0, bool zero=true):
+         _data(size ?
+-            (DataT*)_aligned_alloc(AlignBytes, size * sizeof(DataT), zero) :
++            (DataT*)sprintz_aligned_alloc(AlignBytes, size * sizeof(DataT), zero) :
+             nullptr),
+         _size(size)
+     {}
+@@ -132,7 +132,7 @@
+ 
+     ~aligned_array() {
+         // printf("freeing aligned array...");
+-        if (_data != nullptr) { _aligned_free(_data); }
++        if (_data != nullptr) { sprintz_aligned_free(_data); }
+         // printf("freed aligned array!");
+     }
+ 

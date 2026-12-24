@@ -1,0 +1,2448 @@
+{
+  "round": "R21",
+  "timestamp_local": "2026-12-24 05:51:58",
+  "ready_file": {
+    "name": "READY",
+    "bytes": 205,
+    "sha256": "8677b924990f9576b948c643929aecf3ee00981512cb0257041931c94b761e21",
+    "content_preview": "103\n104\n105\n106\n107\n108\n109\n111\n112\n113\n114\n115\n116\n117\n118\n119\n121\n122\n123\n124\n201\n207\n208\n209\n210\n212\n213\n214\n215\n217\n219\n220\n221\n222\n223\n228\n230\n231\n232\n233\n234\n"
+  },
+  "r02_manifests": {
+    "RECORDS_sha256": "fcdca7ead9fc93f612f7e025029241cb6429ba2fcd05327b661bdc6b26fbcb57",
+    "SHA256SUMS_sha256": "b61158a96d5f2ca80edfb354a9a66a6324836c390a84e1966dcee2b907d6be43",
+    "total_records_in_RECORDS": 48
+  },
+  "exclusion_rule": {
+    "excluded_prior_records": [
+      "100",
+      "101",
+      "102",
+      "200",
+      "203",
+      "205"
+    ],
+    "excluded_same_subject": [
+      "202"
+    ],
+    "retained_from_pair": "201",
+    "target_count": 41,
+    "target_records": [
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "121",
+      "122",
+      "123",
+      "124",
+      "201",
+      "207",
+      "208",
+      "209",
+      "210",
+      "212",
+      "213",
+      "214",
+      "215",
+      "217",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "228",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234"
+    ]
+  },
+  "holdout_dir_unexpected_files": [
+    "fetch.log",
+    "fetch.py"
+  ],
+  "extraction_params": {
+    "block_len": 4096,
+    "blocks_per_record": 32,
+    "expected_fs": 360.0,
+    "expected_n_sig": 2,
+    "expected_format": 212,
+    "channel_order": "preserved_as_in_hea",
+    "filtering_or_scaling": "none"
+  },
+  "summary": {
+    "valid_record_count": 41,
+    "failed_record_count": 0,
+    "valid_records": [
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "121",
+      "122",
+      "123",
+      "124",
+      "201",
+      "207",
+      "208",
+      "209",
+      "210",
+      "212",
+      "213",
+      "214",
+      "215",
+      "217",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "228",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234"
+    ],
+    "failed_records": [],
+    "total_blocks": 1312,
+    "raw_int16_bytes": 21495808,
+    "tensor_sha256": "af67b88cb8c32660396ec4ae9723b42253362817c6cc08157e7363f5f638ba4f",
+    "blocks_npz_sha256": "d24899ffea568625bfd18cc7db7c8fbf0d114eed2af006046cabee69ed6ad5c4",
+    "blocks_index_csv_sha256": "1c83cf98e8a16695efb9ff9270fe3e06a88eabc4e8cf5bf7a84f062f9849f663",
+    "delta1_i32_range": [
+      -128,
+      127
+    ],
+    "delta2_i32_range": [
+      -214,
+      222
+    ],
+    "int16_diff_overflow_possible": false,
+    "status": "PASS_ALL_41_RECORDS"
+  },
+  "per_record_audit": [
+    {
+      "record": "103",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "103.hea": {
+          "exists": true,
+          "bytes": 142,
+          "sha256": "3da9706fc27cc5d627a31b04b74b908ac0b6e061843a87cbd57801e5ea0fed7b",
+          "official_sha256": "3da9706fc27cc5d627a31b04b74b908ac0b6e061843a87cbd57801e5ea0fed7b",
+          "sha256_match": true
+        },
+        "103.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "f7994f0bd196730779998b4bddf26cb47f396599fb370a08b5cb29a3ac4d555d",
+          "official_sha256": "f7994f0bd196730779998b4bddf26cb47f396599fb370a08b5cb29a3ac4d555d",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "103.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 949,
+          "checksum": 11457,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "103.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1034,
+          "checksum": -31983,
+          "desc": "V2"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 0,
+      "sig_max": 2047,
+      "ch0_min": 502,
+      "ch0_max": 1649,
+      "ch1_min": 0,
+      "ch1_max": 2047,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "104",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "104.hea": {
+          "exists": true,
+          "bytes": 378,
+          "sha256": "46b5d09e2cae7caaf48f61fc7d0f20962035cf057cf675097fc7d64c4796748f",
+          "official_sha256": "46b5d09e2cae7caaf48f61fc7d0f20962035cf057cf675097fc7d64c4796748f",
+          "sha256_match": true
+        },
+        "104.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "aeb19bd805996167c6edd8f1b1a659486c0cbad101f06f1426548784d9634354",
+          "official_sha256": "aeb19bd805996167c6edd8f1b1a659486c0cbad101f06f1426548784d9634354",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "104.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 994,
+          "checksum": -14371,
+          "desc": "V5"
+        },
+        {
+          "idx": 1,
+          "filename": "104.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1064,
+          "checksum": 17572,
+          "desc": "V2"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 637,
+      "sig_max": 1419,
+      "ch0_min": 637,
+      "ch0_max": 1419,
+      "ch1_min": 670,
+      "ch1_max": 1326,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "105",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "105.hea": {
+          "exists": true,
+          "bytes": 258,
+          "sha256": "9a024eebf8e9baf630308815e689d7e3eab471ab0069db6aded127c396418d48",
+          "official_sha256": "9a024eebf8e9baf630308815e689d7e3eab471ab0069db6aded127c396418d48",
+          "sha256_match": true
+        },
+        "105.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "fcd0153dfea69c749194bb73de7db124588857cfa2f6aecb72754894c8afde02",
+          "official_sha256": "fcd0153dfea69c749194bb73de7db124588857cfa2f6aecb72754894c8afde02",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "105.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 935,
+          "checksum": -24679,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "105.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1076,
+          "checksum": -15565,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 281,
+      "sig_max": 1624,
+      "ch0_min": 281,
+      "ch0_max": 1624,
+      "ch1_min": 511,
+      "ch1_max": 1476,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "106",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "106.hea": {
+          "exists": true,
+          "bytes": 158,
+          "sha256": "ad5ed3ee5603926a07a09f0d0c9e2a7ff10a705dbafcde3d185317730a8839ab",
+          "official_sha256": "ad5ed3ee5603926a07a09f0d0c9e2a7ff10a705dbafcde3d185317730a8839ab",
+          "sha256_match": true
+        },
+        "106.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "c017bc18b95b1f970bca143a044ee5d54168648b541e47aa656f2737a59c1202",
+          "official_sha256": "c017bc18b95b1f970bca143a044ee5d54168648b541e47aa656f2737a59c1202",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "106.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 962,
+          "checksum": 32452,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "106.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1063,
+          "checksum": 6251,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 491,
+      "sig_max": 1538,
+      "ch0_min": 611,
+      "ch0_max": 1538,
+      "ch1_min": 491,
+      "ch1_max": 1383,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "107",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "107.hea": {
+          "exists": true,
+          "bytes": 193,
+          "sha256": "7c9c70b4ccfd3e503b6d4d20eeb508aa89cfd3a5d2b530bc873aba6a2a503dd4",
+          "official_sha256": "7c9c70b4ccfd3e503b6d4d20eeb508aa89cfd3a5d2b530bc873aba6a2a503dd4",
+          "sha256_match": true
+        },
+        "107.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "ea2254006bb0503926bfb7f6ca3ccf0b3e1ae6bfa8f5eb702bab5d8e960af728",
+          "official_sha256": "ea2254006bb0503926bfb7f6ca3ccf0b3e1ae6bfa8f5eb702bab5d8e960af728",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "107.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 615,
+          "checksum": -15266,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "107.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 775,
+          "checksum": -14885,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 349,
+      "sig_max": 1717,
+      "ch0_min": 361,
+      "ch0_max": 1717,
+      "ch1_min": 349,
+      "ch1_max": 1581,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "108",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "108.hea": {
+          "exists": true,
+          "bytes": 311,
+          "sha256": "1c461d963db1883589a975daa80b4104eee6cabb2f5cfec3e0d63b78e7a6a405",
+          "official_sha256": "1c461d963db1883589a975daa80b4104eee6cabb2f5cfec3e0d63b78e7a6a405",
+          "sha256_match": true
+        },
+        "108.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "229a4ef62679dc5c6ea781bfbaec2bd784151fc9f9517f4cdecd533a9431eb20",
+          "official_sha256": "229a4ef62679dc5c6ea781bfbaec2bd784151fc9f9517f4cdecd533a9431eb20",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "108.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 999,
+          "checksum": -24080,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "108.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 868,
+          "checksum": -28914,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 126,
+      "sig_max": 1654,
+      "ch0_min": 417,
+      "ch0_max": 1497,
+      "ch1_min": 126,
+      "ch1_max": 1654,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "109",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "109.hea": {
+          "exists": true,
+          "bytes": 195,
+          "sha256": "3b21402a9a096acb6a2199b25681e40b0dd201494cb023ded514cd9726bb7fad",
+          "official_sha256": "3b21402a9a096acb6a2199b25681e40b0dd201494cb023ded514cd9726bb7fad",
+          "sha256_match": true
+        },
+        "109.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "267afd6ced7a1fd5a8bcd21fcc2b83287e37e3ef57f32e8a0fe39a6e021951cd",
+          "official_sha256": "267afd6ced7a1fd5a8bcd21fcc2b83287e37e3ef57f32e8a0fe39a6e021951cd",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "109.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1059,
+          "checksum": 24085,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "109.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1151,
+          "checksum": 27089,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 385,
+      "sig_max": 1650,
+      "ch0_min": 385,
+      "ch0_max": 1650,
+      "ch1_min": 641,
+      "ch1_max": 1312,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "111",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "111.hea": {
+          "exists": true,
+          "bytes": 285,
+          "sha256": "9e635a715d6cc44a716a7a73c6dd365bd94099f94e63accb2a65c5b25b4b69b5",
+          "official_sha256": "9e635a715d6cc44a716a7a73c6dd365bd94099f94e63accb2a65c5b25b4b69b5",
+          "sha256_match": true
+        },
+        "111.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "8372d98ae59fbfd023502a9d0fc03fb5383083da92584b964484e18593e08485",
+          "official_sha256": "8372d98ae59fbfd023502a9d0fc03fb5383083da92584b964484e18593e08485",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "111.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1017,
+          "checksum": 20838,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "111.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1031,
+          "checksum": 12452,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 460,
+      "sig_max": 1574,
+      "ch0_min": 460,
+      "ch0_max": 1499,
+      "ch1_min": 678,
+      "ch1_max": 1574,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "112",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "112.hea": {
+          "exists": true,
+          "bytes": 198,
+          "sha256": "a78dc4b0907b3db806395cff76b3a2e9a70e889b9dc3702c7de55aa8b41abd7d",
+          "official_sha256": "a78dc4b0907b3db806395cff76b3a2e9a70e889b9dc3702c7de55aa8b41abd7d",
+          "sha256_match": true
+        },
+        "112.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "3c7af9758687314255b5d946a58d9509d53ecf2a300230684fa8ecf00b774bdb",
+          "official_sha256": "3c7af9758687314255b5d946a58d9509d53ecf2a300230684fa8ecf00b774bdb",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "112.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 874,
+          "checksum": -5916,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "112.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 900,
+          "checksum": 20645,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 497,
+      "sig_max": 1188,
+      "ch0_min": 497,
+      "ch0_max": 1188,
+      "ch1_min": 779,
+      "ch1_max": 1123,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "113",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "113.hea": {
+          "exists": true,
+          "bytes": 235,
+          "sha256": "848ed5243adaf3b53c72b36b1a5a8b5b8cf585a1d78a02e7b25c1d38818d4343",
+          "official_sha256": "848ed5243adaf3b53c72b36b1a5a8b5b8cf585a1d78a02e7b25c1d38818d4343",
+          "sha256_match": true
+        },
+        "113.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "f5509b71dabaaa11c53f687ee17aab0071bce3d471e2ab77c71a6434f5b7aacf",
+          "official_sha256": "f5509b71dabaaa11c53f687ee17aab0071bce3d471e2ab77c71a6434f5b7aacf",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "113.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 932,
+          "checksum": -32352,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "113.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1050,
+          "checksum": 24178,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 779,
+      "sig_max": 1534,
+      "ch0_min": 779,
+      "ch0_max": 1534,
+      "ch1_min": 867,
+      "ch1_max": 1226,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "114",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "114.hea": {
+          "exists": true,
+          "bytes": 160,
+          "sha256": "830ba89cebf60945db0c78332e3cc6c64acbe218f6f16594660d4f17423ee889",
+          "official_sha256": "830ba89cebf60945db0c78332e3cc6c64acbe218f6f16594660d4f17423ee889",
+          "sha256_match": true
+        },
+        "114.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "2ae83463edcfec256b79ce93716dcb40f289bacbe9e5e7a66cd00d0a31099d4b",
+          "official_sha256": "2ae83463edcfec256b79ce93716dcb40f289bacbe9e5e7a66cd00d0a31099d4b",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "114.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1015,
+          "checksum": -11371,
+          "desc": "V5"
+        },
+        {
+          "idx": 1,
+          "filename": "114.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1027,
+          "checksum": -13230,
+          "desc": "MLII"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 523,
+      "sig_max": 1778,
+      "ch0_min": 546,
+      "ch0_max": 1387,
+      "ch1_min": 523,
+      "ch1_max": 1778,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "115",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "115.hea": {
+          "exists": true,
+          "bytes": 126,
+          "sha256": "3212847a692bf3bc5e1dde0343d272e7d56735983276031420060d51d0cdd41c",
+          "official_sha256": "3212847a692bf3bc5e1dde0343d272e7d56735983276031420060d51d0cdd41c",
+          "sha256_match": true
+        },
+        "115.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "34185efe9889608c76ebfbf5a467d3457970c6d11b77a2bf81b94bcf46e07c41",
+          "official_sha256": "34185efe9889608c76ebfbf5a467d3457970c6d11b77a2bf81b94bcf46e07c41",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "115.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 908,
+          "checksum": 1470,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "115.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 957,
+          "checksum": 31935,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 44,
+      "sig_max": 1732,
+      "ch0_min": 447,
+      "ch0_max": 1506,
+      "ch1_min": 44,
+      "ch1_max": 1732,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "116",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "116.hea": {
+          "exists": true,
+          "bytes": 158,
+          "sha256": "5553273cafa68c106468ddfaa3bd1d6a30daec53cff1642d3592a20110b2edad",
+          "official_sha256": "5553273cafa68c106468ddfaa3bd1d6a30daec53cff1642d3592a20110b2edad",
+          "sha256_match": true
+        },
+        "116.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "0ab38cfca76d816673213dcd570504bb3ab02ef76d51540fd7a6075bc580ad85",
+          "official_sha256": "0ab38cfca76d816673213dcd570504bb3ab02ef76d51540fd7a6075bc580ad85",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "116.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 960,
+          "checksum": -3609,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "116.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 776,
+          "checksum": -27349,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 0,
+      "sig_max": 2047,
+      "ch0_min": 0,
+      "ch0_max": 2047,
+      "ch1_min": 513,
+      "ch1_max": 1057,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "117",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "117.hea": {
+          "exists": true,
+          "bytes": 127,
+          "sha256": "452e70b5eb3fe3ebc3fc61284f70b788dbf83bb98f951c2b0bb5f0b95156d06a",
+          "official_sha256": "452e70b5eb3fe3ebc3fc61284f70b788dbf83bb98f951c2b0bb5f0b95156d06a",
+          "sha256_match": true
+        },
+        "117.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "2ce7de6f20baf4cfef0369f9a13fa53784d18e2da78c11afa1e4c55e8ad1900e",
+          "official_sha256": "2ce7de6f20baf4cfef0369f9a13fa53784d18e2da78c11afa1e4c55e8ad1900e",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "117.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 839,
+          "checksum": 31170,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "117.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 930,
+          "checksum": 28083,
+          "desc": "V2"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 268,
+      "sig_max": 1676,
+      "ch0_min": 421,
+      "ch0_max": 1166,
+      "ch1_min": 268,
+      "ch1_max": 1676,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "118",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "118.hea": {
+          "exists": true,
+          "bytes": 167,
+          "sha256": "48a3d0c4e7742ca0e39a2cbb3ea5142a4d41261adbd0bb25651e0fcd9c6aef2b",
+          "official_sha256": "48a3d0c4e7742ca0e39a2cbb3ea5142a4d41261adbd0bb25651e0fcd9c6aef2b",
+          "sha256_match": true
+        },
+        "118.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "66ea4b70b7d64abd0f49089ae1b8f0f577664c46e5b29ac23b291934e063df15",
+          "official_sha256": "66ea4b70b7d64abd0f49089ae1b8f0f577664c46e5b29ac23b291934e063df15",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "118.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 857,
+          "checksum": 8669,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "118.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 921,
+          "checksum": -25621,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 258,
+      "sig_max": 1793,
+      "ch0_min": 406,
+      "ch0_max": 1503,
+      "ch1_min": 258,
+      "ch1_max": 1793,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "119",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "119.hea": {
+          "exists": true,
+          "bytes": 158,
+          "sha256": "658f01382d7280a06e2f4c06363569d477394a6898c69ee788bb383f6092df63",
+          "official_sha256": "658f01382d7280a06e2f4c06363569d477394a6898c69ee788bb383f6092df63",
+          "sha256_match": true
+        },
+        "119.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "02a286a28e69b441568add915f16a2856b22bab893bf8729ee9654411ed3a5aa",
+          "official_sha256": "02a286a28e69b441568add915f16a2856b22bab893bf8729ee9654411ed3a5aa",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "119.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 825,
+          "checksum": 2943,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "119.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 930,
+          "checksum": -26388,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 195,
+      "sig_max": 1524,
+      "ch0_min": 427,
+      "ch0_max": 1524,
+      "ch1_min": 195,
+      "ch1_max": 1488,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "121",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "121.hea": {
+          "exists": true,
+          "bytes": 150,
+          "sha256": "1838d38ff54fed9b831207761d7321682dad0b693f944e4c3a4e6388c46ca6ff",
+          "official_sha256": "1838d38ff54fed9b831207761d7321682dad0b693f944e4c3a4e6388c46ca6ff",
+          "sha256_match": true
+        },
+        "121.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "679f374a7b2557fed04a4bc5648301ce9bdd38e5a4f13b2e63ebbcf7cb3fb482",
+          "official_sha256": "679f374a7b2557fed04a4bc5648301ce9bdd38e5a4f13b2e63ebbcf7cb3fb482",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "121.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 849,
+          "checksum": 6097,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "121.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 894,
+          "checksum": 6929,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 134,
+      "sig_max": 1304,
+      "ch0_min": 134,
+      "ch0_max": 1304,
+      "ch1_min": 291,
+      "ch1_max": 1290,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "122",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "122.hea": {
+          "exists": true,
+          "bytes": 221,
+          "sha256": "b43ca64ed2c6e69d15def2c30f8cb2cbf25cb807f9530b1e7d5cfed2fd496f70",
+          "official_sha256": "b43ca64ed2c6e69d15def2c30f8cb2cbf25cb807f9530b1e7d5cfed2fd496f70",
+          "sha256_match": true
+        },
+        "122.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "a700c794bfe23565603d75dc5706915f5436e522802d260e758683d11f5b9e13",
+          "official_sha256": "a700c794bfe23565603d75dc5706915f5436e522802d260e758683d11f5b9e13",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "122.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 868,
+          "checksum": -14865,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "122.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 877,
+          "checksum": 19763,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 584,
+      "sig_max": 1274,
+      "ch0_min": 584,
+      "ch0_max": 1274,
+      "ch1_min": 709,
+      "ch1_max": 1096,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "123",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "123.hea": {
+          "exists": true,
+          "bytes": 183,
+          "sha256": "aab5351e9da6f4beb22392f1a469df4a9e4b8017fea820432cf7d1846244d094",
+          "official_sha256": "aab5351e9da6f4beb22392f1a469df4a9e4b8017fea820432cf7d1846244d094",
+          "sha256_match": true
+        },
+        "123.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "8a685a846b82d72aac4dd86171ad0fe5b19c0bd9ce51ddc1e6f015f73b2d8c3a",
+          "official_sha256": "8a685a846b82d72aac4dd86171ad0fe5b19c0bd9ce51ddc1e6f015f73b2d8c3a",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "123.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 863,
+          "checksum": 22856,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "123.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 933,
+          "checksum": -30643,
+          "desc": "V5"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 405,
+      "sig_max": 1436,
+      "ch0_min": 405,
+      "ch0_max": 1436,
+      "ch1_min": 643,
+      "ch1_max": 1191,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "124",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "124.hea": {
+          "exists": true,
+          "bytes": 219,
+          "sha256": "2200f917fe7a1fa817b79069a274d3291a6fa66289521af5e7d38edeb3e82bce",
+          "official_sha256": "2200f917fe7a1fa817b79069a274d3291a6fa66289521af5e7d38edeb3e82bce",
+          "sha256_match": true
+        },
+        "124.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "296988e49d2653eb499ad0b17c46826b4296b7eaf94df3f76f1ba2dcdf6bc48b",
+          "official_sha256": "296988e49d2653eb499ad0b17c46826b4296b7eaf94df3f76f1ba2dcdf6bc48b",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "124.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 824,
+          "checksum": 9673,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "124.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 887,
+          "checksum": 29880,
+          "desc": "V4"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 303,
+      "sig_max": 1543,
+      "ch0_min": 303,
+      "ch0_max": 1543,
+      "ch1_min": 372,
+      "ch1_max": 1516,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "201",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "201.hea": {
+          "exists": true,
+          "bytes": 284,
+          "sha256": "dba34d6252879af28c1d10cde200989a4f6507d98df4395f5cba5f81af5b7e5a",
+          "official_sha256": "dba34d6252879af28c1d10cde200989a4f6507d98df4395f5cba5f81af5b7e5a",
+          "sha256_match": true
+        },
+        "201.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "16610ae46eff900794597503d15af4572a8b1518f18dbed2843b7e68c81f3898",
+          "official_sha256": "16610ae46eff900794597503d15af4572a8b1518f18dbed2843b7e68c81f3898",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "201.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 972,
+          "checksum": -519,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "201.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 982,
+          "checksum": 30947,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 609,
+      "sig_max": 1433,
+      "ch0_min": 761,
+      "ch0_max": 1433,
+      "ch1_min": 609,
+      "ch1_max": 1197,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "207",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "207.hea": {
+          "exists": true,
+          "bytes": 546,
+          "sha256": "7645d488d4c304760aae0a709193ffa13692c317b551bcbdcbb37011032178d8",
+          "official_sha256": "7645d488d4c304760aae0a709193ffa13692c317b551bcbdcbb37011032178d8",
+          "sha256_match": true
+        },
+        "207.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "139f99250366fbf347cba4d8ea1fbe788f98cb1b93b70f50ccba70122d908605",
+          "official_sha256": "139f99250366fbf347cba4d8ea1fbe788f98cb1b93b70f50ccba70122d908605",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "207.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 981,
+          "checksum": 11594,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "207.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1043,
+          "checksum": -9539,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 233,
+      "sig_max": 1637,
+      "ch0_min": 233,
+      "ch0_max": 1481,
+      "ch1_min": 625,
+      "ch1_max": 1637,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "208",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "208.hea": {
+          "exists": true,
+          "bytes": 308,
+          "sha256": "5a27efda1bea972440a0b5f40a1c322898693e9602d5ce4722fe750b7dea46e9",
+          "official_sha256": "5a27efda1bea972440a0b5f40a1c322898693e9602d5ce4722fe750b7dea46e9",
+          "sha256_match": true
+        },
+        "208.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "22873623623c44ee413a5b60cacb15d4af2723734836fb3ae45d9ff96bdb36e7",
+          "official_sha256": "22873623623c44ee413a5b60cacb15d4af2723734836fb3ae45d9ff96bdb36e7",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "208.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1003,
+          "checksum": 8074,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "208.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1062,
+          "checksum": 20649,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 327,
+      "sig_max": 1754,
+      "ch0_min": 327,
+      "ch0_max": 1754,
+      "ch1_min": 512,
+      "ch1_max": 1598,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "209",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "209.hea": {
+          "exists": true,
+          "bytes": 157,
+          "sha256": "9ac1abedc17f898bf6a1db9c64c38ccf4f065ebc3989ee7740f4c0796655e590",
+          "official_sha256": "9ac1abedc17f898bf6a1db9c64c38ccf4f065ebc3989ee7740f4c0796655e590",
+          "sha256_match": true
+        },
+        "209.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "e2516dd126ea85529d9a0e8442fef5d880a492d41f0692a76e648c8437f15c5f",
+          "official_sha256": "e2516dd126ea85529d9a0e8442fef5d880a492d41f0692a76e648c8437f15c5f",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "209.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1020,
+          "checksum": -27806,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "209.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1056,
+          "checksum": -31706,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 733,
+      "sig_max": 1401,
+      "ch0_min": 733,
+      "ch0_max": 1401,
+      "ch1_min": 735,
+      "ch1_max": 1242,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "210",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "210.hea": {
+          "exists": true,
+          "bytes": 158,
+          "sha256": "9d6a422834435fb8d267256f4fd01bfd8158b511f662c4b5dd8c60059944a322",
+          "official_sha256": "9d6a422834435fb8d267256f4fd01bfd8158b511f662c4b5dd8c60059944a322",
+          "sha256_match": true
+        },
+        "210.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "76e971fba03c0ae2ab261c7446240987ecde82f45dad1d4f36e290b950eb464b",
+          "official_sha256": "76e971fba03c0ae2ab261c7446240987ecde82f45dad1d4f36e290b950eb464b",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "210.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1011,
+          "checksum": 19348,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "210.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1051,
+          "checksum": -30580,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 641,
+      "sig_max": 1688,
+      "ch0_min": 700,
+      "ch0_max": 1688,
+      "ch1_min": 641,
+      "ch1_max": 1505,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "212",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "212.hea": {
+          "exists": true,
+          "bytes": 248,
+          "sha256": "f67d7c99a8ba055941e8aa98fd1f31dfd7dd1d957c85f40b488237eecba61aad",
+          "official_sha256": "f67d7c99a8ba055941e8aa98fd1f31dfd7dd1d957c85f40b488237eecba61aad",
+          "sha256_match": true
+        },
+        "212.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "6b63d3e20c40073be852e8121196d5de2ede502168fcb6c10ca5af841418cc5c",
+          "official_sha256": "6b63d3e20c40073be852e8121196d5de2ede502168fcb6c10ca5af841418cc5c",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "212.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 924,
+          "checksum": 30934,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "212.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1034,
+          "checksum": -31408,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 378,
+      "sig_max": 1533,
+      "ch0_min": 653,
+      "ch0_max": 1533,
+      "ch1_min": 378,
+      "ch1_max": 1511,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "213",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "213.hea": {
+          "exists": true,
+          "bytes": 327,
+          "sha256": "6b64b05c7a28630acf3ffb5e541d635e3fc854ea3602b1b355762f94c6058f17",
+          "official_sha256": "6b64b05c7a28630acf3ffb5e541d635e3fc854ea3602b1b355762f94c6058f17",
+          "sha256_match": true
+        },
+        "213.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "0cb13cd9299b0ab68f8f3064b2ab72f853d155abb277b68daef0a26cbc173b0d",
+          "official_sha256": "0cb13cd9299b0ab68f8f3064b2ab72f853d155abb277b68daef0a26cbc173b0d",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "213.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1022,
+          "checksum": 7666,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "213.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 901,
+          "checksum": 24094,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 313,
+      "sig_max": 1681,
+      "ch0_min": 518,
+      "ch0_max": 1681,
+      "ch1_min": 313,
+      "ch1_max": 1562,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "214",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "214.hea": {
+          "exists": true,
+          "bytes": 270,
+          "sha256": "beb6b379e93cbe94eb9f1461cccaa0131940e14322df4abbc07665b722ed9206",
+          "official_sha256": "beb6b379e93cbe94eb9f1461cccaa0131940e14322df4abbc07665b722ed9206",
+          "sha256_match": true
+        },
+        "214.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "a886b1ceb56e950858dedf5b56d3fdb5f26aef3667f8effcb880c1c000ee0cd3",
+          "official_sha256": "a886b1ceb56e950858dedf5b56d3fdb5f26aef3667f8effcb880c1c000ee0cd3",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "214.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1005,
+          "checksum": -26794,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "214.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1029,
+          "checksum": -8619,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 478,
+      "sig_max": 1584,
+      "ch0_min": 478,
+      "ch0_max": 1584,
+      "ch1_min": 535,
+      "ch1_max": 1471,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "215",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "215.hea": {
+          "exists": true,
+          "bytes": 256,
+          "sha256": "a326c25698a0773a6be986f2cae499981224d3c61d8fdcddfbb3beaf3ff0bcbd",
+          "official_sha256": "a326c25698a0773a6be986f2cae499981224d3c61d8fdcddfbb3beaf3ff0bcbd",
+          "sha256_match": true
+        },
+        "215.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "9e28799b5733a2d60470653e6f6ca26610143303233a1b7559cff54e2ad26ef9",
+          "official_sha256": "9e28799b5733a2d60470653e6f6ca26610143303233a1b7559cff54e2ad26ef9",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "215.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1068,
+          "checksum": -9300,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "215.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1061,
+          "checksum": 20682,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 714,
+      "sig_max": 1524,
+      "ch0_min": 748,
+      "ch0_max": 1524,
+      "ch1_min": 714,
+      "ch1_max": 1378,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "217",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "217.hea": {
+          "exists": true,
+          "bytes": 178,
+          "sha256": "5320a16d3a7d1dea32cdf905b7f5140772a01bf6b11065e0ab937cc6775c5ce6",
+          "official_sha256": "5320a16d3a7d1dea32cdf905b7f5140772a01bf6b11065e0ab937cc6775c5ce6",
+          "sha256_match": true
+        },
+        "217.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "de29975a2a476eaa1a3f07b90134cec70830b2d7932b213354ba175914a6040a",
+          "official_sha256": "de29975a2a476eaa1a3f07b90134cec70830b2d7932b213354ba175914a6040a",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "217.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1033,
+          "checksum": -21758,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "217.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 872,
+          "checksum": 30366,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 351,
+      "sig_max": 1704,
+      "ch0_min": 351,
+      "ch0_max": 1704,
+      "ch1_min": 723,
+      "ch1_max": 1271,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "219",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "219.hea": {
+          "exists": true,
+          "bytes": 276,
+          "sha256": "d14f0ffbf19f9842dbaa15f82bcedbc7b9b96f00f422b7e4da31112a1d1b2b67",
+          "official_sha256": "d14f0ffbf19f9842dbaa15f82bcedbc7b9b96f00f422b7e4da31112a1d1b2b67",
+          "sha256_match": true
+        },
+        "219.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "7fc27b77e313aaa40da9f39783f8fb29a6a910be148e67463e5093793644751a",
+          "official_sha256": "7fc27b77e313aaa40da9f39783f8fb29a6a910be148e67463e5093793644751a",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "219.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 885,
+          "checksum": 19659,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "219.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 833,
+          "checksum": 28558,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 403,
+      "sig_max": 1669,
+      "ch0_min": 570,
+      "ch0_max": 1554,
+      "ch1_min": 403,
+      "ch1_max": 1669,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "220",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "220.hea": {
+          "exists": true,
+          "bytes": 132,
+          "sha256": "af40adc6deb9c0e942432e69a7153e41ac252eb6c15a24a715ef258469cda2e5",
+          "official_sha256": "af40adc6deb9c0e942432e69a7153e41ac252eb6c15a24a715ef258469cda2e5",
+          "sha256_match": true
+        },
+        "220.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "c01ca1a76fb3a89e96134a08f2e5aa6e760eda59ea9086ba8aaa13ba0cca9cff",
+          "official_sha256": "c01ca1a76fb3a89e96134a08f2e5aa6e760eda59ea9086ba8aaa13ba0cca9cff",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "220.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 886,
+          "checksum": 13933,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "220.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 948,
+          "checksum": -27274,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 599,
+      "sig_max": 1407,
+      "ch0_min": 599,
+      "ch0_max": 1407,
+      "ch1_min": 688,
+      "ch1_max": 1024,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "221",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "221.hea": {
+          "exists": true,
+          "bytes": 228,
+          "sha256": "09afd18974ee6e0cfa8b5b6ce80112c4df0cfbb8c8d01d3d085ecdf7790ada7b",
+          "official_sha256": "09afd18974ee6e0cfa8b5b6ce80112c4df0cfbb8c8d01d3d085ecdf7790ada7b",
+          "sha256_match": true
+        },
+        "221.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "274d17c6a35f7adcbb10a59ea34350e5ad299c2d69e4fa579d8863213e1fe9ae",
+          "official_sha256": "274d17c6a35f7adcbb10a59ea34350e5ad299c2d69e4fa579d8863213e1fe9ae",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "221.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 967,
+          "checksum": -5769,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "221.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1034,
+          "checksum": -20025,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 661,
+      "sig_max": 1470,
+      "ch0_min": 746,
+      "ch0_max": 1470,
+      "ch1_min": 661,
+      "ch1_max": 1259,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "222",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "222.hea": {
+          "exists": true,
+          "bytes": 333,
+          "sha256": "a395bf5e58492e6724616532aae1cca7c50626fd66fe61f843a92adadc27293d",
+          "official_sha256": "a395bf5e58492e6724616532aae1cca7c50626fd66fe61f843a92adadc27293d",
+          "sha256_match": true
+        },
+        "222.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "0510bf39ed2925a83debd249492bdfe77c575148376aaabeba4c7b7a2451ac5d",
+          "official_sha256": "0510bf39ed2925a83debd249492bdfe77c575148376aaabeba4c7b7a2451ac5d",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "222.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 996,
+          "checksum": -16993,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "222.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 949,
+          "checksum": -25021,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 584,
+      "sig_max": 1377,
+      "ch0_min": 800,
+      "ch0_max": 1345,
+      "ch1_min": 584,
+      "ch1_max": 1377,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "223",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "223.hea": {
+          "exists": true,
+          "bytes": 258,
+          "sha256": "bbd414e57b6eafa53204fb7eeb1212c9d47f598f36e8838b103bfb68a316ca85",
+          "official_sha256": "bbd414e57b6eafa53204fb7eeb1212c9d47f598f36e8838b103bfb68a316ca85",
+          "sha256_match": true
+        },
+        "223.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "1d42aa9e13f7349287ae5f0f00b40078c01aadd39e2cad1001ab42d3b7484594",
+          "official_sha256": "1d42aa9e13f7349287ae5f0f00b40078c01aadd39e2cad1001ab42d3b7484594",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "223.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 838,
+          "checksum": -21596,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "223.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 992,
+          "checksum": -19753,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 0,
+      "sig_max": 2047,
+      "ch0_min": 362,
+      "ch0_max": 1545,
+      "ch1_min": 0,
+      "ch1_max": 2047,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "228",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "228.hea": {
+          "exists": true,
+          "bytes": 302,
+          "sha256": "b4a2796ca39816b32d5b24c2c1d0a2aa355d159aafd7ecbfb1cdf11a695a14d8",
+          "official_sha256": "b4a2796ca39816b32d5b24c2c1d0a2aa355d159aafd7ecbfb1cdf11a695a14d8",
+          "sha256_match": true
+        },
+        "228.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "b2421f15447772bb7a38f5073e4e07d5d9be50d875441a4a0821c9e22b78fdac",
+          "official_sha256": "b2421f15447772bb7a38f5073e4e07d5d9be50d875441a4a0821c9e22b78fdac",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "228.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 993,
+          "checksum": -22386,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "228.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1005,
+          "checksum": -28691,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 397,
+      "sig_max": 1755,
+      "ch0_min": 549,
+      "ch0_max": 1602,
+      "ch1_min": 397,
+      "ch1_max": 1755,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "230",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "230.hea": {
+          "exists": true,
+          "bytes": 133,
+          "sha256": "5738bb479316dcc324b27807bbbffd8878da6156707c6cfbc08dcd0fa4771671",
+          "official_sha256": "5738bb479316dcc324b27807bbbffd8878da6156707c6cfbc08dcd0fa4771671",
+          "sha256_match": true
+        },
+        "230.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "fba09ea54d9caa342c54c46e0df247335345b02444f7d15162906adfef55d057",
+          "official_sha256": "fba09ea54d9caa342c54c46e0df247335345b02444f7d15162906adfef55d057",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "230.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 948,
+          "checksum": 6145,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "230.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 967,
+          "checksum": -19199,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 232,
+      "sig_max": 1547,
+      "ch0_min": 397,
+      "ch0_max": 1547,
+      "ch1_min": 232,
+      "ch1_max": 1421,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "231",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "231.hea": {
+          "exists": true,
+          "bytes": 333,
+          "sha256": "733195a792e806a897531475eabcdec71e96f7b6cd7bcf57f9f1b2538cb13503",
+          "official_sha256": "733195a792e806a897531475eabcdec71e96f7b6cd7bcf57f9f1b2538cb13503",
+          "sha256_match": true
+        },
+        "231.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "7d4f56d6c4b1d50322154381c1d8761457c2f2696973e915a3c19d8a5b789595",
+          "official_sha256": "7d4f56d6c4b1d50322154381c1d8761457c2f2696973e915a3c19d8a5b789595",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "231.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 984,
+          "checksum": 31762,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "231.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1039,
+          "checksum": -12178,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 706,
+      "sig_max": 1439,
+      "ch0_min": 753,
+      "ch0_max": 1434,
+      "ch1_min": 706,
+      "ch1_max": 1439,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "232",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "232.hea": {
+          "exists": true,
+          "bytes": 389,
+          "sha256": "5ff480450238ffc957abde76687b7e3d728c4b7b19063c8a0b1d08469a2228ea",
+          "official_sha256": "5ff480450238ffc957abde76687b7e3d728c4b7b19063c8a0b1d08469a2228ea",
+          "sha256_match": true
+        },
+        "232.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "3d74a21f848766c9607bc5eead7e4b2655f09586adb5561f02fd8fcb0e9da6d0",
+          "official_sha256": "3d74a21f848766c9607bc5eead7e4b2655f09586adb5561f02fd8fcb0e9da6d0",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "232.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 975,
+          "checksum": -3452,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "232.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1066,
+          "checksum": -26934,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 754,
+      "sig_max": 1346,
+      "ch0_min": 800,
+      "ch0_max": 1264,
+      "ch1_min": 754,
+      "ch1_max": 1346,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "233",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "233.hea": {
+          "exists": true,
+          "bytes": 162,
+          "sha256": "d5ef73b3b4a98bec6e3d853db08ff18b0a1a9173c95327bcb15b2cfecee99b85",
+          "official_sha256": "d5ef73b3b4a98bec6e3d853db08ff18b0a1a9173c95327bcb15b2cfecee99b85",
+          "sha256_match": true
+        },
+        "233.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "6ccd6b1fa0cafc052369e7ec0a99cc6c3b56b3c12afff26db800c55a826211b4",
+          "official_sha256": "6ccd6b1fa0cafc052369e7ec0a99cc6c3b56b3c12afff26db800c55a826211b4",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "233.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1005,
+          "checksum": 21057,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "233.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1026,
+          "checksum": -26370,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 427,
+      "sig_max": 1615,
+      "ch0_min": 427,
+      "ch0_max": 1615,
+      "ch1_min": 454,
+      "ch1_max": 1542,
+      "wfdb_checksum_verified": true
+    },
+    {
+      "record": "234",
+      "status": "PASS",
+      "errors": [],
+      "files": {
+        "234.hea": {
+          "exists": true,
+          "bytes": 156,
+          "sha256": "91c94c803d05f637cc29a3f353d88e1c25b20a25957c8cc25f7cbbf9fe2627c9",
+          "official_sha256": "91c94c803d05f637cc29a3f353d88e1c25b20a25957c8cc25f7cbbf9fe2627c9",
+          "sha256_match": true
+        },
+        "234.dat": {
+          "exists": true,
+          "bytes": 1950000,
+          "sha256": "89f826307bfc91a554021da87c17b88b843ed3d26aa9ea237fc6f7c8af00da6d",
+          "official_sha256": "89f826307bfc91a554021da87c17b88b843ed3d26aa9ea237fc6f7c8af00da6d",
+          "sha256_match": true
+        }
+      },
+      "n_sig": 2,
+      "fs": 360.0,
+      "n_samples": 650000,
+      "channels": [
+        {
+          "idx": 0,
+          "filename": "234.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1008,
+          "checksum": 18427,
+          "desc": "MLII"
+        },
+        {
+          "idx": 1,
+          "filename": "234.dat",
+          "format": 212,
+          "adc_res": 11,
+          "adc_zero": 1024,
+          "init_val": 1051,
+          "checksum": 21057,
+          "desc": "V1"
+        }
+      ],
+      "stride": 20835,
+      "first_block_start": 0,
+      "last_block_end": 649981,
+      "sig_min": 501,
+      "sig_max": 1596,
+      "ch0_min": 501,
+      "ch0_max": 1596,
+      "ch1_min": 713,
+      "ch1_max": 1246,
+      "wfdb_checksum_verified": true
+    }
+  ],
+  "elapsed_sec": 1.2
+}

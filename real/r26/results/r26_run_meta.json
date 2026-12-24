@@ -1,0 +1,69 @@
+{
+  "ECG3_orig": {
+    "dataset": "ECG3_orig",
+    "n_blocks": 96,
+    "n_units": 3,
+    "n_serialized_blobs": 62016,
+    "n_decoded_blobs": 62496,
+    "local_bytes": 416783,
+    "m1_bytes": 416783,
+    "m2_bytes": 416783,
+    "m3_bytes": 416783,
+    "m4_bytes": 416783,
+    "opt_zero_id_bytes": 416783,
+    "elapsed_sec": 38.525,
+    "out_csv": "real\\r26\\results\\r26_ecg3_per_block.csv",
+    "out_csv_sha256": "3188d11c519c6d751cdfaddf0f4e8416e5f35a2989dd8628406bcd3c05e71a2f",
+    "tensor_sha256": "e8b6018203deae9fd68cd197714901863f04f10b7482d3f32ad4462f2beee98c",
+    "input_files_sha256": {
+      "200.hea": "9e0c2ff5b790cf624deab0ccb8a9f211a9e29a748d8197da3c1ee7c5b596b40c",
+      "200.dat": "a9e203b3807b9fcd3647cde03444437cb8eec7f5128a8eb413edafb394272e0f",
+      "203.hea": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+      "203.dat": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+      "205.hea": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+      "205.dat": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36"
+    }
+  },
+  "chest": {
+    "dataset": "chest",
+    "n_blocks": 462,
+    "n_units": 15,
+    "n_serialized_blobs": 46200,
+    "n_decoded_blobs": 48510,
+    "local_bytes": 3802841,
+    "m1_bytes": 3802841,
+    "m2_bytes": 3802841,
+    "m3_bytes": 3802841,
+    "m4_bytes": 3802841,
+    "opt_zero_id_bytes": 3802841,
+    "elapsed_sec": 46.1,
+    "out_csv": "real\\r26\\results\\r26_chest_per_block.csv",
+    "out_csv_sha256": "d68154948748c25ead1c965a1de5afae150bcc9dad2ef82640a70d8c12a0dfe5",
+    "tensor_sha256": "4b24cd72a3279997d096f051e0e5fff34a2e6f4b0202baecbb68976237812628",
+    "input_files_sha256": {
+      "uci_287_raw.zip": "0a056f0032e2e06e7af2309998af21bd3bdeee43bb3c0eff877f54e944198eed"
+    }
+  },
+  "last_phase": "ecg41",
+  "last_elapsed_sec": 439.69,
+  "ECG41_holdout": {
+    "dataset": "ECG41_holdout",
+    "n_blocks": 1312,
+    "n_units": 41,
+    "n_serialized_blobs": 847552,
+    "n_decoded_blobs": 854112,
+    "local_bytes": 5701940,
+    "m1_bytes": 5701940,
+    "m2_bytes": 5701940,
+    "m3_bytes": 5701940,
+    "m4_bytes": 5701940,
+    "opt_zero_id_bytes": 5701940,
+    "elapsed_sec": 439.494,
+    "out_csv": "real\\r26\\results\\r26_ecg41_per_block.csv",
+    "out_csv_sha256": "15a674c6fd724bbb038e8b51d79feee06d479c92279ab9b8cbe4f024e3a8dd17",
+    "tensor_sha256": "af67b88cb8c32660396ec4ae9723b42253362817c6cc08157e7363f5f638ba4f",
+    "input_files_sha256": {
+      "blocks_int16.npz": "d24899ffea568625bfd18cc7db7c8fbf0d114eed2af006046cabee69ed6ad5c4"
+    }
+  }
+}

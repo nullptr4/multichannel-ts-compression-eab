@@ -1,0 +1,219 @@
+{
+  "input_hashes": {
+    "ECG": {
+      "n_blocks": 96,
+      "C": 2,
+      "T": 4096,
+      "raw_bytes_per_block": 16384,
+      "total_raw_bytes": 1572864,
+      "sha256": "e8b6018203deae9fd68cd197714901863f04f10b7482d3f32ad4462f2beee98c"
+    },
+    "UCI287": {
+      "n_blocks": 462,
+      "C": 3,
+      "T": 4096,
+      "raw_bytes_per_block": 24576,
+      "total_raw_bytes": 11354112,
+      "sha256": "4b24cd72a3279997d096f051e0e5fff34a2e6f4b0202baecbb68976237812628"
+    },
+    "UCI235": {
+      "n_blocks": 462,
+      "C": 3,
+      "T": 4096,
+      "raw_bytes_per_block": 24576,
+      "total_raw_bytes": 11354112,
+      "sha256": "aad95b1200762bab808a03119494b9650dac519ab65866d265563075a4c19644"
+    }
+  },
+  "zstd_bit_exact_assertions": 1144,
+  "ecg_raw_zstd3_r02_verified": 774702,
+  "sprintz_summary": {
+    "ECG": {
+      "sprintz_delta_16b__twos_comp": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 46,
+        "n_odd_trunc": 50,
+        "total_api_bytes": 450522,
+        "total_exact_bytes": 450572,
+        "total_enc_ms": 1.431,
+        "total_dec_ms": 0.656
+      },
+      "sprintz_delta_16b__offset_u16": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 40,
+        "n_odd_trunc": 56,
+        "total_api_bytes": 451416,
+        "total_exact_bytes": 451472,
+        "total_enc_ms": 1.25,
+        "total_dec_ms": 0.694
+      },
+      "sprintz_xff_16b__twos_comp": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 45,
+        "n_odd_trunc": 51,
+        "total_api_bytes": 455394,
+        "total_exact_bytes": 455445,
+        "total_enc_ms": 1.595,
+        "total_dec_ms": 1.628
+      },
+      "sprintz_xff_16b__offset_u16": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 44,
+        "n_odd_trunc": 52,
+        "total_api_bytes": 458412,
+        "total_exact_bytes": 458464,
+        "total_enc_ms": 1.553,
+        "total_dec_ms": 1.315
+      },
+      "sprintz_delta_norle_16b__twos_comp": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 96,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 572056,
+        "total_exact_bytes": 572056,
+        "total_enc_ms": 2.769,
+        "total_dec_ms": 1.123
+      },
+      "sprintz_delta_norle_16b__offset_u16": {
+        "n_blocks": 96,
+        "n_ok_exact": 96,
+        "n_ok_api": 96,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 572824,
+        "total_exact_bytes": 572824,
+        "total_enc_ms": 2.759,
+        "total_dec_ms": 1.144
+      }
+    },
+    "UCI287": {
+      "sprintz_delta_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4801496,
+        "total_exact_bytes": 4801496,
+        "total_enc_ms": 15.586,
+        "total_dec_ms": 6.546
+      },
+      "sprintz_delta_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4805192,
+        "total_exact_bytes": 4805192,
+        "total_enc_ms": 15.042,
+        "total_dec_ms": 6.393
+      },
+      "sprintz_xff_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4802544,
+        "total_exact_bytes": 4802544,
+        "total_enc_ms": 17.973,
+        "total_dec_ms": 8.617
+      },
+      "sprintz_xff_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4807328,
+        "total_exact_bytes": 4807328,
+        "total_enc_ms": 17.326,
+        "total_dec_ms": 8.066
+      },
+      "sprintz_delta_norle_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4800572,
+        "total_exact_bytes": 4800572,
+        "total_enc_ms": 15.084,
+        "total_dec_ms": 6.146
+      },
+      "sprintz_delta_norle_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 4804268,
+        "total_exact_bytes": 4804268,
+        "total_enc_ms": 15.249,
+        "total_dec_ms": 5.822
+      }
+    },
+    "UCI235": {
+      "sprintz_delta_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 248,
+        "n_odd_trunc": 214,
+        "total_api_bytes": 1934786,
+        "total_exact_bytes": 1935000,
+        "total_enc_ms": 13.648,
+        "total_dec_ms": 5.049
+      },
+      "sprintz_delta_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 251,
+        "n_odd_trunc": 211,
+        "total_api_bytes": 1953304,
+        "total_exact_bytes": 1953515,
+        "total_enc_ms": 13.399,
+        "total_dec_ms": 4.898
+      },
+      "sprintz_xff_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 257,
+        "n_odd_trunc": 205,
+        "total_api_bytes": 1931404,
+        "total_exact_bytes": 1931609,
+        "total_enc_ms": 15.827,
+        "total_dec_ms": 7.222
+      },
+      "sprintz_xff_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 260,
+        "n_odd_trunc": 202,
+        "total_api_bytes": 1949552,
+        "total_exact_bytes": 1949754,
+        "total_enc_ms": 15.905,
+        "total_dec_ms": 7.11
+      },
+      "sprintz_delta_norle_16b__twos_comp": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 1969764,
+        "total_exact_bytes": 1969764,
+        "total_enc_ms": 13.922,
+        "total_dec_ms": 5.54
+      },
+      "sprintz_delta_norle_16b__offset_u16": {
+        "n_blocks": 462,
+        "n_ok_exact": 462,
+        "n_ok_api": 462,
+        "n_odd_trunc": 0,
+        "total_api_bytes": 1988420,
+        "total_exact_bytes": 1988420,
+        "total_enc_ms": 13.76,
+        "total_dec_ms": 5.36
+      }
+    }
+  },
+  "elapsed_sec": 9.05
+}

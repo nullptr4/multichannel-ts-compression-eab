@@ -1,0 +1,224 @@
+{
+  "status": "HARD_STOP_INT16_OVERFLOW",
+  "fixed_point_gate": {
+    "global_max_dec_places": 2,
+    "global_scale_factor": 100,
+    "dec_places_hist": {
+      "0": 980604,
+      "1": 239429,
+      "2": 2476421
+    },
+    "raw_min_decimal": "0",
+    "raw_max_decimal": "1911.03",
+    "scaled_min_int": 0,
+    "scaled_max_int": 191103,
+    "fits_int16": false,
+    "col_count_hist": {
+      "19": 1848227
+    },
+    "total_raw_lines": 1848227,
+    "total_empty_lines": 0,
+    "total_malformed_lines": 0,
+    "total_missing_val_lines": 0,
+    "hard_stop_triggered": true,
+    "overflow_subject_count": 165,
+    "overflow_row_count": 1847751,
+    "overflow_examples": [
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 0,
+        "time": "0.0000",
+        "left_raw": "662.2",
+        "right_raw": "748",
+        "left_scaled": 66220,
+        "right_scaled": 74800
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 1,
+        "time": "0.0100",
+        "left_raw": "662.2",
+        "right_raw": "748",
+        "left_scaled": 66220,
+        "right_scaled": 74800
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 2,
+        "time": "0.0200",
+        "left_raw": "660.22",
+        "right_raw": "748",
+        "left_scaled": 66022,
+        "right_scaled": 74800
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 3,
+        "time": "0.0300",
+        "left_raw": "664.07",
+        "right_raw": "745.69",
+        "left_scaled": 66407,
+        "right_scaled": 74569
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 4,
+        "time": "0.0400",
+        "left_raw": "660.22",
+        "right_raw": "748.44",
+        "left_scaled": 66022,
+        "right_scaled": 74844
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 5,
+        "time": "0.0500",
+        "left_raw": "660",
+        "right_raw": "745.69",
+        "left_scaled": 66000,
+        "right_scaled": 74569
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 6,
+        "time": "0.0600",
+        "left_raw": "664.07",
+        "right_raw": "740.08",
+        "left_scaled": 66407,
+        "right_scaled": 74008
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 7,
+        "time": "0.0700",
+        "left_raw": "664.4",
+        "right_raw": "748.44",
+        "left_scaled": 66440,
+        "right_scaled": 74844
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 8,
+        "time": "0.0800",
+        "left_raw": "664.51",
+        "right_raw": "742.94",
+        "left_scaled": 66451,
+        "right_scaled": 74294
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 9,
+        "time": "0.0900",
+        "left_raw": "666.49",
+        "right_raw": "742.83",
+        "left_scaled": 66649,
+        "right_scaled": 74283
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 10,
+        "time": "0.1000",
+        "left_raw": "664.29",
+        "right_raw": "740.08",
+        "left_scaled": 66429,
+        "right_scaled": 74008
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 11,
+        "time": "0.1100",
+        "left_raw": "664.4",
+        "right_raw": "740.08",
+        "left_scaled": 66440,
+        "right_scaled": 74008
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 12,
+        "time": "0.1200",
+        "left_raw": "664.73",
+        "right_raw": "740.08",
+        "left_scaled": 66473,
+        "right_scaled": 74008
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 13,
+        "time": "0.1300",
+        "left_raw": "662.09",
+        "right_raw": "740.08",
+        "left_scaled": 66209,
+        "right_scaled": 74008
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 14,
+        "time": "0.1400",
+        "left_raw": "659.45",
+        "right_raw": "745.69",
+        "left_scaled": 65945,
+        "right_scaled": 74569
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 15,
+        "time": "0.1500",
+        "left_raw": "659.45",
+        "right_raw": "748.44",
+        "left_scaled": 65945,
+        "right_scaled": 74844
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 16,
+        "time": "0.1600",
+        "left_raw": "659.45",
+        "right_raw": "746.35",
+        "left_scaled": 65945,
+        "right_scaled": 74635
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 17,
+        "time": "0.1700",
+        "left_raw": "656.92",
+        "right_raw": "746.35",
+        "left_scaled": 65692,
+        "right_scaled": 74635
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 18,
+        "time": "0.1800",
+        "left_raw": "656.92",
+        "right_raw": "746.35",
+        "left_scaled": 65692,
+        "right_scaled": 74635
+      },
+      {
+        "subject_id": "GaCo01",
+        "line_0based": 19,
+        "time": "0.1900",
+        "left_raw": "656.37",
+        "right_raw": "748.44",
+        "left_scaled": 65637,
+        "right_scaled": 74844
+      }
+    ]
+  },
+  "excluded_subjects": [],
+  "duplicate_content_groups": {
+    "888d6082218d1e6283e2dcf4e19075306b121aaa0be4959e57e281479f974ebd": [
+      [
+        "Ju",
+        "JuCo26",
+        "JuCo26_01.txt"
+      ],
+      [
+        "Ju",
+        "JuPt01",
+        "JuPt01_01.txt"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "ECG": {
+    "ffmpeg_bs4096_L5": {
+      "n_streams": 3,
+      "raw_bytes": 1572864,
+      "total_bytes": 426860,
+      "header_bytes": 24858,
+      "padding_bytes": 24588,
+      "frame_bytes": 402002,
+      "total_minus_padding_bytes": 402272,
+      "bits_per_val": 4.342244,
+      "bits_per_val_no_padding": 4.092122,
+      "streaminfo_example": {
+        "min_blocksize": 4096,
+        "max_blocksize": 4096,
+        "min_framesize": 3868,
+        "max_framesize": 4735,
+        "sample_rate": 360,
+        "channels": 2,
+        "bits_per_sample": 16,
+        "total_samples": 131072,
+        "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+      }
+    },
+    "ffmpeg_bs4096_L8": {
+      "n_streams": 3,
+      "raw_bytes": 1572864,
+      "total_bytes": 425798,
+      "header_bytes": 24858,
+      "padding_bytes": 24588,
+      "frame_bytes": 400940,
+      "total_minus_padding_bytes": 401210,
+      "bits_per_val": 4.331441,
+      "bits_per_val_no_padding": 4.081319,
+      "streaminfo_example": {
+        "min_blocksize": 4096,
+        "max_blocksize": 4096,
+        "min_framesize": 3870,
+        "max_framesize": 4727,
+        "sample_rate": 360,
+        "channels": 2,
+        "bits_per_sample": 16,
+        "total_samples": 131072,
+        "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+      }
+    }
+  },
+  "chest": {
+    "ffmpeg_bs4096_L5": {
+      "n_streams": 15,
+      "raw_bytes": 11354112,
+      "total_bytes": 3821684,
+      "header_bytes": 124905,
+      "padding_bytes": 122940,
+      "frame_bytes": 3696779,
+      "total_minus_padding_bytes": 3698744,
+      "bits_per_val": 5.385445,
+      "bits_per_val_no_padding": 5.2122,
+      "streaminfo_example": {
+        "min_blocksize": 4096,
+        "max_blocksize": 4096,
+        "min_framesize": 6259,
+        "max_framesize": 10664,
+        "sample_rate": 52,
+        "channels": 3,
+        "bits_per_sample": 16,
+        "total_samples": 159744,
+        "md5": "8c02d3da126758e508da630dc62e7ee9"
+      }
+    },
+    "ffmpeg_bs4096_L8": {
+      "n_streams": 15,
+      "raw_bytes": 11354112,
+      "total_bytes": 3808055,
+      "header_bytes": 124905,
+      "padding_bytes": 122940,
+      "frame_bytes": 3683150,
+      "total_minus_padding_bytes": 3685115,
+      "bits_per_val": 5.366239,
+      "bits_per_val_no_padding": 5.192994,
+      "streaminfo_example": {
+        "min_blocksize": 4096,
+        "max_blocksize": 4096,
+        "min_framesize": 6186,
+        "max_framesize": 10658,
+        "sample_rate": 52,
+        "channels": 3,
+        "bits_per_sample": 16,
+        "total_samples": 159744,
+        "md5": "8c02d3da126758e508da630dc62e7ee9"
+      }
+    }
+  },
+  "verified_streams": 36
+}

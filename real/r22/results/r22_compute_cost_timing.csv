@@ -1,0 +1,17 @@
+dataset,mode,sample_blocks,total_dataset_blocks,n_rounds,mean_ms_per_block,median_ms_per_block,round_cv_pct,est_full_dataset_sec,slowdown_vs_fixed_bin_loo,slowdown_vs_exhaustive_bin10
+ECG,fixed_bin_32,41,1312,3,1.1739,1.1519,2.91,1.54,0.92,0.23
+ECG,fixed_bin_loo_S16,41,1312,3,1.2816,1.2522,0.85,1.681,1.0,0.25
+ECG,fixed_exp_32,41,1312,3,13.0464,12.8204,1.56,17.117,10.18,2.56
+ECG,fixed_exp_loo_S16,41,1312,3,14.0348,13.886,1.55,18.414,10.95,2.75
+ECG,exhaustive_bin_10_shared,41,1312,3,5.1019,5.0174,1.88,6.694,3.98,1.0
+ECG,exhaustive_exp_10_shared,41,1312,3,21.5566,21.2369,0.53,28.282,16.82,4.23
+ECG,exhaustive_union_20_shared,41,1312,3,21.9464,21.6562,3.56,28.794,17.12,4.3
+ECG,exhaustive_union_20_naive,41,1312,3,139.7177,138.8193,0.85,183.31,109.02,27.39
+chest,fixed_bin_32,45,462,3,1.7343,1.6618,3.12,0.801,0.95,0.25
+chest,fixed_bin_loo_S16,45,462,3,1.82,1.7642,3.82,0.841,1.0,0.26
+chest,fixed_exp_32,45,462,3,5.4318,5.3396,1.15,2.509,2.98,0.77
+chest,fixed_exp_loo_S8,45,462,3,6.3139,6.1302,1.06,2.917,3.47,0.89
+chest,exhaustive_bin_10_shared,45,462,3,7.0569,6.92,0.86,3.26,3.88,1.0
+chest,exhaustive_exp_10_shared,45,462,3,12.0355,11.7717,0.35,5.56,6.61,1.71
+chest,exhaustive_union_20_shared,45,462,3,15.0544,14.6748,0.72,6.955,8.27,2.13
+chest,exhaustive_union_20_naive,45,462,3,70.3673,69.9723,0.62,32.51,38.66,9.97

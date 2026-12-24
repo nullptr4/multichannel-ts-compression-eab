@@ -1,0 +1,756 @@
+{
+  "encoder_env": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.4",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "input_hashes": {
+    "ECG": {
+      "n_blocks": 96,
+      "n_vals": 786432,
+      "raw_bytes": 1572864,
+      "sha256": "e8b6018203deae9fd68cd197714901863f04f10b7482d3f32ad4462f2beee98c"
+    },
+    "chest": {
+      "n_blocks": 462,
+      "n_vals": 5677056,
+      "raw_bytes": 11354112,
+      "sha256": "4b24cd72a3279997d096f051e0e5fff34a2e6f4b0202baecbb68976237812628"
+    }
+  },
+  "soundfile": {
+    "ECG": {
+      "per_subject_stream": {
+        "sf_default_L5": {
+          "n_streams": 3,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 394585,
+          "header_bytes": 258,
+          "padding_bytes": 0,
+          "frame_bytes": 394327,
+          "bits_per_val": 4.013926,
+          "frame_bits_per_val": 4.011302,
+          "ratio_vs_int16": 3.98612,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 3785,
+            "max_framesize": 4728,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+          },
+          "first_frame_ch_assign_counts": {
+            "2ch_indep": 3
+          },
+          "enc_wall_ms_median": 24.3,
+          "dec_wall_ms_median": 4.398,
+          "enc_mb_s_median": 61.729,
+          "dec_mb_s_median": 341.049
+        },
+        "sf_max_L8": {
+          "n_streams": 3,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 392004,
+          "header_bytes": 258,
+          "padding_bytes": 0,
+          "frame_bytes": 391746,
+          "bits_per_val": 3.987671,
+          "frame_bits_per_val": 3.985046,
+          "ratio_vs_int16": 4.01237,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 3758,
+            "max_framesize": 4666,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+          },
+          "first_frame_ch_assign_counts": {
+            "2ch_indep": 3
+          },
+          "enc_wall_ms_median": 70.014,
+          "dec_wall_ms_median": 4.813,
+          "enc_mb_s_median": 21.424,
+          "dec_mb_s_median": 311.643
+        }
+      },
+      "per_column_stream": {
+        "sf_default_L5": {
+          "n_streams": 6,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 395853,
+          "header_bytes": 516,
+          "padding_bytes": 0,
+          "frame_bytes": 395337,
+          "bits_per_val": 4.026825,
+          "frame_bits_per_val": 4.021576,
+          "ratio_vs_int16": 3.97335,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2019,
+            "max_framesize": 2455,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "1e7daf94179157fe6a50da8576a93df5"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 6
+          },
+          "enc_wall_ms_median": 15.344,
+          "dec_wall_ms_median": 4.898,
+          "enc_mb_s_median": 97.761,
+          "dec_mb_s_median": 306.266
+        },
+        "sf_max_L8": {
+          "n_streams": 6,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 393268,
+          "header_bytes": 516,
+          "padding_bytes": 0,
+          "frame_bytes": 392752,
+          "bits_per_val": 4.000529,
+          "frame_bits_per_val": 3.99528,
+          "ratio_vs_int16": 3.99947,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2018,
+            "max_framesize": 2457,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "1e7daf94179157fe6a50da8576a93df5"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 6
+          },
+          "enc_wall_ms_median": 37.014,
+          "dec_wall_ms_median": 5.174,
+          "enc_mb_s_median": 40.525,
+          "dec_mb_s_median": 289.9
+        }
+      },
+      "per_4096_block_stream": {
+        "sf_default_L5": {
+          "n_streams": 96,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 402583,
+          "header_bytes": 8256,
+          "padding_bytes": 0,
+          "frame_bytes": 394327,
+          "bits_per_val": 4.095286,
+          "frame_bits_per_val": 4.011302,
+          "ratio_vs_int16": 3.90693,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 4059,
+            "max_framesize": 4059,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "83cf77e3d3ef0cb73362f47c736dbdcb"
+          },
+          "first_frame_ch_assign_counts": {
+            "2ch_indep": 95,
+            "mid_side_stereo": 1
+          },
+          "enc_wall_ms_median": 28.173,
+          "dec_wall_ms_median": 7.114,
+          "enc_mb_s_median": 53.242,
+          "dec_mb_s_median": 210.861
+        },
+        "sf_max_L8": {
+          "n_streams": 96,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 400002,
+          "header_bytes": 8256,
+          "padding_bytes": 0,
+          "frame_bytes": 391746,
+          "bits_per_val": 4.069031,
+          "frame_bits_per_val": 3.985046,
+          "ratio_vs_int16": 3.93214,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 3996,
+            "max_framesize": 3996,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "83cf77e3d3ef0cb73362f47c736dbdcb"
+          },
+          "first_frame_ch_assign_counts": {
+            "2ch_indep": 94,
+            "mid_side_stereo": 2
+          },
+          "enc_wall_ms_median": 69.732,
+          "dec_wall_ms_median": 7.853,
+          "enc_mb_s_median": 21.511,
+          "dec_mb_s_median": 191.003
+        }
+      },
+      "per_4096_col_mono": {
+        "sf_default_L5": {
+          "n_streams": 192,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 411849,
+          "header_bytes": 16512,
+          "padding_bytes": 0,
+          "frame_bytes": 395337,
+          "bits_per_val": 4.189545,
+          "frame_bits_per_val": 4.021576,
+          "ratio_vs_int16": 3.81903,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2161,
+            "max_framesize": 2161,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "36acd3b5f0f52e2cf8a35aedbc22bae7"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 192
+          },
+          "enc_wall_ms_median": 22.672,
+          "dec_wall_ms_median": 10.114,
+          "enc_mb_s_median": 66.16,
+          "dec_mb_s_median": 148.305
+        },
+        "sf_max_L8": {
+          "n_streams": 192,
+          "n_vals": 786432,
+          "raw_bytes": 1572864,
+          "total_bytes": 409264,
+          "header_bytes": 16512,
+          "padding_bytes": 0,
+          "frame_bytes": 392752,
+          "bits_per_val": 4.163249,
+          "frame_bits_per_val": 3.99528,
+          "ratio_vs_int16": 3.84315,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2142,
+            "max_framesize": 2142,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "36acd3b5f0f52e2cf8a35aedbc22bae7"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 192
+          },
+          "enc_wall_ms_median": 45.151,
+          "dec_wall_ms_median": 10.015,
+          "enc_mb_s_median": 33.222,
+          "dec_mb_s_median": 149.775
+        }
+      }
+    },
+    "chest": {
+      "per_subject_stream": {
+        "sf_default_L5": {
+          "n_streams": 15,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3653516,
+          "header_bytes": 1290,
+          "padding_bytes": 0,
+          "frame_bytes": 3652226,
+          "bits_per_val": 5.148466,
+          "frame_bits_per_val": 5.146648,
+          "ratio_vs_int16": 3.10772,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 6237,
+            "max_framesize": 10653,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "8c02d3da126758e508da630dc62e7ee9"
+          },
+          "first_frame_ch_assign_counts": {
+            "3ch_indep": 15
+          },
+          "enc_wall_ms_median": 104.74,
+          "dec_wall_ms_median": 29.044,
+          "enc_mb_s_median": 103.381,
+          "dec_mb_s_median": 372.817
+        },
+        "sf_max_L8": {
+          "n_streams": 15,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3611191,
+          "header_bytes": 1290,
+          "padding_bytes": 0,
+          "frame_bytes": 3609901,
+          "bits_per_val": 5.088822,
+          "frame_bits_per_val": 5.087004,
+          "ratio_vs_int16": 3.14415,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 5972,
+            "max_framesize": 10638,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "8c02d3da126758e508da630dc62e7ee9"
+          },
+          "first_frame_ch_assign_counts": {
+            "3ch_indep": 15
+          },
+          "enc_wall_ms_median": 272.259,
+          "dec_wall_ms_median": 32.934,
+          "enc_mb_s_median": 39.771,
+          "dec_mb_s_median": 328.782
+        }
+      },
+      "per_column_stream": {
+        "sf_default_L5": {
+          "n_streams": 45,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3665746,
+          "header_bytes": 3870,
+          "padding_bytes": 0,
+          "frame_bytes": 3661876,
+          "bits_per_val": 5.1657,
+          "frame_bits_per_val": 5.160246,
+          "ratio_vs_int16": 3.09735,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2086,
+            "max_framesize": 3487,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "b95af1796d3fa17b8944658aa700d5a9"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 45
+          },
+          "enc_wall_ms_median": 104.701,
+          "dec_wall_ms_median": 33.754,
+          "enc_mb_s_median": 103.419,
+          "dec_mb_s_median": 320.795
+        },
+        "sf_max_L8": {
+          "n_streams": 45,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3623428,
+          "header_bytes": 3870,
+          "padding_bytes": 0,
+          "frame_bytes": 3619558,
+          "bits_per_val": 5.106066,
+          "frame_bits_per_val": 5.100613,
+          "ratio_vs_int16": 3.13353,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 1998,
+            "max_framesize": 3485,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "b95af1796d3fa17b8944658aa700d5a9"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 45
+          },
+          "enc_wall_ms_median": 274.395,
+          "dec_wall_ms_median": 35.759,
+          "enc_mb_s_median": 39.462,
+          "dec_mb_s_median": 302.811
+        }
+      },
+      "per_4096_block_stream": {
+        "sf_default_L5": {
+          "n_streams": 462,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3691958,
+          "header_bytes": 39732,
+          "padding_bytes": 0,
+          "frame_bytes": 3652226,
+          "bits_per_val": 5.202637,
+          "frame_bits_per_val": 5.146648,
+          "ratio_vs_int16": 3.07536,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 7447,
+            "max_framesize": 7447,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "63f865074bdfae3ffb00ec4a983176f1"
+          },
+          "first_frame_ch_assign_counts": {
+            "3ch_indep": 462
+          },
+          "enc_wall_ms_median": 126.286,
+          "dec_wall_ms_median": 49.565,
+          "enc_mb_s_median": 85.743,
+          "dec_mb_s_median": 218.465
+        },
+        "sf_max_L8": {
+          "n_streams": 462,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3649633,
+          "header_bytes": 39732,
+          "padding_bytes": 0,
+          "frame_bytes": 3609901,
+          "bits_per_val": 5.142994,
+          "frame_bits_per_val": 5.087004,
+          "ratio_vs_int16": 3.11103,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 7334,
+            "max_framesize": 7334,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "63f865074bdfae3ffb00ec4a983176f1"
+          },
+          "first_frame_ch_assign_counts": {
+            "3ch_indep": 462
+          },
+          "enc_wall_ms_median": 288.188,
+          "dec_wall_ms_median": 50.556,
+          "enc_mb_s_median": 37.573,
+          "dec_mb_s_median": 214.18
+        }
+      },
+      "per_4096_col_mono": {
+        "sf_default_L5": {
+          "n_streams": 1386,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3781072,
+          "header_bytes": 119196,
+          "padding_bytes": 0,
+          "frame_bytes": 3661876,
+          "bits_per_val": 5.328215,
+          "frame_bits_per_val": 5.160246,
+          "ratio_vs_int16": 3.00288,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2499,
+            "max_framesize": 2499,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "06fcb3800cb486fa43d7f4c5aba69ebc"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 1386
+          },
+          "enc_wall_ms_median": 164.893,
+          "dec_wall_ms_median": 69.457,
+          "enc_mb_s_median": 65.667,
+          "dec_mb_s_median": 155.897
+        },
+        "sf_max_L8": {
+          "n_streams": 1386,
+          "n_vals": 5677056,
+          "raw_bytes": 11354112,
+          "total_bytes": 3738754,
+          "header_bytes": 119196,
+          "padding_bytes": 0,
+          "frame_bytes": 3619558,
+          "bits_per_val": 5.268581,
+          "frame_bits_per_val": 5.100613,
+          "ratio_vs_int16": 3.03687,
+          "vendor": "reference libFLAC 1.4.3 20230623",
+          "streaminfo_example": {
+            "min_blocksize": 4096,
+            "max_blocksize": 4096,
+            "min_framesize": 2465,
+            "max_framesize": 2465,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 4096,
+            "md5": "06fcb3800cb486fa43d7f4c5aba69ebc"
+          },
+          "first_frame_ch_assign_counts": {
+            "1ch_mono": 1386
+          },
+          "enc_wall_ms_median": 331.818,
+          "dec_wall_ms_median": 80.529,
+          "enc_mb_s_median": 32.633,
+          "dec_mb_s_median": 134.462
+        }
+      }
+    }
+  },
+  "ffmpeg_crosscheck": {
+    "ECG": {
+      "per_subject_stream": {
+        "ffmpeg_L5": {
+          "n_streams": 3,
+          "raw_bytes": 1572864,
+          "total_bytes": 571622,
+          "header_bytes": 24858,
+          "padding_bytes": 24588,
+          "frame_bytes": 546764,
+          "total_minus_padding_bytes": 547034,
+          "bits_per_val": 5.81484,
+          "bits_per_val_no_padding": 5.564718,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 211,
+            "max_framesize": 326,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+          },
+          "wall_ms_including_spawn_and_verify": 215.26
+        },
+        "ffmpeg_L8": {
+          "n_streams": 3,
+          "raw_bytes": 1572864,
+          "total_bytes": 539303,
+          "header_bytes": 24858,
+          "padding_bytes": 24588,
+          "frame_bytes": 514445,
+          "total_minus_padding_bytes": 514715,
+          "bits_per_val": 5.486074,
+          "bits_per_val_no_padding": 5.235952,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 188,
+            "max_framesize": 302,
+            "sample_rate": 360,
+            "channels": 2,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "2adef0665b22e86bcbd9cb71b7aa97f9"
+          },
+          "wall_ms_including_spawn_and_verify": 194.12
+        }
+      },
+      "per_column_stream": {
+        "ffmpeg_L5": {
+          "n_streams": 6,
+          "raw_bytes": 1572864,
+          "total_bytes": 619589,
+          "header_bytes": 49716,
+          "padding_bytes": 49176,
+          "frame_bytes": 569873,
+          "total_minus_padding_bytes": 570413,
+          "bits_per_val": 6.302785,
+          "bits_per_val_no_padding": 5.802541,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 116,
+            "max_framesize": 171,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "1e7daf94179157fe6a50da8576a93df5"
+          },
+          "wall_ms_including_spawn_and_verify": 377.51
+        },
+        "ffmpeg_L8": {
+          "n_streams": 6,
+          "raw_bytes": 1572864,
+          "total_bytes": 588376,
+          "header_bytes": 49716,
+          "padding_bytes": 49176,
+          "frame_bytes": 538660,
+          "total_minus_padding_bytes": 539200,
+          "bits_per_val": 5.98527,
+          "bits_per_val_no_padding": 5.485026,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 105,
+            "max_framesize": 157,
+            "sample_rate": 360,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 131072,
+            "md5": "1e7daf94179157fe6a50da8576a93df5"
+          },
+          "wall_ms_including_spawn_and_verify": 406.69
+        }
+      }
+    },
+    "chest": {
+      "per_subject_stream": {
+        "ffmpeg_L5": {
+          "n_streams": 15,
+          "raw_bytes": 11354112,
+          "total_bytes": 4947266,
+          "header_bytes": 124905,
+          "padding_bytes": 122940,
+          "frame_bytes": 4822361,
+          "total_minus_padding_bytes": 4824326,
+          "bits_per_val": 6.971594,
+          "bits_per_val_no_padding": 6.798349,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 409,
+            "max_framesize": 685,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "8c02d3da126758e508da630dc62e7ee9"
+          },
+          "wall_ms_including_spawn_and_verify": 2170.84
+        },
+        "ffmpeg_L8": {
+          "n_streams": 15,
+          "raw_bytes": 11354112,
+          "total_bytes": 4752856,
+          "header_bytes": 124905,
+          "padding_bytes": 122940,
+          "frame_bytes": 4627951,
+          "total_minus_padding_bytes": 4629916,
+          "bits_per_val": 6.697635,
+          "bits_per_val_no_padding": 6.52439,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 413,
+            "max_framesize": 661,
+            "sample_rate": 52,
+            "channels": 3,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "8c02d3da126758e508da630dc62e7ee9"
+          },
+          "wall_ms_including_spawn_and_verify": 2115.63
+        }
+      },
+      "per_column_stream": {
+        "ffmpeg_L5": {
+          "n_streams": 45,
+          "raw_bytes": 11354112,
+          "total_bytes": 5416923,
+          "header_bytes": 372870,
+          "padding_bytes": 368820,
+          "frame_bytes": 5044053,
+          "total_minus_padding_bytes": 5048103,
+          "bits_per_val": 7.633425,
+          "bits_per_val_no_padding": 7.113691,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 138,
+            "max_framesize": 227,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "b95af1796d3fa17b8944658aa700d5a9"
+          },
+          "wall_ms_including_spawn_and_verify": 6313.63
+        },
+        "ffmpeg_L8": {
+          "n_streams": 45,
+          "raw_bytes": 11354112,
+          "total_bytes": 5222531,
+          "header_bytes": 372870,
+          "padding_bytes": 368820,
+          "frame_bytes": 4849661,
+          "total_minus_padding_bytes": 4853711,
+          "bits_per_val": 7.359492,
+          "bits_per_val_no_padding": 6.839758,
+          "vendor": "Lavf61.7.100",
+          "streaminfo_example": {
+            "min_blocksize": 192,
+            "max_blocksize": 192,
+            "min_framesize": 143,
+            "max_framesize": 216,
+            "sample_rate": 52,
+            "channels": 1,
+            "bits_per_sample": 16,
+            "total_samples": 159744,
+            "md5": "b95af1796d3fa17b8944658aa700d5a9"
+          },
+          "wall_ms_including_spawn_and_verify": 6488.91
+        }
+      }
+    }
+  },
+  "bitexact_assertions": {
+    "soundfile_streams_verified": 4410,
+    "ffmpeg_streams_verified": 138,
+    "total_verified": 4548,
+    "failures": 0
+  },
+  "elapsed_sec": 34.11
+}

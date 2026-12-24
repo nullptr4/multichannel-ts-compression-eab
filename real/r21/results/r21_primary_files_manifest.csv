@@ -1,0 +1,5 @@
+filename,rel_path,format,strategy,flac_mode,sli2_mode,sub_T,n_blocks,file_bytes,payload_bytes,overhead_bytes,decoded_blocks_verified,sha256
+mit41_T4096_f1_s1_strategy_a.r18c,real/r21/files/mit41_T4096_f1_s1_strategy_a.r18c,R18SYM01,strategy_a,1,1,4096,1312,5394791,5384137,10654,1312,a884f82d83c920fe3f98c5f2991e8fd92a6def622b36cc1a83ff377c8526b613
+mit41_T4096_f1_s1_strategy_b.r18c,real/r21/files/mit41_T4096_f1_s1_strategy_b.r18c,R18SYM01,strategy_b,1,1,4096,1312,5394727,5384073,10654,1312,f9da14816735bcc5fd3b654b28485eec600974a7afa3c2d7ccc58bd374bfff11
+mit41_T4096_f1_s1_flac_l8.r18c,real/r21/files/mit41_T4096_f1_s1_flac_l8.r18c,R18SYM01,flac_l8,1,1,4096,1312,5440033,5429379,10654,1312,2244e06b3d364e42c56daf5568f19627b47fc6288a036e4e38635a5bc0fe2864
+mit41_T4096_f1_flac_l8.r17c,real/r21/files/mit41_T4096_f1_flac_l8.r17c,R17SHF01,flac_l8_standalone_0b_tag,1,0,4096,1312,5438693,5428067,10626,1312,766e63ec6a236f95d50392020fd7847e4c7842dd0cea544e907e8967f48355b2

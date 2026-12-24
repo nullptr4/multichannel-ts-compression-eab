@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "timestamp_local": "2026-12-24 08:57:09",
+  "input_tensor_sha256": "4b24cd72a3279997d096f051e0e5fff34a2e6f4b0202baecbb68976237812628",
+  "scripts_checked_for_relative_paths": [
+    "scripts/analyze_r30.py",
+    "scripts/r30_codec.py",
+    "scripts/run_r30_stage1_huff.py",
+    "scripts/run_r30_stage2_flac.py",
+    "scripts/run_r30_stage3_rice_flac.py",
+    "scripts/verify_r30.py"
+  ],
+  "absolute_path_violations": 0,
+  "stage1_rows_verified": 2772,
+  "stage2_rows_verified": 2772,
+  "stage3_rows_verified": 2772,
+  "alignments_verified": {
+    "huff_natural_W1_net_bytes": 7903,
+    "huff_natural_W1_opt_bytes": 8423,
+    "flac_standalone_bytes": 3649633,
+    "rice_huff_flac_natural_W1_opt_bytes": 522,
+    "rice_huff_before_flac_natural_W1_opt_bytes": 8695
+  },
+  "menu_isolation_verified": true,
+  "stratified_reencode_blocks": 30,
+  "stratified_redecode_assertions": 360,
+  "elapsed_sec": 22.772
+}

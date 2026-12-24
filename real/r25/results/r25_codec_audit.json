@@ -1,0 +1,215 @@
+{
+  "timestamp_local": "2026-12-24 07:06:15",
+  "python": "3.14.3",
+  "numpy": "2.4.4",
+  "numba": "0.68.1",
+  "numba_threads": 1,
+  "packed_modes": {
+    "0x10": {
+      "mode_id": 16,
+      "dataset_config_id": "binary_0_1",
+      "n_candidates": 2,
+      "bits_per_decision": 1,
+      "intervals": {
+        "8": {
+          "K": 512,
+          "packed_bytes": 65,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "16": {
+          "K": 256,
+          "packed_bytes": 33,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "32": {
+          "K": 128,
+          "packed_bytes": 17,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "64": {
+          "K": 64,
+          "packed_bytes": 9,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "128": {
+          "K": 32,
+          "packed_bytes": 5,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "256": {
+          "K": 16,
+          "packed_bytes": 3,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "512": {
+          "K": 8,
+          "packed_bytes": 2,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "1024": {
+          "K": 4,
+          "packed_bytes": 2,
+          "tail_pad_bits": 4,
+          "nonzero_pad_rejected": true
+        },
+        "2048": {
+          "K": 2,
+          "packed_bytes": 2,
+          "tail_pad_bits": 6,
+          "nonzero_pad_rejected": true
+        },
+        "4096": {
+          "K": 1,
+          "packed_bytes": 2,
+          "tail_pad_bits": 7,
+          "nonzero_pad_rejected": true
+        }
+      }
+    },
+    "0x11": {
+      "mode_id": 17,
+      "dataset_config_id": "chest_uci287_lag20_67",
+      "n_candidates": 50,
+      "bits_per_decision": 6,
+      "intervals": {
+        "8": {
+          "K": 512,
+          "packed_bytes": 385,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "16": {
+          "K": 256,
+          "packed_bytes": 193,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "32": {
+          "K": 128,
+          "packed_bytes": 97,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "64": {
+          "K": 64,
+          "packed_bytes": 49,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "128": {
+          "K": 32,
+          "packed_bytes": 25,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "256": {
+          "K": 16,
+          "packed_bytes": 13,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "512": {
+          "K": 8,
+          "packed_bytes": 7,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "1024": {
+          "K": 4,
+          "packed_bytes": 4,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "2048": {
+          "K": 2,
+          "packed_bytes": 3,
+          "tail_pad_bits": 4,
+          "nonzero_pad_rejected": true
+        },
+        "4096": {
+          "K": 1,
+          "packed_bytes": 2,
+          "tail_pad_bits": 2,
+          "nonzero_pad_rejected": true
+        }
+      }
+    },
+    "0x12": {
+      "mode_id": 18,
+      "dataset_config_id": "ecg_mitbih_lag140_460",
+      "n_candidates": 323,
+      "bits_per_decision": 9,
+      "intervals": {
+        "8": {
+          "K": 512,
+          "packed_bytes": 577,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "16": {
+          "K": 256,
+          "packed_bytes": 289,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "32": {
+          "K": 128,
+          "packed_bytes": 145,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "64": {
+          "K": 64,
+          "packed_bytes": 73,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "128": {
+          "K": 32,
+          "packed_bytes": 37,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "256": {
+          "K": 16,
+          "packed_bytes": 19,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "512": {
+          "K": 8,
+          "packed_bytes": 10,
+          "tail_pad_bits": 0,
+          "nonzero_pad_rejected": null
+        },
+        "1024": {
+          "K": 4,
+          "packed_bytes": 6,
+          "tail_pad_bits": 4,
+          "nonzero_pad_rejected": true
+        },
+        "2048": {
+          "K": 2,
+          "packed_bytes": 4,
+          "tail_pad_bits": 6,
+          "nonzero_pad_rejected": true
+        },
+        "4096": {
+          "K": 1,
+          "packed_bytes": 3,
+          "tail_pad_bits": 7,
+          "nonzero_pad_rejected": true
+        }
+      }
+    }
+  },
+  "hierarchical_parity_points_passed": 40,
+  "status": "PASS"
+}
